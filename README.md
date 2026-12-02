@@ -3,10 +3,13 @@
 面向公募基金研究员的数据看板：回答「市场发生了什么变化」「哪些产品/管理人在变化」「同类中处于什么位置」，
 而不是把图堆在一起。数据可追溯、口径可复核、更新可重复。
 
-> **数据声明**：当前生效版本（V012）为真实数据接入版本——市场级来自中国证券投资基金业协会
-> （AMAC）官方月报，产品级来自东方财富公开接口的**代表性样本**（1,200 只主产品，规模覆盖率 4.12%）。
+> **数据声明**：当前数据集为真实数据——市场级来自中国证券投资基金业协会（AMAC）官方月报，
+> 产品级来自东方财富公开接口的**代表性样本**（1,200 只主产品，规模覆盖率 4.12%；全市场新发为独立公开列表口径）。
 > 样本加总不等于全市场，明细结论不代表全市场；不构成投资建议，不提供交易能力。
-> 原固定种子样例链路保留，可在数据中心切换版本回看。详见 [`docs/real-data-pipeline.md`](docs/real-data-pipeline.md)。
+> **系统只维护一套当前数据，更新时原子替换；不保留历史数据批次，也不提供版本切换。**
+> 详见 [`docs/real-data-pipeline.md`](docs/real-data-pipeline.md)。
+> 下载项目后如何复现、当前数据源与目录说明见 [`docs/data-sources-and-reproduction.md`](docs/data-sources-and-reproduction.md)。
+> 面向非技术听众的业务讲解见 [`docs/product-briefing.md`](docs/product-briefing.md)。
 
 ---
 
@@ -26,21 +29,16 @@ cd backend && ../.venv/bin/python -m uvicorn app.main:app --port 8000
 cd frontend && npm run dev     # http://127.0.0.1:5173
 ```
 
-首次启动时，若数据库为空，后端会自动生成样例数据并计算指标（约 3 秒）；
-若已有生效版本则直接加载，不会覆盖真实数据版本。真实数据采集入口见「数据中心 → 真实数据接入」。
+若已有当前数据则直接加载，不会覆盖；若数据库为空，后端会生成一套开发用样例数据（不是当前真实数据），
+精确复现请按复现说明放置 `data/processed/dashboard.db`。数据更新入口见「数据中心」。
 API 文档：<http://127.0.0.1:8000/docs>
 
 ### 常用脚本
 
 ```bash
-.venv/bin/python backend/scripts/gen_sample_data.py        # 重新生成原始样例数据
-.venv/bin/python backend/scripts/update_data.py --preview  # 更新预览（差异比对）
-.venv/bin/python backend/scripts/update_data.py            # 一键更新（增量，幂等）
-.venv/bin/python backend/scripts/update_data.py --force    # 强制重算
 .venv/bin/python backend/scripts/smoke_test.py             # 接口冒烟测试（需后端在跑）
-.venv/bin/python backend/scripts/probe_real_sources.py --amac-months 45 --funds 14  # 真实源只读探针
-.venv/bin/python backend/scripts/live_update.py --limit 1200   # 真实采集并激活（AMAC + 东财）
-.venv/bin/python backend/scripts/live_update.py --preview      # 只预览，不切换版本
+.venv/bin/python backend/scripts/live_update.py --preview      # 数据预览：只比对，不改当前数据
+.venv/bin/python backend/scripts/live_update.py --limit 1200   # 采集并原子替换当前数据（复现时不要运行）
 cd frontend && npm run build                               # 类型检查 + 产物构建
 ```
 
@@ -67,9 +65,9 @@ cd frontend && npm run build                               # 类型检查 + 产�
 市场总览     6 个核心 KPI · 规模趋势 · 分类结构 · 管理人 Top10 · 动态速览 · 结论摘要
 市场专题      A1 类型结构 / A2 增长与资金流 / A3 管理人格局（三标签）
 产品研究      产品池（筛选/排序/分页/对比勾选/导出）→ 产品详情（净值/规模/同类排名/费率/来源）
-新发基金      发行与成立、月度趋势、分类结构、管理人发行排名
+新发基金      发行与成立、月度趋势、分类结构、管理人发行排名、发行专题（同比/集中度/TOP 产品）
 同业对比      产品对比（归一净值/雷达/指标表）· 管理人对比（规模/排名/结构）
-数据中心      数据源 · 版本切换 · 质量检查 · 更新预览 · 一键更新 · 文件导入 · 口径说明
+数据中心      数据源 · 质量检查 · 新鲜度 · 更新预览 · 一键更新 · 文件导入 · 口径说明
 研究报告      结论生成与留存 · 导出中心 · 口径附录
 ```
 
@@ -85,7 +83,9 @@ cd frontend && npm run build                               # 类型检查 + 产�
 | 管理人 Top10 行 | 管理人详情 → 旗下产品 |
 | 产品池行 | 产品详情（净值曲线、规模与估算净流入、同类排名、费率、数据来源） |
 | 产品详情「同类排名」 | 同业对比（自动带入同类产品） |
-| 新发基金行 | 产品详情 / 管理人详情 |
+| 产品详情风险面板 | 回撤/波动/Sharpe/Calmar，按周频重采样 |
+| 新发基金行（样本口径） | 产品详情 / 管理人详情 |
+| 新发基金行（全市场口径） | 不下钻；公开列表无稳定产品主键 |
 
 对比选择保存在 `localStorage`（最多 5 个），跨页面保持；对比页也支持 URL 直接指定 `ids` / `mids`。
 
@@ -93,16 +93,16 @@ cd frontend && npm run build                               # 类型检查 + 产�
 
 ## 技术栈与结构
 
-- 后端：FastAPI + SQLite（版本化分区）+ pandas 指标计算；真实数据采集 `pipeline/live/`（AMAC PDF + 东财限流抓取）
+- 后端：FastAPI + SQLite（单一当前数据集）+ pandas 指标计算；真实数据采集 `pipeline/live/`（AMAC PDF + 东财限流抓取）
 - 前端：React 18 + TypeScript + Vite + Tailwind + ECharts
 
 ```
 backend/app/
   api/          market / funds / datacenter / reports 路由
-  pipeline/     sample_generator（样例）· etl（清洗校验）· metrics（指标）· runner（版本化编排）
+  pipeline/     sample_generator（样例）· etl（清洗校验）· metrics（指标）· runner（数据编排）
                 live/（amac / eastmoney / universe / build / runner：官方源采集与真实数据构建）
   services/     query（查询）· insight（结论生成）
-  schema.sql    18 张表，事实表均带 version_id
+  schema.sql    18 张表，事实表通过内部数据集标识关联（用户界面不展示版本）
 frontend/src/
   pages/        Overview / Research / Funds / FundDetail / Issues / Peers / ManagerDetail / DataCenter / Reports
   components/   Chart（ECharts 封装）· ui（Card/Badge/Tabs/CaliberNote…）
@@ -123,13 +123,16 @@ docs/           口径、指标、数据字典、流程
 | 同类 | 按二级分类分组，跨分类不排名 | D5 |
 | QDII/港股通 | 区域标签，不作为可加总分类 | D6 |
 | 境外对比 | 本期不做 | D7 |
-| 更新 | 原始指纹幂等 + 版本化切换 | D8/D9 |
+| 更新 | 原始指纹幂等 + 当前数据原子替换 | D8/D9 |
 
-- 市场层规模约 33.2 万亿元（行业口径模拟），样本明细覆盖约 22% 规模、9% 产品数量；
+- 市场层规模 393,204.86 亿元、基金数 14,760 只（AMAC 官方，2026-09-30）；
+- 产品明细样本 1,200 只主产品，覆盖 16,211.04 亿元，占官方规模 **4.12%**；
 - **产品明细加总 ≠ 行业总规模**，页面分别标注「全市场合计」「样本口径」；
 - 所有估算值均标注「估算」，空值显示 `—` 而非 0。
 
 文档：
+[业务讲解（非技术版）](docs/product-briefing.md) ·
+[数据来源与复现](docs/data-sources-and-reproduction.md) ·
 [真实数据接入](docs/real-data-pipeline.md) ·
 [指标口径](docs/metric-spec.md) ·
 [样例数据范围（历史链路）](docs/sample-data-scope.md) ·
@@ -143,11 +146,11 @@ docs/           口径、指标、数据字典、流程
 
 数据中心 → **一键更新数据**：
 
-1. 扫描 `data/raw/` 与 `data/raw/incoming/`；
-2. 原始指纹未变 → 幂等跳过（不会产生重复版本）；
-3. 有变化 → 清洗校验 → 重算指标 → 写入新 `version_id` → 自动切换；
-4. 所有页面读取生效版本，**无需逐页修改图表**；
-5. 旧版本保留，可在版本列表一键回滚；质量问题清单随版本留档。
+1. 扫描数据源并采集/读取原始文件；
+2. 原始指纹未变 → 幂等跳过（不会重复写入）；
+3. 有变化 → 清洗校验 → 重算指标 → **原子替换当前数据集**；
+4. 所有页面自动读取当前数据，**无需逐页修改图表**；
+5. 质量问题清单随当前数据留档，可在数据中心追溯。
 
 也可通过 `POST /api/data/update`、`backend/scripts/update_data.py` 或上传 CSV 触发。
 
@@ -163,12 +166,12 @@ docs/           口径、指标、数据字典、流程
 | 日期/类型/管理人筛选 | 顶栏全局筛选，写入 URL |
 | 至少一次汇总→明细钻取 | KPI/分类→产品池→产品详情→同业对比（多条链路） |
 | 同业对比支持选择可比产品/管理人 | 产品池勾选 + 对比页增删 + URL 指定 |
-| 数据来源、字段、算法、清洗说明 | `docs/` 六份文档（含真实接入）+ 页面口径注记 + 导出说明页 |
+| 数据来源、字段、算法、清洗说明 | `docs/` 八份文档（含业务讲解、真实接入与复现说明）+ 页面口径注记 + 导出说明页 |
 | 基金数量 / A/C 份额处理 | 主产品口径，基金数与份额数并列（D1） |
 | 资金流方法说明 | 估算净流入公式与偏差（D3）；产品级为季度口径（D13） |
 | 统一业绩区间与收益口径 | 复权净值 + 同截止日 + ffill/周频（D4） |
-| 可重复导入/计算/刷新 | 幂等更新 + 版本化 + 脚本 + API（`docs/data-pipeline.md`） |
+| 可重复导入/计算/刷新 | 幂等更新 + 单一数据集原子替换 + 脚本 + API（`docs/data-pipeline.md`） |
 | 真实权威数据 | AMAC 官方月报（市场级）+ 东财公开接口样本（产品级），见 `docs/real-data-pipeline.md` |
 | 样本与官方口径区分 | 首页显示官方总量与样本覆盖率；样本加总不冒充全市场（D11） |
-| 两周内一键更新 | 数据中心「真实数据接入」/ CLI / API；采集→校验→新版本→自动切换 |
-| 新数据自动出现在图表 | 图表只读生效版本，不硬编码数据（D9） |
+| 两周内一键更新 | 数据中心 / CLI / API；采集→校验→替换当前数据→看板刷新 |
+| 新数据自动出现在图表 | 图表只读当前数据，不硬编码数据（D9） |

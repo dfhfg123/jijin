@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from pathlib import Path
@@ -13,7 +14,7 @@ from app.config import CATEGORY_MASTER, LIVE_DIR
 from app.pipeline import etl
 from app.pipeline.live import amac, eastmoney
 from app.pipeline.live.http import Fetcher
-from app.pipeline.live.universe import build_universe, classify
+from app.pipeline.live.universe import build_universe, classify, normalize_base
 
 CAT_NAME = {c[0]: c[1] for c in CATEGORY_MASTER}
 
@@ -224,9 +225,11 @@ def _build_clean(market: dict, bulk: dict, uni: dict, deep: dict) -> tuple[dict,
         raise RuntimeError("深度样本没有可用净值序列")
 
     issues = _build_issues(bulk["frames"]["new_funds"], uni)
+    market_issues = _build_market_issues(bulk["frames"]["new_funds"])
     frames = dict(market_monthly=mm, managers=mgr, funds=funds, share_classes=shares,
                   fund_monthly=fm, nav=nav, issues=issues)
     clean, quality, stats = etl.clean(frames)
+    clean["market_issues"] = market_issues
     return clean, quality, stats
 
 
@@ -257,6 +260,75 @@ def _build_issues(new_funds: pd.DataFrame, uni: dict) -> pd.DataFrame:
     return _frame(pd.DataFrame(rows), "eastmoney_new_funds")
 
 
+def _parse_issue_date(value) -> str | None:
+    """新发列表日期：兼容 26/11/20 与 YYYY-MM-DD。"""
+    if value is None or (isinstance(value, float) and pd.isna(value)):
+        return None
+    s = str(value).strip()
+    if not s or s.lower() == "nan":
+        return None
+    m = re.match(r"(\d{2})/(\d{1,2})/(\d{1,2})", s)
+    if m:
+        return f"20{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
+    m = re.match(r"(\d{4})[-/](\d{1,2})[-/](\d{1,2})", s)
+    if m:
+        return f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
+    return None
+
+
+def _build_market_issues(new_funds: pd.DataFrame) -> pd.DataFrame:
+    """全市场公开新发列表：不要求进入产品明细样本，单独成表。"""
+    if new_funds is None or new_funds.empty:
+        return pd.DataFrame(columns=[
+            "issue_id", "fund_code", "fund_name", "group_key", "manager_name", "manager_person",
+            "category_code", "category_text", "issue_start", "issue_end", "establish_date",
+            "raised_amount_yi", "status", "source", "source_url"])
+    today = datetime.now().strftime("%Y-%m-%d")
+    out: list[dict] = []
+    for _, r in new_funds.iterrows():
+        code = str(r.get("基金代码", "")).strip().zfill(6)
+        if len(code) != 6 or not code.isdigit():
+            continue
+        name = str(r.get("基金简称", "") or "").strip()
+        typ = str(r.get("基金类型", "") or "").strip()
+        period = str(r.get("集中认购期", "") or "").strip()
+        parts = [p.strip() for p in re.split(r"[～~]", period) if p.strip()]
+        start = _parse_issue_date(parts[0]) if parts else None
+        end = _parse_issue_date(parts[1]) if len(parts) > 1 else None
+        est = _parse_issue_date(r.get("成立日期"))
+        if not start and not est:
+            continue
+        cat, _sub, _region, _is_index = classify(typ, name)
+        raised = pd.to_numeric(r.get("募集份额"), errors="coerce")
+        raised = None if pd.isna(raised) else round(float(raised), 4)
+        if est:
+            status = "已成立"
+        elif end and end >= today:
+            status = "发行中"
+        elif end:
+            status = "已结束待成立"
+        else:
+            status = "未知"
+        manager_name = str(r.get("发行公司", "") or "").strip() or None
+        out.append(dict(
+            issue_id=f"IM{code}{start or est}", fund_code=code, fund_name=name,
+            group_key=f"{manager_name or ''}|{normalize_base(name)}",
+            manager_name=manager_name,
+            manager_person=str(r.get("基金经理", "") or "").strip() or None,
+            category_code=cat, category_text=typ,
+            issue_start=start, issue_end=end, establish_date=est,
+            raised_amount_yi=raised, status=status,
+            source="EASTMONEY_NEW_FUNDS", source_url="https://fund.eastmoney.com/"))
+    df = pd.DataFrame(out)
+    if df.empty:
+        return pd.DataFrame(columns=[
+            "issue_id", "fund_code", "fund_name", "group_key", "manager_name", "manager_person",
+            "category_code", "category_text", "issue_start", "issue_end", "establish_date",
+            "raised_amount_yi", "status", "source", "source_url"])
+    df = df.sort_values(["issue_start", "fund_code"], na_position="last").drop_duplicates("issue_id", keep="last")
+    return _frame(df, "eastmoney_new_funds_market")
+
+
 def _build_tables(market: dict, bulk: dict, uni: dict, deep: dict, clean: dict) -> dict:
     from app.pipeline import metrics
 
@@ -269,7 +341,8 @@ def _build_tables(market: dict, bulk: dict, uni: dict, deep: dict, clean: dict) 
     extras = dict(fact_fund_latest=latest,
                   fact_market_legacy_monthly=_legacy_frame(market["market"]["legacy"]),
                   coverage_stat=coverage,
-                  reconciliation_result=recon)
+                  reconciliation_result=recon,
+                  fact_issue_market=clean.get("market_issues"))
     base.update({k: v for k, v in extras.items() if v is not None and not v.empty})
     return base
 

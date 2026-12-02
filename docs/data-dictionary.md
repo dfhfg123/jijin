@@ -1,22 +1,22 @@
 # 数据字典（Data Dictionary）
 
 物理模型：SQLite，单文件 `data/processed/dashboard.db`。
-**所有业务表都带 `version_id`**，与 `dataset_version` 关联；看板只读取 `status='active'` 的版本。
-新增一版数据 = 写入一套新的 `version_id` 行，旧版本保留可回滚。
+系统只保留一套当前数据集。业务表仍带 `version_id` 作为内部关联键，但正常运行时只有一行 `status='active'`；
+用户界面不展示版本，也不提供版本切换或历史版本回滚。
 
 ## 0. 表清单
 
 | 表 | 类型 | 粒度 | 行数量级（样例） |
 | --- | --- | --- | --- |
-| `dataset_version` | 元数据 | 版本 | 1~N |
+| `dataset_version` | 元数据 | 当前数据集 | 1 |
 | `ingest_run` | 元数据 | 运行批次 | 每次更新 1 行 |
 | `data_source` | 元数据 | 数据源 | 4 |
-| `data_quality_issue` | 元数据 | 版本 × 规则 | ≤ 13 |
+| `data_quality_issue` | 元数据 | 数据集 × 规则 | ≤ 13 |
 | `research_note` | 应用数据 | 研究记录 | 用户产生 |
 | `dim_category` | 维度 | 分类 | 24 |
-| `dim_manager` | 维度 | 管理人 | 163（V012） |
-| `dim_fund` | 维度 | 主产品 | 1,200（V012） |
-| `dim_share_class` | 维度 | 份额类别 | 2,338（V012） |
+| `dim_manager` | 维度 | 管理人 | 163（当前） |
+| `dim_fund` | 维度 | 主产品 | 1,200（当前） |
+| `dim_share_class` | 维度 | 份额类别 | 2,338（当前） |
 | `fact_market_monthly` | 事实 | 分类 × 月 | 66（2025-11 起 11 期 × 6 类） |
 | `fact_market_total_monthly` | 事实 | 月 | 80 |
 | `fact_market_legacy_monthly` | 事实 | 月 × 旧口径段 | 479 |
@@ -24,29 +24,30 @@
 | `fact_fund_nav` | 事实 | 份额 × 净值日 | 2,533,238 |
 | `fact_fund_latest` | 事实 | 份额 × 最新估值日 | 25,328 |
 | `fact_fund_perf` | 派生 | 份额 × 统计期 | 1,162 |
-| `fact_issue` | 事实 | 发行事件 | 96 |
+| `fact_issue` | 事实 | 发行事件（样本命中） | 96 |
+| `fact_issue_market` | 事实 | 全市场新发/成立事件（份额级披露、主产品去重） | 7,313（3,768 主产品） |
 | `fact_manager_rank` | 派生 | 管理人 × 季度 | 3,572 |
 | `fact_manager_category_mix` | 派生 | 管理人 × 分类 × 期 | 358 |
 | `fact_category_contribution` | 派生 | 区间 × 分类 | 18 |
 | `source_snapshot` | 元数据 | 采集请求 | 85 |
-| `coverage_stat` | 派生 | 版本 × 分类/总量 | 8 |
-| `reconciliation_result` | 派生 | 版本 × 检查 | 3 |
+| `coverage_stat` | 派生 | 数据集 × 分类/总量 | 8 |
+| `reconciliation_result` | 派生 | 数据集 × 检查 | 3 |
 
 ---
 
-## 1. 版本与运行
+## 1. 当前数据集与运行
 
 ### dataset_version
 
 | 字段 | 类型 | 说明 |
 | --- | --- | --- |
-| `version_id` | TEXT PK | 形如 `V001-20260930223000` |
-| `version_no` | INTEGER | 顺序号，页面显示为 V001 |
-| `label` | TEXT | 展示名，如「数据版本 V003 · 2026-09-30」 |
+| `version_id` | TEXT PK | 内部数据集标识，不在界面展示 |
+| `version_no` | INTEGER | 内部顺序号，不在界面展示 |
+| `label` | TEXT | 数据集说明，如「真实数据 · 2026-09-30 · AMAC+东方财富」 |
 | `stat_period` | TEXT | 统计期末（YYYY-MM-DD） |
 | `created_at` | TEXT | 加工完成时间 |
 | `raw_hash` | TEXT | 原始文件指纹；相同则跳过重算（幂等） |
-| `status` | TEXT | `active` / `archived` |
+| `status` | TEXT | 正常运行时固定为 `active` |
 | `source_summary` | JSON | 本次使用的数据源与文件 |
 | `quality_json` | JSON | 质量检查摘要（error/warn/info 计数） |
 | `profile_json` | JSON | 画像：官方期间、样本只数/份额、覆盖率、规模等 |
@@ -58,7 +59,7 @@
 | 字段 | 说明 |
 | --- | --- |
 | `run_id` | `R...`（更新）/ `P...`（预览） |
-| `version_id` | 成功后关联的版本 |
+| `version_id` | 成功后关联的当前数据集 |
 | `mode` | `full` / `incremental` / `preview` / `file_import` |
 | `trigger` | `manual` / `api` / `cli` |
 | `status` | `running` / `success` / `failed` |
@@ -210,6 +211,23 @@
 
 > 真实数据下 `fact_issue` 只保留 1,200 只跟踪样本命中的新发事件，不代表全市场新发数量。
 
+### fact_issue_market
+
+| 字段 | 说明 |
+| --- | --- |
+| `issue_id` | 事件 ID（`IM` + 基金代码 + 募集起始日） |
+| `fund_code` / `fund_name` | 份额级披露代码与简称 |
+| `group_key` | 去重键：发行公司 + 去份额后缀产品名；A/C 合并计数 |
+| `manager_name` / `manager_person` | 发行公司 / 基金经理（公开列表文本，不做外键） |
+| `category_code` / `category_text` | 六分类映射 / 原始基金类型 |
+| `issue_start` / `issue_end` | 集中认购期起止 |
+| `establish_date` | 公告成立日 |
+| `raised_amount_yi` | 募集份额（亿元，按披露值） |
+| `status` | 发行中 / 已成立 / 已结束待成立 |
+| `source` / `source_url` | `EASTMONEY_NEW_FUNDS` / 公开列表页 |
+
+> 全市场公开列表与实际产品明细样本是两套口径：前者用于观察发行节奏，不能与样本规模、样本新发数量相加。
+
 ---
 
 ## 5. 派生聚合表
@@ -280,13 +298,13 @@
 | `rows` | 解析行数 |
 | `parser_version` | 解析器版本 |
 | `note` | 报告名/端点说明 |
-| `version_id` | 归属版本（可空） |
+| `version_id` | 内部数据集关联键（可空） |
 
 ### coverage_stat / reconciliation_result
 
 - `coverage_stat`：`scope`（category/total/manager）× `key`，记录样本只数、样本规模、官方值、覆盖率。
 - `reconciliation_result`：`check_code`（`SIX_CATEGORY_SUM` / `TRACKED_LE_OFFICIAL` / `FUND_SCALE_POSITIVE`）、
-  `status`、`expected`、`actual`、`diff_pct`、`message`；失败时阻止激活新版本。
+  `status`、`expected`、`actual`、`diff_pct`、`message`；失败时不替换当前数据。
 
 ### 真实数据下的字段扩展
 
@@ -312,7 +330,7 @@
 | `title` | 结论标题 |
 | `scenario` | market / category / manager / peer |
 | `filters_json` | 保存时的筛选条件（统计期、分类、管理人） |
-| `data_version` | 保存时生效的数据版本 |
+| `data_version` | 历史字段；当前不写入 |
 | `stat_period` | 统计期 |
 | `summary` | 结论正文 |
 | `metrics_json` | 关键指标快照 |

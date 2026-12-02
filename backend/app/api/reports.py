@@ -68,7 +68,7 @@ def export_funds(category: str = "", manager_id: str = "", kw: str = "", sort: s
               "ret_1y": "近1年收益(%)", "ret_ytd": "年初至今(%)", "ann_vol_1y": "年化波动(%)",
               "max_drawdown_1y": "最大回撤(%)", "peer_rank": "同类排名", "peer_count": "同类数量"}
     df = df[[c for c in rename if c in df.columns]].rename(columns=rename)
-    meta = pd.DataFrame([dict(项目="数据版本", 值=v), dict(项目="统计截止日", 值=data["stat_date"]),
+    meta = pd.DataFrame([dict(项目="统计截止日", 值=data["stat_date"]),
                          dict(项目="口径", 值=data["caliber"]),
                          dict(项目="导出时间", 值=datetime.now().strftime("%Y-%m-%d %H:%M:%S"))])
     ts = datetime.now().strftime("%Y%m%d")
@@ -107,6 +107,44 @@ def export_market(version: str | None = None, conn: sqlite3.Connection = Depends
     }
     ts = datetime.now().strftime("%Y%m%d")
     return _xlsx(sheets, f"市场专题_导出_{ts}.xlsx")
+
+
+@router.get("/export/issues")
+def export_issues(months: int = 24, category: str = "", manager_id: str = "",
+                  version: str | None = None, conn: sqlite3.Connection = Depends(db)):
+    v = resolve_version(conn, version)
+    data = q.issue_analysis(conn, v, months, None, category, manager_id)
+    if not data.get("monthly"):
+        raise HTTPException(404, "当前数据无可导出的全市场新发数据")
+    trend = pd.DataFrame(data["monthly"])[["month", "issue_count", "establish_count", "raised_yi", "avg_raised_yi"]] \
+        .rename(columns={"month": "月份", "issue_count": "进入募集期(只)", "establish_count": "公告成立(只)",
+                         "raised_yi": "成立募集规模(亿元)", "avg_raised_yi": "平均单只募集(亿元)"})
+    cat = pd.DataFrame(data["category_summary"])
+    if not cat.empty:
+        cat = cat[["category_code", "category_name", "count", "raised_yi", "share_pct"]] \
+            .rename(columns={"category_code": "分类代码", "category_name": "分类", "count": "成立数量(只)",
+                             "raised_yi": "募集规模(亿元)", "share_pct": "规模占比(%)"})
+    top = pd.DataFrame(data["top_products"])
+    if not top.empty:
+        top = top[["fund_code", "fund_name", "category_name", "manager_name", "establish_date", "raised_amount_yi"]] \
+            .rename(columns={"fund_code": "基金代码", "fund_name": "基金名称", "category_name": "分类",
+                             "manager_name": "管理人", "establish_date": "成立日", "raised_amount_yi": "募集规模(亿元)"})
+    mgr = pd.DataFrame(data["top_managers"])
+    if not mgr.empty:
+        mgr = mgr.rename(columns={"manager_name": "管理人", "count": "成立数量(只)",
+                                  "raised_yi": "募集规模(亿元)", "share_pct": "规模占比(%)"})
+    c = data.get("concentration") or {}
+    meta = pd.DataFrame([
+        dict(项目="统计截止日", 值=data["stat_date"]),
+        dict(项目="图表窗口(月)", 值=data["months"]),
+        dict(项目="头部5家集中度(%)", 值=c.get("top5_share_pct")),
+        dict(项目="头部10家集中度(%)", 值=c.get("top10_share_pct")),
+        dict(项目="HHI", 值=c.get("hhi")), dict(项目="口径", 值=data["note"]),
+        dict(项目="导出时间", 值=datetime.now().strftime("%Y-%m-%d %H:%M:%S")),
+    ])
+    sheets = {"月度趋势": trend, "分类结构": cat, "头部产品": top, "管理人集中度": mgr, "口径说明": meta}
+    ts = datetime.now().strftime("%Y%m%d")
+    return _xlsx(sheets, f"发行专题_导出_{ts}.xlsx")
 
 
 @router.get("/export/compare")

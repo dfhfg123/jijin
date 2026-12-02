@@ -15,7 +15,7 @@ import urllib.parse
 import urllib.request
 
 CHECKS: list[tuple[str, list[str]]] = [
-    ("/api/health", ["status", "active_version"]),
+    ("/api/health", ["status", "stat_period"]),
     ("/api/meta", ["stat_dates", "categories", "version"]),
     ("/api/assumptions", ["notes", "disclaimer"]),
     ("/api/market/overview", ["kpis", "structure", "trend", "sample"]),
@@ -35,6 +35,9 @@ CHECKS: list[tuple[str, list[str]]] = [
     ("/api/funds/F003995/nav", ["points"]),
     ("/api/issues?tab=issued", ["issued"]),
     ("/api/issues?tab=established", ["issued"]),
+    ("/api/issues?scope=market", ["issued", "established"]),
+    ("/api/issues?scope=sample", ["issued", "established"]),
+    ("/api/issues/analysis", ["monthly", "category_summary", "top_products", "summary"]),
     ("/api/managers?page=1&size=5", ["items"]),
     ("/api/managers/M001", ["manager", "history", "funds", "category_mix"]),
     ("/api/compare/funds?ids=F003995,F004000", ["items", "series", "comparable"]),
@@ -46,6 +49,7 @@ CHECKS: list[tuple[str, list[str]]] = [
     ("/api/data/runs", ["items"]),
     ("/api/data/raw-files", ["items"]),
     ("/api/data/profile", []),
+    ("/api/data/freshness", ["checks", "overall"]),
     ("/api/reports/notes", ["items"]),
 ]
 

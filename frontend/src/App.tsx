@@ -18,7 +18,7 @@ const NAV = [
   { to: '/funds', label: '产品研究', en: 'Fund Research', desc: '产品库·详情' },
   { to: '/issues', label: '新发基金', en: 'New Issues', desc: '发行·成立' },
   { to: '/peers', label: '同业对比', en: 'Peer Comparison', desc: '产品·管理人' },
-  { to: '/datacenter', label: '数据中心', en: 'Data Center', desc: '版本·质量·更新' },
+  { to: '/datacenter', label: '数据中心', en: 'Data Center', desc: '来源·质量·更新' },
   { to: '/reports', label: '研究报告', en: 'Reports', desc: '导出·结论留存' },
 ]
 

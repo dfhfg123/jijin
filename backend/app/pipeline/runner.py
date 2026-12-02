@@ -16,7 +16,7 @@ import numpy as np
 import pandas as pd
 
 from app.config import DB_PATH, PROCESSED_DIR, SAMPLE_TAG
-from app.database import active_version, activate, connect, init_db, new_version_id, resolve_version
+from app.database import active_version, activate, connect, init_db, new_version_id, prune_versions, resolve_version
 from app.pipeline import etl, metrics, sample_generator
 
 DIFF_KEYS = {
@@ -255,7 +255,7 @@ def run_update(mode: str = "full", trigger: str = "manual", activate: bool = Tru
                                  (datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
                                   json.dumps(summary, ensure_ascii=False),
                                   json.dumps(quality.summary(), ensure_ascii=False), run_id))
-                _log_updater(run_id, 100, "完成（幂等跳过）", "原始数据未变化，未生成新版本")
+                _log_updater(run_id, 100, "完成（幂等跳过）", "原始数据未变化，未重复写入")
                 return run_id
             version_no = int(main.execute("SELECT COALESCE(MAX(version_no),0) m FROM dataset_version").fetchone()["m"]) + 1
             vid = new_version_id(main)
@@ -264,7 +264,7 @@ def run_update(mode: str = "full", trigger: str = "manual", activate: bool = Tru
 
         tables = metrics.build_all(clean, stat_date)
         _log_updater(run_id, 65, "指标计算", f"生成 {sum(len(v) for v in tables.values())} 条指标记录")
-        _log_updater(run_id, 80, "版本化落库", f"写入数据版本 {vid}")
+        _log_updater(run_id, 80, "写入当前数据", "写入当前数据集")
         meta = dict(version_no=version_no, label=f"数据版本 V{version_no:03d} · {stat_date}",
                     stat_period=stat_date, created_at=datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
                     raw_hash=fingerprint, status="active" if activate else "archived", sources=_source_summary(files),
@@ -281,9 +281,11 @@ def run_update(mode: str = "full", trigger: str = "manual", activate: bool = Tru
                               json.dumps(dict(version_id=vid, stat_period=stat_date, rows=counts,
                                               clean_stats=clean_stats, profile=profile), ensure_ascii=False),
                               json.dumps(quality.summary(), ensure_ascii=False), run_id))
+            if activate:
+                prune_versions(main, vid)
         finally:
             main.close()
-        _log_updater(run_id, 100, "完成", f"看板已切换到 {vid}，无需逐张修改图表" if activate else f"已生成版本 {vid}（未切换生效）")
+        _log_updater(run_id, 100, "完成", "当前数据已更新，看板已刷新，无需逐张修改图表" if activate else "已生成预览（未替换当前数据）")
         return run_id
     except Exception as exc:
         conn = connect()

@@ -466,7 +466,7 @@ export function InfoHint({
             </ul>
           )}
           <p className="mt-2 border-t border-line pt-1.5 text-[10px] text-muted">
-            {note || '所有数字可在数据中心回溯到原始文件与计算版本。'}
+            {note || '所有数字可在数据中心回溯到原始文件与计算口径。'}
           </p>
         </div>
       )}

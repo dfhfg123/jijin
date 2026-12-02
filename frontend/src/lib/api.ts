@@ -60,6 +60,7 @@ export const api = {
   fund: (id: string, params?: Record<string, any>) => get(`/funds/${id}`, params),
   fundNav: (id: string, params?: Record<string, any>) => get(`/funds/${id}/nav`, params),
   issues: (params?: Record<string, any>) => get('/issues', params),
+  issueAnalysis: (params?: Record<string, any>) => get('/issues/analysis', params),
   searchFunds: (params?: Record<string, any>) => get('/search/funds', params),
   manager: (id: string, params?: Record<string, any>) => get(`/managers/${id}`, params),
   managerList: (params?: Record<string, any>) => get('/managers', params),
@@ -67,20 +68,13 @@ export const api = {
   compareManagers: (params?: Record<string, any>) => get('/compare/managers', params),
 
   sources: () => get('/data/sources'),
-  versions: () => get('/data/versions'),
   quality: (params?: Record<string, any>) => get('/data/quality', params),
   runs: (params?: Record<string, any>) => get('/data/runs', params),
   run: (id: string) => get(`/data/runs/${id}`),
-  preview: () => post('/data/update/preview'),
-  update: (params?: Record<string, any>) => post('/data/update', params),
-  activateVersion: (version_id: string) => post('/data/activate', { version_id }),
-  removeVersion: async (id: string) => {
-    const res = await fetch(`/api/data/versions/${id}`, { method: 'DELETE' })
-    return res.json()
-  },
   rawFiles: () => get('/data/raw-files'),
   profile: () => get('/data/profile'),
   coverage: (params?: Record<string, any>) => get('/data/coverage', params),
+  freshness: () => get('/data/freshness'),
   reconciliation: (params?: Record<string, any>) => get('/data/reconciliation', params),
   legacy: (params?: Record<string, any>) => get('/data/legacy', params),
   latest: (params?: Record<string, any>) => get('/data/latest', params),

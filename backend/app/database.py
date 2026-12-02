@@ -160,3 +160,12 @@ def delete_version(conn: sqlite3.Connection, version_id: str) -> None:
             if "version_id" in cols:
                 conn.execute(f"DELETE FROM {t} WHERE version_id=?", (version_id,))
         conn.execute("DELETE FROM dataset_version WHERE version_id=?", (version_id,))
+
+
+def prune_versions(conn: sqlite3.Connection, keep_version_id: str) -> list[str]:
+    """只保留当前数据集；删除其他历史版本及关联事实行。"""
+    old = [r["version_id"] for r in conn.execute(
+        "SELECT version_id FROM dataset_version WHERE version_id<>?", (keep_version_id,))]
+    for vid in old:
+        delete_version(conn, vid)
+    return old

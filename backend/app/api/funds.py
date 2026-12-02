@@ -37,7 +37,7 @@ def get_fund(fund_id: str, stat_date: str | None = None, version: str | None = N
              conn: sqlite3.Connection = Depends(db)):
     data = q.fund_detail(conn, vid(conn, version), fund_id, stat_date)
     if not data:
-        raise HTTPException(404, "基金不存在于当前数据版本")
+        raise HTTPException(404, "基金不存在于当前数据")
     return data
 
 
@@ -47,7 +47,7 @@ def get_fund_nav(fund_id: str, start: str = "", end: str = "", share_id: str = "
     v = vid(conn, version)
     detail = q.fund_detail(conn, v, fund_id)
     if not detail:
-        raise HTTPException(404, "基金不存在于当前数据版本")
+        raise HTTPException(404, "基金不存在于当前数据")
     share = share_id or (detail["primary_share"] or {}).get("share_id")
     sql = "SELECT nav_date, nav_accum FROM fact_fund_nav WHERE version_id=? AND share_id=?"
     params = [v, share]
@@ -65,8 +65,17 @@ def get_fund_nav(fund_id: str, start: str = "", end: str = "", share_id: str = "
 
 @router.get("/issues")
 def get_issues(days: int = 90, category: str = "", manager_id: str = "", stat_date: str | None = None,
-               version: str | None = None, conn: sqlite3.Connection = Depends(db)):
-    return q.issue_list(conn, vid(conn, version), days, category, manager_id, stat_date)
+               scope: str = "market", version: str | None = None,
+               conn: sqlite3.Connection = Depends(db)):
+    return q.issue_list(conn, vid(conn, version), days, category, manager_id, stat_date,
+                        scope=scope if scope in ("market", "sample") else "market")
+
+
+@router.get("/issues/analysis")
+def get_issue_analysis(months: int = 24, category: str = "", manager_id: str = "",
+                       stat_date: str | None = None, version: str | None = None,
+                       conn: sqlite3.Connection = Depends(db)):
+    return q.issue_analysis(conn, vid(conn, version), months, stat_date, category, manager_id)
 
 
 @router.get("/managers")
@@ -83,7 +92,7 @@ def get_manager(manager_id: str, stat_date: str | None = None, version: str | No
                 conn: sqlite3.Connection = Depends(db)):
     data = q.manager_detail(conn, vid(conn, version), manager_id, stat_date)
     if not data:
-        raise HTTPException(404, "管理人不存在于当前数据版本")
+        raise HTTPException(404, "管理人不存在于当前数据")
     return data
 
 

@@ -5,6 +5,7 @@ import { useApi } from '../lib/useApi'
 import { useDash } from '../lib/store'
 import { getFundSel, toggleFund } from '../lib/compare'
 import Chart, { xAxis, yAxis } from '../components/Chart'
+import RiskPanel from '../components/RiskPanel'
 import { Badge, CaliberNote, Card, Delta, Empty, ErrorBox, Loading, NumCell, Segmented } from '../components/ui'
 import { aum, dayLabel, fmt, fmtInt } from '../lib/format'
 
@@ -210,6 +211,8 @@ export default function FundDetail() {
         </Card>
       </div>
 
+      <RiskPanel nav={data.nav || []} statDate={dayLabel(data.stat_date)} />
+
       <div className="grid grid-cols-1 gap-4 xl:grid-cols-3">
         <Card className="xl:col-span-2" eyebrow="规模与资金" title="规模变化与估算净申购" note={data.caliber?.scale}>
           {scaleOption ? <Chart option={scaleOption as any} height={260} /> : <Empty />}
@@ -249,7 +252,7 @@ export default function FundDetail() {
         </Card>
       </div>
 
-      <Card eyebrow="数据溯源" title="该产品的数据口径与来源" note="详情页全部指标均来自当前生效数据版本，可回到数据中心复核。">
+      <Card eyebrow="数据溯源" title="该产品的数据口径与来源" note="详情页全部指标均来自当前数据集，可回到数据中心复核。">
         <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
           <div>
             <div className="label-eyebrow">规模口径</div>
@@ -260,7 +263,7 @@ export default function FundDetail() {
             <p className="mt-1 text-[11px] leading-relaxed text-ink-2">{data.caliber?.perf}</p>
           </div>
           <div>
-            <div className="label-eyebrow">版本</div>
+            <div className="label-eyebrow">净值区间</div>
             <p className="num mt-1 text-[11px] leading-relaxed text-ink-2">{statDate} · {fmtInt(data.nav?.length)} 个净值点</p>
             <Link to="/datacenter" className="mt-1 inline-block text-[11px] text-accent hover:underline">前往数据中心 →</Link>
           </div>

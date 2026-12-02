@@ -5,6 +5,7 @@ import { useApi } from '../lib/useApi'
 import { useDash } from '../lib/store'
 import { clearSel, getMgrSel, toggleMgr } from '../lib/compare'
 import Chart, { PALETTE, xAxis, yAxis } from '../components/Chart'
+import PeerScatter from '../components/PeerScatter'
 import { Badge, CaliberNote, Card, Delta, Empty, ErrorBox, Loading, NumCell, PageHeader, Tabs } from '../components/ui'
 import { dayLabel, fmt } from '../lib/format'
 
@@ -19,6 +20,7 @@ export default function Peers() {
   )
   const [kw, setKw] = useState('')
   const [results, setResults] = useState<any[]>([])
+  const [sort, setSort] = useState<{ key: string; dir: 'asc' | 'desc' }>({ key: 'range_ret', dir: 'desc' })
 
   useEffect(() => {
     const h = () => setMids(getMgrSel())
@@ -55,6 +57,18 @@ export default function Peers() {
     () => (tab === 'managers' && mids.length ? api.compareManagers({ ids: mids.join(','), stat_date: statDate }) : Promise.resolve(null)),
     [tab, mids.join(','), statDate],
   )
+
+  const sortedItems = useMemo(() => {
+    const items = [...(cmp.data?.items || [])]
+    return items.sort((a: any, b: any) => {
+      const av = Number(a[sort.key])
+      const bv = Number(b[sort.key])
+      if (!Number.isFinite(av) && !Number.isFinite(bv)) return 0
+      if (!Number.isFinite(av)) return 1
+      if (!Number.isFinite(bv)) return -1
+      return sort.dir === 'desc' ? bv - av : av - bv
+    })
+  }, [cmp.data, sort])
 
   const navOption = useMemo(() => {
     const series = cmp.data?.series || []
@@ -268,6 +282,15 @@ export default function Peers() {
                 </div>
               )}
 
+              <div className="flex flex-wrap items-center gap-2 border-y border-line bg-[#FBF9F3] px-3 py-2">
+                <span className="text-[10px] uppercase tracking-[0.12em] text-muted">可比性</span>
+                <Badge tone="neutral">同类：{(cmp.data.items || [])[0]?.sub_category || '—'}</Badge>
+                <Badge tone="neutral">区间：{cmp.data.start} → {cmp.data.end}</Badge>
+                <Badge tone="neutral">收益口径：复权累计净值</Badge>
+                <Badge tone="neutral">{cmp.data.items?.length || 0} 只产品</Badge>
+                {cmp.data.comparable ? <Badge tone="accent">可直接比较</Badge> : <Badge tone="gold">存在差异项</Badge>}
+              </div>
+
               <div className="grid grid-cols-1 gap-4 xl:grid-cols-3">
                 <Card className="xl:col-span-2" eyebrow="B4 · 净值归一化对比" title={`${cmp.data.start} → ${cmp.data.end}，期初=100`} note={cmp.data.caliber}>
                   {navOption ? <Chart option={navOption as any} height={310} /> : <Empty />}
@@ -277,13 +300,36 @@ export default function Peers() {
                 </Card>
               </div>
 
-              <Card eyebrow="B5 · 指标对比" title="关键指标横向对照" note="收益口径统一：复权累计净值，同一区间与截止日。">
+              <PeerScatter items={cmp.data.items || []} />
+
+              <Card
+                eyebrow="B5 · 指标对比"
+                title="关键指标横向对照"
+                note="收益口径统一：复权累计净值，同一区间与截止日。"
+                right={
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    {[
+                      { key: 'range_ret', label: '区间收益' },
+                      { key: 'aum_yi', label: '规模' },
+                      { key: 'max_drawdown_1y', label: '最大回撤' },
+                    ].map((sopt) => (
+                      <button
+                        key={sopt.key}
+                        className={`chip ${sort.key === sopt.key ? 'border-accent text-accent' : ''}`}
+                        onClick={() => setSort((cur) => ({ key: sopt.key, dir: cur.key === sopt.key && cur.dir === 'desc' ? 'asc' : 'desc' }))}
+                      >
+                        {sopt.label} {sort.key === sopt.key ? (sort.dir === 'desc' ? '↓' : '↑') : ''}
+                      </button>
+                    ))}
+                  </div>
+                }
+              >
                 <div className="scroll-thin overflow-x-auto">
                   <table className="w-full table-dense min-w-[860px]">
                     <thead>
                       <tr>
                         <th className="w-[132px]">指标</th>
-                        {(cmp.data.items || []).map((i: any) => (
+                        {sortedItems.map((i: any) => (
                           <th key={i.fund_id} className="text-right">
                             <div className="max-w-[160px] truncate">{i.fund_name}</div>
                             <div className="num text-[9.5px] font-normal normal-case tracking-normal text-muted">{i.fund_code}</div>
@@ -292,18 +338,20 @@ export default function Peers() {
                       </tr>
                     </thead>
                     <tbody>
-                      <Row label="一级 / 二级分类" items={cmp.data.items} render={(i) => <span className="text-[11px] text-ink-2">{i.category_name}<span className="text-muted"> · {i.sub_category}</span></span>} />
-                      <Row label="管理人" items={cmp.data.items} render={(i) => <span className="text-[11px] text-muted">{i.manager_name}</span>} />
-                      <Row label="规模(亿元)" items={cmp.data.items} render={(i) => <NumCell v={i.aum_yi} />} />
-                      <Row label="区间收益" items={cmp.data.items} render={(i) => <Delta value={i.range_ret} />} />
-                      <Row label="近1年收益" items={cmp.data.items} render={(i) => <Delta value={i.ret_1y} />} />
-                      <Row label="年初至今" items={cmp.data.items} render={(i) => <Delta value={i.ret_ytd} />} />
-                      <Row label="年化波动" items={cmp.data.items} render={(i) => <NumCell v={i.ann_vol_1y} unit="%" />} />
-                      <Row label="最大回撤" items={cmp.data.items} render={(i) => <NumCell v={i.max_drawdown_1y} unit="%" />} />
-                      <Row label="同类排名" items={cmp.data.items} render={(i) => <span className="num">{i.peer_rank}<span className="text-muted">/{i.peer_count}</span></span>} />
-                      <Row label="同类分位" items={cmp.data.items} render={(i) => <NumCell v={i.peer_percentile} unit="%" />} />
-                      <Row label="综合费率" items={cmp.data.items} render={(i) => <NumCell v={i.total_fee_pct} unit="%" />} />
-                      <Row label="成立日" items={cmp.data.items} render={(i) => <span className="num text-[11px]">{i.inception_date}</span>} />
+                      <Row label="一级 / 二级分类" items={sortedItems} render={(i) => <span className="text-[11px] text-ink-2">{i.category_name}<span className="text-muted"> · {i.sub_category}</span></span>} />
+                      <Row label="管理人" items={sortedItems} render={(i) => <span className="text-[11px] text-muted">{i.manager_name}</span>} />
+                      <Row label="规模(亿元)" items={sortedItems} render={(i) => <NumCell v={i.aum_yi} />} />
+                      <Row label="区间收益" items={sortedItems} render={(i) => <Delta value={i.range_ret} />} />
+                      <Row label="近1年收益" items={sortedItems} render={(i) => <Delta value={i.ret_1y} />} />
+                      <Row label="年初至今" items={sortedItems} render={(i) => <Delta value={i.ret_ytd} />} />
+                      <Row label="年化波动" items={sortedItems} render={(i) => <NumCell v={i.ann_vol_1y} unit="%" />} />
+                      <Row label="最大回撤" items={sortedItems} render={(i) => <NumCell v={i.max_drawdown_1y} unit="%" />} />
+                      <Row label="同类排名" items={sortedItems} render={(i) => <span className="num">{i.peer_rank}<span className="text-muted">/{i.peer_count}</span></span>} />
+                      <Row label="同类分位" items={sortedItems} render={(i) => <NumCell v={i.peer_percentile} unit="%" />} />
+                      <Row label="综合费率" items={sortedItems} render={(i) => <NumCell v={i.total_fee_pct} unit="%" />} />
+                      <Row label="成立日" items={sortedItems} render={(i) => <span className="num text-[11px]">{i.inception_date}</span>} />
+                      <Row label="成立年限" items={sortedItems} render={(i) => <span className="num text-[11px]">{ageYears(i.inception_date, cmp.data?.end)}</span>} />
+                      <Row label="规模分层" items={sortedItems} render={(i) => <span className="text-[11px] text-ink-2">{scaleBucket(i.aum_yi)}</span>} />
                     </tbody>
                   </table>
                 </div>
@@ -397,6 +445,25 @@ export default function Peers() {
       )}
     </div>
   )
+}
+
+function ageYears(inception: string | null | undefined, end: string | null | undefined) {
+  if (!inception || !end) return '—'
+  const a = new Date(inception).getTime()
+  const b = new Date(end).getTime()
+  if (!Number.isFinite(a) || !Number.isFinite(b) || b < a) return '—'
+  const y = (b - a) / (365.25 * 24 * 3600 * 1000)
+  return `${fmt(y, 1)} 年`
+}
+
+function scaleBucket(aum: number | null | undefined) {
+  if (aum === null || aum === undefined || !Number.isFinite(Number(aum))) return '—'
+  const v = Number(aum)
+  if (v < 2) return '微型 (<2亿)'
+  if (v < 10) return '小型 (2–10亿)'
+  if (v < 50) return '中型 (10–50亿)'
+  if (v < 200) return '大型 (50–200亿)'
+  return '超大型 (≥200亿)'
 }
 
 function Row({ label, items, render }: { label: string; items: any[]; render: (i: any) => React.ReactNode }) {

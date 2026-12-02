@@ -1,9 +1,9 @@
 # 样例数据范围与生成说明（历史链路）
 
-> **当前生效版本已切换为真实数据（V012）**，见 [`real-data-pipeline.md`](real-data-pipeline.md)。
-> 本文档保留用于说明固定种子样例链路：`backend/app/pipeline/sample_generator.py`
-> 以种子 `20260930` 生成，仅用于功能回归、口径演示与无网络环境验收。
-> 样例版本仍可在「数据中心 → 版本列表」切回；**样例数据不代表真实市场**，不可对外发布。
+> **当前系统只保留真实数据**，不再提供样例数据切换；见 [`real-data-pipeline.md`](real-data-pipeline.md)。
+> 本文档仅用于说明历史/开发用样例链路：`backend/app/pipeline/sample_generator.py`
+> 以种子 `20260930` 生成，仅用于功能回归与无网络环境验收，不属于当前页面。
+> **样例数据不代表真实市场**，不可对外发布。
 
 ## 1. 覆盖范围
 

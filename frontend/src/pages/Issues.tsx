@@ -1,19 +1,32 @@
-import { useMemo, useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useEffect, useMemo, useState } from 'react'
+import { useNavigate, useSearchParams } from 'react-router-dom'
 import { api } from '../lib/api'
 import { useApi } from '../lib/useApi'
 import { useDash } from '../lib/store'
 import Chart, { PALETTE, xAxis, yAxis } from '../components/Chart'
+import IssueResearch from '../components/IssueResearch'
 import { Badge, CaliberNote, Card, Empty, ErrorBox, Loading, NumCell, PageHeader, Segmented, Tabs } from '../components/ui'
 import { dayLabel, fmt, fmtInt } from '../lib/format'
 
 export default function Issues() {
   const { statDate, category, manager } = useDash()
   const nav = useNavigate()
+  const [sp] = useSearchParams()
   const [days, setDays] = useState(90)
   const [tab, setTab] = useState('issued')
+  const [scope, setScope] = useState(sp.get('scope') === 'sample' ? 'sample' : 'market')
 
-  const { data, error, loading } = useApi(() => api.issues({ stat_date: statDate, days, category, manager_id: manager }), [statDate, days, category, manager])
+  useEffect(() => {
+    const u = new URL(location.href)
+    if (scope === 'market') u.searchParams.delete('scope')
+    else u.searchParams.set('scope', scope)
+    history.replaceState(null, '', u)
+  }, [scope])
+
+  const { data, error, loading } = useApi(
+    () => api.issues({ stat_date: statDate, days, category, manager_id: manager, scope }),
+    [statDate, days, category, manager, scope],
+  )
 
   const trendOption = useMemo(() => {
     const ti = data?.trend_issue || []
@@ -104,27 +117,44 @@ export default function Issues() {
         hint={{
           title: '新发与成立：产品供给的节奏与结构',
           body: '区分「进入募集期（发行）」与「公告成立」两个不同事件，避免把发行数量误当作成立数量。发行反映供给意愿，成立与募集规模反映真实募集结果。',
-          points: ['发行与成立按事件发生日归属，同一产品可能跨月', '窗口内成立数量与募集规模按公告成立日统计', '仅覆盖 1,200 只跟踪样本内的新发事件，不代表全市场新发数量', '在售与成立分别下钻到产品详情'],
+          points: [
+            '发行与成立按事件发生日归属，同一产品可能跨月',
+            '窗口内成立数量与募集规模按公告成立日统计',
+            scope === 'market'
+              ? '全市场公开列表：东方财富天天基金，按主产品去重，A/C 份额合并计数；不是 AMAC 官方统计'
+              : '产品样本口径：仅覆盖 1,200 只跟踪样本内的新发事件，不代表全市场新发数量',
+            scope === 'market' ? '公开列表中的产品不一定进入产品明细样本，因此不提供详情下钻' : '在售与成立分别下钻到产品详情',
+          ],
         }}
         meta={[{ label: '统计截止', value: dayLabel(statDate) }]}
         right={
-          <Segmented
-            items={[
-              { key: '30', label: '近 30 天' },
-              { key: '90', label: '近 90 天' },
-              { key: '180', label: '近 180 天' },
-            ]}
-            value={String(days)}
-            onChange={(k) => setDays(Number(k))}
-          />
+          <div className="flex flex-wrap items-center gap-3">
+            <Tabs
+              items={[
+                { key: 'market', label: '全市场公开列表' },
+                { key: 'sample', label: '产品样本口径' },
+              ]}
+              value={scope}
+              onChange={setScope}
+            />
+            <Segmented
+              items={[
+                { key: '30', label: '近 30 天' },
+                { key: '90', label: '近 90 天' },
+                { key: '180', label: '近 180 天' },
+              ]}
+              value={String(days)}
+              onChange={(k) => setDays(Number(k))}
+            />
+          </div>
         }
       />
 
       <div className="card px-5 py-4">
         <div className="grid grid-cols-2 gap-px border border-line bg-line md:grid-cols-4">
-          <Kpi label="募集期内产品" value={fmtInt(issued.length)} unit="只" note="样本内进入募集期、尚未公告成立" />
-          <Kpi label="窗口内成立" value={fmtInt(established.length)} unit="只" note={`近 ${days} 天`} />
-          <Kpi label="成立募集规模" value={fmt(raisedTotal, 2)} unit="亿元" note="窗口内合计" />
+          <Kpi label="募集期内产品" value={fmtInt(issued.length)} unit="只" note={scope === 'market' ? '全市场公开列表，尚未公告成立' : '样本内进入募集期、尚未公告成立'} />
+          <Kpi label="窗口内成立" value={fmtInt(established.length)} unit="只" note={`近 ${days} 天 · 主产品去重`} />
+          <Kpi label="成立募集规模" value={fmt(raisedTotal, 2)} unit="亿元" note="窗口内合计，按主产品去重" />
           <Kpi label="平均单只募集" value={established.length ? fmt(raisedTotal / established.length, 2) : '—'} unit="亿元" note="简单平均" />
         </div>
         <CaliberNote>{data?.note}</CaliberNote>
@@ -136,16 +166,16 @@ export default function Issues() {
           <CaliberNote>月度统计按事件发生日归属月份；同一产品可能本月发行、次月成立，因此两条柱不等。</CaliberNote>
         </Card>
 
-        <Card eyebrow="B1 · 类型结构" title="新成立产品的分类分布" note="按公告成立日归属窗口。">
+        <Card eyebrow="B1 · 类型结构" title="新成立产品的分类分布" note={scope === 'market' ? '全市场公开列表，按公告成立日归属窗口，主产品去重。' : '按公告成立日归属窗口。'}>
           {catOption ? <Chart option={catOption as any} height={278} /> : <Empty />}
         </Card>
       </div>
 
       <div className="grid grid-cols-1 gap-4 xl:grid-cols-5">
-        <Card className="xl:col-span-2" eyebrow="B2 · 管理人供给" title="新成立产品数量 TOP 管理人" note="只看数量，不评价产品优劣。">
+        <Card className="xl:col-span-2" eyebrow="B2 · 管理人供给" title="新成立产品数量 TOP 管理人" note={scope === 'market' ? '全市场公开列表，按发行公司统计；仅看数量，不评价产品优劣。' : '只看数量，不评价产品优劣。'}>
           {mgrOption ? <Chart option={mgrOption as any} height={300} onClick={(p: any) => {
             const it = (data?.manager_ranking || []).slice().reverse()[p.dataIndex]
-            if (it) nav(`/managers/${it.manager_id}?stat_date=${statDate}`)
+            if (it?.manager_id) nav(`/managers/${it.manager_id}?stat_date=${statDate}`)
           }} /> : <Empty />}
         </Card>
 
@@ -195,9 +225,11 @@ export default function Issues() {
               </tbody>
             </table>
           </div>
-          <CaliberNote>募集规模为成立公告口径；未公布或尚未成立的产品显示为空，不以 0 代替。</CaliberNote>
+          <CaliberNote>募集规模为成立公告口径；未公布或尚未成立的产品显示为空，不以 0 代替。{scope === 'market' ? ' 全市场公开列表按主产品去重，A/C 份额合并计数；与产品样本口径不可混加。' : ''}</CaliberNote>
         </Card>
       </div>
+
+      {scope === 'market' && <IssueResearch statDate={statDate} category={category} managerId={manager} />}
     </div>
   )
 }

@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import json
 import sqlite3
+
+import pandas as pd
 from typing import Any
 
 from app.config import CATEGORY_MASTER
@@ -561,7 +563,15 @@ def fund_detail(conn: sqlite3.Connection, vid: str, fund_id: str, stat_date: str
 
 
 def issue_list(conn: sqlite3.Connection, vid: str, days: int = 90, category: str = "",
-               manager_id: str = "", stat_date: str | None = None) -> dict:
+               manager_id: str = "", stat_date: str | None = None, scope: str = "market") -> dict:
+    """发行/成立：默认全市场公开列表；scope='sample' 走产品明细样本。"""
+    if scope == "sample":
+        return _issue_list_sample(conn, vid, days, category, manager_id, stat_date)
+    return _issue_list_market(conn, vid, days, category, manager_id, stat_date)
+
+
+def _issue_list_sample(conn: sqlite3.Connection, vid: str, days: int = 90, category: str = "",
+                       manager_id: str = "", stat_date: str | None = None) -> dict:
     stat_date = stat_date or latest_stat_date(conn, vid)
     where = ["i.version_id=?"]
     params: list[Any] = [vid]
@@ -598,13 +608,222 @@ def issue_list(conn: sqlite3.Connection, vid: str, days: int = 90, category: str
     mix = {}
     for d in established:
         mix[d["category_code"]] = mix.get(d["category_code"], 0) + 1
-    return dict(stat_date=stat_date, days=days,
+    return dict(stat_date=stat_date, days=days, scope="sample",
                 issued=issued, established=established,
                 trend_issue=trend, trend_establish=estab_trend,
                 category_mix=[dict(category_code=k, category_name=CAT_NAME.get(k, k), count=v)
                               for k, v in sorted(mix.items(), key=lambda x: -x[1])],
                 manager_ranking=_issue_manager_rank(established),
                 note="发行=进入募集期；成立=募集结束并公告成立。两者日期不同，不可混用；仅覆盖产品明细跟踪样本，不代表全市场新发数量。")
+
+
+def _market_issue_rows(conn: sqlite3.Connection, vid: str, stat_date: str, category: str = "",
+                       manager_id: str = "", lookback_months: int = 13) -> list[dict]:
+    """读取全市场新发列表并按主产品去重；供事件列表与发行专题共用。"""
+    where = ["m.version_id=?", "m.issue_start IS NOT NULL", "m.issue_start <= ?"]
+    params: list[Any] = [vid, stat_date]
+    if category and category != "all":
+        where.append("m.category_code=?")
+        params.append(category)
+    if manager_id:
+        mgr = one(conn.execute("SELECT manager_name FROM dim_manager WHERE version_id=? AND manager_id=?",
+                               (vid, manager_id)))
+        if mgr and mgr.get("manager_name"):
+            where.append("m.manager_name=?")
+            params.append(mgr["manager_name"])
+        else:
+            where.append("1=0")
+    base_where = " AND ".join(where)
+    all_rows = rows(conn.execute(
+        f"""SELECT m.* FROM fact_issue_market m
+            WHERE {base_where}
+            AND m.issue_start >= date(?, ?)
+            ORDER BY m.issue_start DESC, m.fund_code""",
+        (*params, stat_date, f"-{int(lookback_months)} months")))
+    best: dict[str, dict] = {}
+    for d in all_rows:
+        k = d.get("group_key") or f"{d.get('manager_name') or ''}|{d.get('fund_name') or d.get('fund_code')}"
+        cur = best.get(k)
+        if cur is None:
+            best[k] = d
+            continue
+        better = (
+            (d.get("establish_date") is not None, d.get("raised_amount_yi") is not None,
+             -int(d.get("fund_code") or 0))
+            > (cur.get("establish_date") is not None, cur.get("raised_amount_yi") is not None,
+               -int(cur.get("fund_code") or 0))
+        )
+        if better:
+            best[k] = d
+    deduped = sorted(best.values(), key=lambda x: (x.get("issue_start") or "", x.get("fund_code") or ""), reverse=True)
+    for d in deduped:
+        d["category_name"] = CAT_NAME.get(d["category_code"], d["category_text"] or d["category_code"] or "未分类")
+        d["fund_id"] = None
+        d["raised_amount_yi"] = round(d["raised_amount_yi"], 4) if d.get("raised_amount_yi") is not None else None
+    return deduped
+
+
+def _issue_list_market(conn: sqlite3.Connection, vid: str, days: int = 90, category: str = "",
+                       manager_id: str = "", stat_date: str | None = None) -> dict:
+    """全市场公开新发列表口径；不依赖 dim_fund 外键，单独表存储。"""
+    stat_date = stat_date or latest_stat_date(conn, vid)
+    if not _table_exists(conn, "fact_issue_market"):
+        return dict(stat_date=stat_date, days=days, scope="market", issued=[], established=[],
+                    trend_issue=[], trend_establish=[], category_mix=[], manager_ranking=[],
+                    note="当前数据尚未构建全市场新发表，请执行一次真实数据采集；样本口径可切换到产品样本。")
+    deduped = _market_issue_rows(conn, vid, stat_date, category, manager_id, lookback_months=13)
+    cutoff = (pd.Timestamp(stat_date) - pd.Timedelta(days=int(days))).strftime("%Y-%m-%d")
+    data = [dict(d) for d in deduped if (d.get("issue_start") or "") >= cutoff]
+    # 发行按募集起始日归窗；成立按公告成立日归窗，避免“上月发行、本月成立”被漏掉
+    issued = [d for d in deduped if d["status"] == "发行中"]
+    established = [d for d in deduped if d.get("establish_date")
+                   and cutoff <= d["establish_date"] <= stat_date]
+    trend: dict[str, int] = {}
+    for d in deduped:
+        if d.get("issue_start"):
+            trend[d["issue_start"][:7]] = trend.get(d["issue_start"][:7], 0) + 1
+    estab_trend: dict[str, dict] = {}
+    for d in deduped:
+        if d.get("establish_date") and d["establish_date"] <= stat_date:
+            m = d["establish_date"][:7]
+            a = estab_trend.setdefault(m, dict(month=m, establish_count=0, raised_yi=0.0))
+            a["establish_count"] += 1
+            a["raised_yi"] += d.get("raised_amount_yi") or 0
+    mix: dict[str, int] = {}
+    for d in established:
+        mix[d["category_code"]] = mix.get(d["category_code"], 0) + 1
+    agg: dict[str, dict] = {}
+    for d in established:
+        k = d.get("manager_name") or "未披露管理人"
+        a = agg.setdefault(k, dict(manager_id=None, manager_name=k, count=0, raised_yi=0.0))
+        a["count"] += 1
+        a["raised_yi"] += d.get("raised_amount_yi") or 0
+    manager_ranking = sorted(agg.values(), key=lambda x: (-x["count"], -x["raised_yi"]))[:10]
+    for x in manager_ranking:
+        x["raised_yi"] = round(x["raised_yi"], 2)
+    return dict(stat_date=stat_date, days=days, scope="market",
+                issued=issued, established=established,
+                trend_issue=[dict(month=k, issue_count=v) for k, v in sorted(trend.items())],
+                trend_establish=[dict(month=k, establish_count=v["establish_count"], raised_yi=round(v["raised_yi"], 2))
+                                 for k, v in sorted(estab_trend.items())],
+                category_mix=[dict(category_code=k, category_name=CAT_NAME.get(k, k), count=v)
+                              for k, v in sorted(mix.items(), key=lambda x: -x[1])],
+                manager_ranking=manager_ranking,
+                note="全市场公开新发列表，来源东方财富天天基金；按主产品去重（A/C 份额合并计数），募集份额取该组披露值。该口径不是 AMAC 官方统计，也不等同于产品明细样本。")
+
+
+def issue_analysis(conn: sqlite3.Connection, vid: str, months: int = 24, stat_date: str | None = None,
+                   category: str = "", manager_id: str = "") -> dict:
+    """发行市场专题：节奏、结构、集中度与头部产品。市场公开列表口径。"""
+    stat_date = stat_date or latest_stat_date(conn, vid)
+    months = max(12, min(int(months), 36))
+    if not _table_exists(conn, "fact_issue_market"):
+        return dict(stat_date=stat_date, months=months, scope="market", monthly=[],
+                    category_summary=[], top_products=[], top_managers=[],
+                    summary={}, concentration={}, note="当前数据尚未构建全市场新发表。")
+    deduped = _market_issue_rows(conn, vid, stat_date, category, manager_id,
+                                 lookback_months=max(37, months + 13))
+    if not deduped:
+        return dict(stat_date=stat_date, months=months, scope="market", monthly=[],
+                    category_monthly=[], category_summary=[], top_products=[], top_managers=[],
+                    summary={}, concentration={}, note="当前数据或筛选条件下没有全市场新发数据；样例数据不含该表数据。")
+    end = pd.Timestamp(stat_date)
+    periods = list(pd.period_range(end=end, periods=months, freq="M"))
+    cur_periods = set(str(p) for p in pd.period_range(end=end, periods=12, freq="M"))
+    prev_periods = set(str(p) for p in pd.period_range(end=end, periods=24, freq="M")[:12])
+
+    monthly: dict[str, dict] = {str(p): dict(month=str(p), issue_count=0, establish_count=0, raised_yi=0.0)
+                                for p in periods}
+    cat_monthly: dict[tuple[str, str], dict] = {}
+    for d in deduped:
+        im = (d.get("issue_start") or "")[:7]
+        if im in monthly:
+            monthly[im]["issue_count"] += 1
+        em = (d.get("establish_date") or "")[:7]
+        if em in monthly:
+            r = d.get("raised_amount_yi") or 0
+            monthly[em]["establish_count"] += 1
+            monthly[em]["raised_yi"] += r
+            key = (em, d.get("category_code") or "OTHER")
+            a = cat_monthly.setdefault(key, dict(month=em, category_code=key[1],
+                                                 category_name=d.get("category_name") or "未分类",
+                                                 establish_count=0, raised_yi=0.0))
+            a["establish_count"] += 1
+            a["raised_yi"] += r
+
+    cur = [d for d in deduped if (d.get("establish_date") or "")[:7] in cur_periods]
+    prev = [d for d in deduped if (d.get("establish_date") or "")[:7] in prev_periods]
+
+    def total(rows: list[dict], key: str = "raised_amount_yi") -> float:
+        return round(sum((d.get(key) or 0) for d in rows), 2)
+
+    def yoy(cur_v: float, prev_v: float):
+        return round((cur_v / prev_v - 1) * 100, 2) if prev_v else None
+
+    cat_agg: dict[str, dict] = {}
+    mgr_agg: dict[str, dict] = {}
+    for d in cur:
+        c = d.get("category_code") or "OTHER"
+        a = cat_agg.setdefault(c, dict(category_code=c, category_name=d.get("category_name") or c,
+                                       count=0, raised_yi=0.0))
+        a["count"] += 1
+        a["raised_yi"] += d.get("raised_amount_yi") or 0
+        k = d.get("manager_name") or "未披露管理人"
+        m = mgr_agg.setdefault(k, dict(manager_name=k, count=0, raised_yi=0.0))
+        m["count"] += 1
+        m["raised_yi"] += d.get("raised_amount_yi") or 0
+    raised_total = sum((d.get("raised_amount_yi") or 0) for d in cur)
+    cat_summary = sorted(cat_agg.values(), key=lambda x: (-x["raised_yi"], -x["count"]))
+    for x in cat_summary:
+        x["raised_yi"] = round(x["raised_yi"], 2)
+        x["share_pct"] = round(x["raised_yi"] / raised_total * 100, 2) if raised_total else None
+    mgr_sorted = sorted(mgr_agg.values(), key=lambda x: (-x["raised_yi"], -x["count"]))
+    top_managers = [dict(x) for x in mgr_sorted[:10]]
+    for x in top_managers:
+        x["raised_yi"] = round(x["raised_yi"], 2)
+        x["share_pct"] = round(x["raised_yi"] / raised_total * 100, 2) if raised_total else None
+    shares = [((x["raised_yi"] / raised_total) if raised_total else 0) for x in mgr_sorted]
+    concentration = dict(
+        manager_count=len(mgr_sorted),
+        top5_share_pct=round(sum(shares[:5]) * 100, 2) if raised_total else None,
+        top10_share_pct=round(sum(shares[:10]) * 100, 2) if raised_total else None,
+        hhi=round(sum(s * s for s in shares) * 10000, 1) if raised_total else None,
+    )
+    top_products = sorted([d for d in cur if (d.get("raised_amount_yi") or 0) > 0],
+                          key=lambda x: -(x.get("raised_amount_yi") or 0))[:10]
+    top_products = [dict(fund_code=d.get("fund_code"), fund_name=d.get("fund_name"),
+                         manager_name=d.get("manager_name"), category_name=d.get("category_name"),
+                         establish_date=d.get("establish_date"), raised_amount_yi=round(d.get("raised_amount_yi") or 0, 2))
+                    for d in top_products]
+    cur_months = [monthly[str(p)] for p in periods]
+    for m in cur_months:
+        m["raised_yi"] = round(m["raised_yi"], 2)
+        m["avg_raised_yi"] = round(m["raised_yi"] / m["establish_count"], 2) if m["establish_count"] else None
+    peak = max([m for m in cur_months[-12:]], key=lambda x: x["establish_count"], default=None)
+    summary = dict(
+        issue_count=sum(m["issue_count"] for m in cur_months[-12:]),
+        establish_count=len(cur),
+        raised_yi=round(raised_total, 2),
+        avg_raised_yi=round(raised_total / len(cur), 2) if cur else None,
+        prev_establish_count=len(prev),
+        prev_raised_yi=total(prev),
+        establish_count_yoy_pct=yoy(len(cur), len(prev)),
+        raised_yi_yoy_pct=yoy(raised_total, total(prev)),
+        peak_month=peak["month"] if peak else None,
+        peak_count=peak["establish_count"] if peak else None,
+    )
+    cat_monthly_rows = sorted(cat_monthly.values(), key=lambda x: (x["month"], x["category_code"]))
+    for x in cat_monthly_rows:
+        x["raised_yi"] = round(x["raised_yi"], 2)
+    return dict(stat_date=stat_date, months=months, scope="market",
+                monthly=cur_months, category_monthly=cat_monthly_rows,
+                category_summary=cat_summary, top_products=top_products,
+                top_managers=top_managers, concentration=concentration, summary=summary,
+                note="发行专题基于全市场公开新发列表，按主产品去重；同比为近 12 个月 vs 前 12 个月，集中度按管理人募集规模计算。不是 AMAC 官方统计，也不等同于产品样本。")
+
+
+def _table_exists(conn: sqlite3.Connection, table: str) -> bool:
+    return conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (table,)).fetchone() is not None
 
 
 def _issue_manager_rank(established: list[dict]) -> list[dict]:

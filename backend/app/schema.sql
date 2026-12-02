@@ -231,6 +231,26 @@ CREATE TABLE IF NOT EXISTS fact_issue (
     PRIMARY KEY (version_id, issue_id)
 );
 
+CREATE TABLE IF NOT EXISTS fact_issue_market (
+    version_id      TEXT NOT NULL,
+    issue_id        TEXT NOT NULL,
+    fund_code       TEXT,
+    fund_name       TEXT,
+    group_key       TEXT,
+    manager_name    TEXT,
+    manager_person  TEXT,
+    category_code   TEXT,
+    category_text   TEXT,
+    issue_start     TEXT,
+    issue_end       TEXT,
+    establish_date  TEXT,
+    raised_amount_yi REAL,
+    status          TEXT,
+    source          TEXT,
+    source_url      TEXT,
+    PRIMARY KEY (version_id, issue_id)
+);
+
 CREATE TABLE IF NOT EXISTS fact_fund_perf (
     version_id      TEXT NOT NULL,
     fund_id         TEXT NOT NULL,

@@ -36,7 +36,6 @@ export default function Reports() {
       title,
       scenario: key,
       filters: { stat_date: statDate, category, manager },
-      data_version: meta?.version?.version_id,
       stat_period: statDate,
       summary: bullets.map((b) => b.text).join('\n'),
       metrics: { bullet_count: bullets.length },
@@ -51,8 +50,8 @@ export default function Reports() {
         eyebrow="Research Output"
         hint={{
           title: '把看板结论固化为可复核的研究记录',
-          body: '每条结论都带数据依据与统计截止日；导出文件包含口径说明页，研究记录保存当时的筛选条件与数据版本，避免后续数据更新后无法回溯。',
-          points: ['结论带统计截止日与筛选条件', '导出文件含口径说明页', '保存的记录保留当时的数据版本'],
+          body: '每条结论都带数据依据与统计截止日；导出文件包含口径说明页，研究记录保存当时的筛选条件与统计期，便于后续复核。',
+          points: ['结论带统计截止日与筛选条件', '导出文件含口径说明页', '保存的记录保留当时的统计期与筛选条件'],
           label: '研究记录',
         }}
         meta={[{ label: '统计截止', value: dayLabel(statDate) }]}
@@ -68,7 +67,6 @@ export default function Reports() {
       <div className="card px-5 py-4">
         <div className="flex flex-wrap items-center gap-x-6 gap-y-1 text-[10.5px] text-muted">
           <span>统计截止 <span className="num text-ink-2">{dayLabel(statDate)}</span></span>
-          <span>数据版本 <span className="num text-ink-2">{meta?.version?.version_id}</span></span>
           <span>筛选 <span className="text-ink-2">{category === 'all' ? '全部一级分类' : meta?.categories.find((c: any) => c.category_code === category)?.category_name}</span> · <span className="text-ink-2">{manager ? meta?.managers.find((m: any) => m.manager_id === manager)?.manager_name : '全部管理人'}</span></span>
           {saved && <Badge tone="accent">已保存：{saved}</Badge>}
         </div>
@@ -126,7 +124,7 @@ export default function Reports() {
           className="xl:col-span-2"
           eyebrow="研究记录"
           title="已保存的结论"
-          note="记录包含保存时的筛选条件、数据版本与统计期。"
+          note="记录包含保存时的筛选条件与统计期。"
           right={<Badge tone="neutral">{notes.data?.items?.length ?? 0} 条</Badge>}
         >
           {!notes.data?.items?.length ? (
@@ -139,7 +137,7 @@ export default function Reports() {
                     <div>
                       <div className="text-[12px] text-ink">{n.title}</div>
                       <div className="num mt-0.5 text-[9.5px] text-muted">
-                        {n.scenario} · 统计期 {n.stat_period} · 版本 {n.data_version?.slice(0, 16)} · {n.created_at}
+                        {n.scenario} · 统计期 {n.stat_period} · {n.created_at}
                       </div>
                     </div>
                     <button className="btn btn-ghost text-[10.5px] text-brick" onClick={async () => { await api.deleteNote(n.note_id); notes.reload() }}>
@@ -160,11 +158,12 @@ export default function Reports() {
           )}
         </Card>
 
-        <Card eyebrow="导出中心" title="带口径说明的数据包" note="所有导出均带数据版本与口径页，便于复核。">
+        <Card eyebrow="导出中心" title="带口径说明的数据包" note="所有导出均带统计截止日与口径说明页，便于复核。">
           <div className="space-y-2">
             <ExportRow title="基金明细（Excel）" desc="筛选后的产品池 + 口径说明页" href={exportUrl('/reports/export/funds', { category, manager_id: manager, fmt: 'xlsx' })} />
             <ExportRow title="基金明细（CSV）" desc="便于二次分析，UTF-8 BOM" href={exportUrl('/reports/export/funds', { category, manager_id: manager, fmt: 'csv' })} />
             <ExportRow title="市场专题（Excel）" desc="核心指标/结构/趋势/排名/增长贡献 五个工作表" href={exportUrl('/reports/export/market')} />
+            <ExportRow title="发行专题（Excel）" desc="月度趋势/分类结构/头部产品/管理人集中度/口径说明" href={exportUrl('/reports/export/issues', { category, manager_id: manager })} />
             <ExportRow
               title="同业对比（Excel）"
               desc={sel.length ? `已选 ${sel.length} 只产品（${sel.slice(0, 3).join('、')}${sel.length > 3 ? '…' : ''}）` : '需先在产品池/对比页勾选产品'}

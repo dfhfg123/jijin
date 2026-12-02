@@ -62,7 +62,6 @@ def health():
         act = active_version(conn)
         tag = ("真实数据（AMAC 官方月报 + 东方财富公开接口）" if act and not act["is_sample"] else SAMPLE_TAG)
         return dict(status="ok", app=APP_NAME, sample_tag=tag,
-                    active_version=act["version_id"] if act else None,
                     stat_period=act["stat_period"] if act else None)
     finally:
         conn.close()

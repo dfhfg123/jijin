@@ -13,7 +13,7 @@ from pathlib import Path
 import pandas as pd
 
 from app.config import DB_PATH
-from app.database import active_version, connect, init_db, new_version_id
+from app.database import active_version, connect, init_db, new_version_id, prune_versions
 from app.pipeline import metrics
 from app.pipeline.live.build import build_dataset
 from app.pipeline.live import amac, eastmoney, universe  # noqa: F401  (便于外部引用)
@@ -113,7 +113,7 @@ def run_live_update(trigger: str = "manual", activate: bool = True, limit: int =
         failed_checks = int((recon["status"] == "fail").sum()) if recon is not None and not recon.empty else 0
         if failed_checks:
             activate = False
-            _update_run(run_id, 94, "校验未通过", f"{failed_checks} 项对账失败，版本将不自动生效")
+            _update_run(run_id, 94, "校验未通过", f"{failed_checks} 项对账失败，当前数据不会被替换")
 
         main = connect()
         try:
@@ -137,7 +137,7 @@ def run_live_update(trigger: str = "manual", activate: bool = True, limit: int =
                     created_at=datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
                     raw_hash=fp, status="active" if activate else "archived",
                     sources=sources, notes="AMAC 官方月报（市场级） + 东方财富公开接口（产品级代表性样本）")
-        _update_run(run_id, 96, "版本化落库", f"写入 {vid}，共 {sum(len(v) for v in tables.values())} 行")
+        _update_run(run_id, 96, "写入当前数据", f"共 {sum(len(v) for v in tables.values())} 行")
         counts = _write_version(DB_PATH, vid, tables, meta, quality, dataset["stats"],
                                 dataset["profile"], is_sample=0, sources=sources,
                                 notes=meta["notes"])
@@ -160,9 +160,11 @@ def run_live_update(trigger: str = "manual", activate: bool = True, limit: int =
                              (datetime.now().strftime("%Y-%m-%d %H:%M:%S"),) * 2)
                 conn.execute("UPDATE data_source SET status='采集工具', last_success_at=? WHERE source_id='AKSHARE'",
                              (datetime.now().strftime("%Y-%m-%d %H:%M:%S"),))
+            if activate:
+                prune_versions(conn, vid)
         finally:
             conn.close()
-        _update_run(run_id, 100, "完成", f"看板已切换到 {vid}" if activate else f"已生成 {vid}（未生效）")
+        _update_run(run_id, 100, "完成", "当前数据已更新，看板已刷新" if activate else "已生成预览（未替换当前数据）")
         return run_id
     except Exception as exc:
         conn = connect()
@@ -178,7 +180,7 @@ def run_live_update(trigger: str = "manual", activate: bool = True, limit: int =
 
 def preview_live(limit: int = 0, amac_months: int = 90, force_bulk: bool = False,
                  force_deep: bool = False) -> dict:
-    """用本地缓存深度数据快速重算，生成与生效版本的差异预览（不切换）。"""
+    """用本地缓存深度数据快速重算，生成与当前数据的差异预览（不替换）。"""
     init_db()
     if limit <= 0:
         conn0 = connect()
@@ -205,7 +207,7 @@ def preview_live(limit: int = 0, amac_months: int = 90, force_bulk: bool = False
     tables["source_snapshot"] = _source_rows(dataset["snapshots"], vid)
     meta = dict(version_no=next_no, label="真实数据预览", stat_period=dataset["latest_stat_date"],
                 created_at=datetime.now().strftime("%Y-%m-%d %H:%M:%S"), raw_hash=_fingerprint(dataset),
-                status="preview", sources=[], notes="真实数据预览，未生效")
+                status="preview", sources=[], notes="真实数据预览，未替换当前数据")
     _write_version(tmp, vid, tables, meta, dataset["quality"], dataset["stats"],
                    dataset["profile"], is_sample=0, sources=[], notes="预览")
     diff = {"tables": [], "totals": dict(added=0, updated=0, removed=0, unchanged=0)}

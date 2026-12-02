@@ -1,6 +1,6 @@
 # 真实数据接入（AMAC 官方 + 东方财富公开接口）
 
-> 当前生效版本：`V012-20261202121552`，统计截止 `2026-09-30`。
+> 当前数据集：统计截止 `2026-09-30`。系统只维护一套当前数据，更新时原子替换。
 > 市场级为**官方行业统计口径**；产品级为**代表性样本**，样本加总不等于全市场。
 
 ## 1. 为什么是「官方基础源 + 公开接口补齐产品级」
@@ -99,12 +99,13 @@
 | `fact_fund_latest` | 东财全量净值 | 份额 × 最新估值日快照（约 25,328 行） |
 | `fact_fund_perf` | 由 NAV 计算 | 区间收益/波动/回撤；同一区间、复权累计 |
 | `fact_manager_rank` | 由产品样本汇总 | 季度 × 管理人；非货币规模/排名 |
-| `fact_issue` | 东财新发 | 发行/成立事件 |
+| `fact_issue` | 东财新发 | 样本命中的发行/成立事件（96 条） |
+| `fact_issue_market` | 东财 `new_funds.csv` | 全市场份额级披露，按 `group_key` 去重后 3,768 主产品 |
 | `coverage_stat` | 计算 | 分类/总量：样本只数、样本规模、官方值、覆盖率 |
 | `reconciliation_result` | 计算 | 六分类加总、样本≤官方、规模正数 |
 | `source_snapshot` | 采集 | 每次请求的 URL、时间、SHA256、行数、解析器版本 |
 
-## 5. 一次「采集并生成新版本」
+## 5. 一次数据更新
 
 ```
 AMAC 月报列表 → 下载/解析 80 期 PDF（2020-02 ~ 2026-09）
@@ -115,46 +116,90 @@ AMAC 月报列表 → 下载/解析 80 期 PDF（2020-02 ~ 2026-09）
       ↓
 清洗/校验/分类归一 → 指标计算 → `coverage_stat` / `reconciliation_result`
       ↓
-写新 dataset_version（不覆盖旧版本）
+原子替换当前数据集（不保留历史批次）
       ↓
-对账失败则 activate=False；通过则切换 active
+对账失败则不替换；通过则刷新看板
 ```
 
 ### 5.1 入口
 
-- 页面：**数据中心 → 真实数据接入 → 采集并生成新版本**
+- 页面：**数据中心 → 数据预览 / 采集并更新数据**
 - API：
-  - `POST /api/data/live/preview`：构建临时版本并返回 diff，不切换；
-  - `POST /api/data/live/update`：后台执行采集，`activate` 默认 true；
+  - `POST /api/data/live/preview`：构建临时结果并返回差异，不改当前数据；
+  - `POST /api/data/live/update`：后台执行采集，成功后替换当前数据；
 - 命令行：
 
 ```bash
 # 采集并激活（默认 1,200 只样本 / 90 期月报）
 ../.venv/bin/python backend/scripts/live_update.py
-# 只预览，不写版本
+# 只预览，不改当前数据
 ../.venv/bin/python backend/scripts/live_update.py --preview
-# 小样本验收
-../.venv/bin/python backend/scripts/live_update.py --limit 300 --amac-months 45 --no-activate
+# 小样本验收（只预览，不改当前数据）
+../.venv/bin/python backend/scripts/live_update.py --limit 300 --amac-months 45 --preview
 ```
 
-### 5.2 幂等、版本与回滚
+### 5.2 幂等与失败保护
 
 - 采集前计算原始内容指纹 `raw_hash`；指纹相同且非强制时，预览直接标记 `same_as_active`；
-- 每次更新写入新 `dataset_version`，版本号共享 `V001…` 序列；
-- 旧版本归档保留，数据中心可一键切回（含样例版本）；
-- 失败运行记录 `ingest_run`，看板继续读取上一个生效版本，不会空白。
+- 成功后原子替换当前数据集，**不保留历史批次，也不提供版本切换**；
+- 失败运行记录 `ingest_run`，当前数据保持不变，看板不会空白；
+- 若需要保留更新前的数据，应在执行更新前备份 `dashboard.db`。
 
 ## 6. 质量与对账
 
 | 检查 | 规则 | 失败处理 |
 | --- | --- | --- |
-| `SIX_CATEGORY_SUM` | 六分类规模加总 = 官方合计，误差 < 0.05% | 不激活新版本 |
+| `SIX_CATEGORY_SUM` | 六分类规模加总 = 官方合计，误差 < 0.05% | 不替换当前数据 |
 | `TRACKED_LE_OFFICIAL` | 样本规模 ≤ 官方全市场 | 不激活 |
 | `FUND_SCALE_POSITIVE` | 季度规模/份额/净值 > 0 | 剔除异常行 |
 | 字段/日期/分类 | 缺失、无法解析、未知分类 | 置空/归一/记录 `data_quality_issue` |
 
-当前 V012：错误 0，警告 2（80 只缺少成立日、2 条发行日期异常），提示 1（QDII 子类归入其他）。
+当前数据：错误 0，警告 2（80 只缺少成立日、2 条发行日期异常），提示 1（QDII 子类归入其他）。
 所有问题可在「数据中心 → 质量检查 / 质量问题清单」查看。
+
+## 6.1 数据新鲜度与覆盖 SLA
+
+`GET /api/data/freshness` 以当前数据为对象，只读计算以下检查项；不写表、不改当前数据。
+
+| 检查项 | 数据来源 | 阈值（默认） | 状态含义 |
+| --- | --- | --- | --- |
+| `amac_market` | `fact_market_monthly` / `fact_market_total_monthly` 最大期末日 | 90 天关注 / 180 天异常 | 市场月报是否滞后 |
+| `product_scale` | `fact_fund_monthly` 最大统计期 | 180 / 240 天 | 季度规模是否过期 |
+| `nav_snapshot` | `fact_fund_nav` 最大净值日，回退 `fact_fund_latest` | 10 / 30 天 | 净值是否及时 |
+| `sample_coverage` | `coverage_stat(scope='total')` | <5% 关注 / <2% 异常 | 产品样本代表性 |
+| `manager_coverage` | `coverage_stat(scope='manager')` | <95% / <80% | 管理人覆盖家数 |
+| `quality` | `dataset_version.quality_json` | error=0 | 质量问题不升级 warning |
+| `reconciliation` | `reconciliation_result` | 全部 pass | 官方口径对账 |
+| `ingest_run` | 最近 `status='success'` 运行 | 48 / 168 小时 | 采集链路是否在运行 |
+
+阈值定义在 `backend/app/api/datacenter.py::FRESHNESS_THRESHOLDS`，可按运营节奏调整。
+页面对应「数据中心 → 数据 SLA → 新鲜度与覆盖检查」。
+
+## 6.2 全市场新发事件表（`fact_issue_market`）
+
+页面「新发与成立」默认展示**全市场公开新发列表**，与产品明细样本分开存储，避免把 1,200 只样本的新发数量误当成全市场。
+
+- 原始文件：`data/raw/live/eastmoney/bulk/<date>/new_funds.csv`；
+- 解析全部行（当前：7,313 条份额级披露，去重后 3,768 只主产品）；
+- 去重键 `group_key = 发行公司 + 去份额后缀后的产品名`，A/C 份额合并计数；
+- `募集份额` 取该组披露值，避免 A/C 重复加总；
+- 事件按事件发生日归属，且 `issue_start` / `establish_date` 均不得超过统计截止日；
+- `scope=market` 无产品详情下钻；`scope=sample` 才使用 `fact_issue` 的 96 条样本命中事件。
+
+口径差异会显示在页面顶部：全市场列表来源东方财富天天基金，不是 AMAC 官方统计；产品样本口径只覆盖跟踪样本。
+
+## 6.3 发行专题与导出
+
+`GET /api/issues/analysis?stat_date=&months=24&category=&manager_id=` 在全市场新发列表上计算：
+
+- 近 24 个月月度发行/成立事件与成立募集规模；
+- 近 12 个月同比、平均单只募集、峰值月份；
+- 分类募集结构与 TOP 产品；
+- 管理人募集规模集中度（TOP5 / TOP10 / HHI）。
+
+页面「新发与成立」在全市场口径下追加「B4 · 发行专题」；产品样本口径不展示该专题，避免混用。
+
+`GET /api/reports/export/issues` 导出五个工作表：月度趋势、分类结构、头部产品、管理人集中度、口径说明。
 
 ## 7. 已知限制与生产化建议
 
@@ -163,12 +208,12 @@ AMAC 月报列表 → 下载/解析 80 期 PDF（2020-02 ~ 2026-09）
    当前以 `(季度申购份额 − 季度赎回份额) × 期末单位净值` 估算净流入，页面已改为季度口径；
    `gmbd` 中混入的成立日/临时公告日伪季度行已在解析层剔除。
 3. **最新净值只有快照**：官方/东财都只保证最新估值日，历史净值靠逐只抓取，需从上线日起持续累积。
-4. **SQLite 全版本复制不可持续**：真实全量（约 2.8 万份额 × 10 年）应改为分区/增量 + 分析型数据库；
+4. **SQLite 全量复制不可持续**：真实全量（约 2.8 万份额 × 10 年）应改为分区/增量 + 分析型数据库；
    当前 SQLite 适合演示与验收。
 5. **授权**：东财公开接口仅用于研究演示；正式生产必须替换为持牌数据商，保留 `source_snapshot` 与授权说明。
 6. **管理人数量口径**：首页 165 家为 AMAC 官方；东财公司页 215 家为「天天基金口径」，用于产品归属/公司对比，不混用。
 
-## 8. 验收核对（V012）
+## 8. 验收核对（当前数据）
 
 ```bash
 curl -s localhost:8000/api/market/overview | jq '.kpis[] | {key,value,unit,mom_pct}'

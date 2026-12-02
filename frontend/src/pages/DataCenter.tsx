@@ -12,37 +12,36 @@ const CAT_LABEL: Record<string, string> = {
 export default function DataCenter() {
   const { meta } = useDash()
   const sources = useApi(() => api.sources(), [])
-  const versions = useApi(() => api.versions(), [])
   const quality = useApi(() => api.quality(), [])
   const runs = useApi(() => api.runs({ limit: 10 }), [])
   const raw = useApi(() => api.rawFiles(), [])
   const live = useApi(() => api.profile(), [])
   const coverage = useApi(() => api.coverage(), [])
+  const freshness = useApi(() => api.freshness(), [])
   const recon = useApi(() => api.reconciliation(), [])
   const legacy = useApi(() => api.legacy({ limit: 18 }), [])
   const [latestQ, setLatestQ] = useState('')
   const latest = useApi(() => api.latest({ limit: 30, q: latestQ }), [latestQ])
   const assumptions = useApi(() => api.assumptions(), [])
 
-  const [job, setJob] = useState<'preview' | 'update' | 'live' | null>(null)
+  const [job, setJob] = useState<'live' | null>(null)
   const [liveMsg, setLiveMsg] = useState<string | null>(null)
   const [pvBusy, setPvBusy] = useState(false)
   const [activeRun, setActiveRun] = useState<string | null>(null)
   const [msg, setMsg] = useState<string | null>(null)
   const [err, setErr] = useState<string | null>(null)
   const [importMsg, setImportMsg] = useState<string | null>(null)
-  const [showPreview, setShowPreview] = useState(true)
   const timer = useRef<number | null>(null)
 
   const latestRun = runs.data?.items?.[0]
 
   const poll = () => {
     runs.reload()
-    versions.reload()
     quality.reload()
     sources.reload()
     live.reload()
     coverage.reload()
+    freshness.reload()
     recon.reload()
     legacy.reload()
     latest.reload()
@@ -67,35 +66,9 @@ export default function DataCenter() {
         && (latestRun.status === 'success' || latestRun.status === 'failed')) {
       if (timer.current) window.clearInterval(timer.current)
       setJob(null)
-      setMsg(latestRun.status === 'success' ? '任务完成：数据版本已更新，全部看板已自动切换到新版本。' : `任务失败：${latestRun.log || '请查看运行日志'}`)
+      setMsg(latestRun.status === 'success' ? '任务完成：全部看板已按最新数据刷新。' : `任务失败：${latestRun.log || '请查看运行日志'}`)
     }
   }, [latestRun, job, activeRun])
-
-  const doPreview = async () => {
-    setErr(null)
-    setMsg(null)
-    try {
-      const r = await api.preview()
-      setActiveRun(r.run_id)
-      setJob('preview')
-      setMsg(r.message)
-    } catch (e: any) {
-      setErr(e.message)
-    }
-  }
-
-  const doUpdate = async () => {
-    setErr(null)
-    setMsg(null)
-    try {
-      const r = await api.update({ mode: 'incremental' })
-      setActiveRun(r.run_id)
-      setJob('update')
-      setMsg(r.message)
-    } catch (e: any) {
-      setErr(e.message)
-    }
-  }
 
   const doLivePreview = async () => {
     setErr(null)
@@ -103,7 +76,7 @@ export default function DataCenter() {
     setLiveMsg('正在构建预览（AMAC 解析 + 东财缓存重算），约需 30–90 秒…')
     try {
       const r = await api.livePreview({})
-      setLiveMsg(`预览完成：官方覆盖 ${r.profile?.period_count ?? '—'} 个月，样本主产品 ${fmtInt(r.profile?.fund_master)} 只，覆盖率 ${fmt(r.profile?.sample_coverage_pct, 2)}%；指纹${r.same_as_active ? '与生效版本一致' : '已变化'}。`)
+      setLiveMsg(`预览完成：官方覆盖 ${r.profile?.period_count ?? '—'} 个月，样本主产品 ${fmtInt(r.profile?.fund_master)} 只，覆盖率 ${fmt(r.profile?.sample_coverage_pct, 2)}%。`)
       coverage.reload()
       recon.reload()
     } catch (e: any) {
@@ -131,37 +104,35 @@ export default function DataCenter() {
     setImportMsg('上传中…')
     try {
       const r = await api.importFile(file)
-      setImportMsg(`已导入 ${file.name}：${r.message || r.file || '成功'}。可执行「更新预览」查看影响。`)
+      setImportMsg(`已导入 ${file.name}：${r.message || r.file || '成功'}。可点击「数据预览」查看影响。`)
       raw.reload()
     } catch (e: any) {
       setImportMsg(`导入失败：${e.message}`)
     }
   }
 
-  const preview = latestRun?.preview
-
   return (
     <div className="space-y-4">
       <PageHeader
         eyebrow="Data Operations"
         hint={{
-          title: '数据版本、质量与一键更新',
-          body: '导入原始文件 → 校验清洗 → 指标计算 → 生成新版本 → 切换看板。看板只按「生效版本」读取，图表无需逐页修改即可随新数据刷新。',
-          points: ['预览会完整重算并与生效版本逐表比对，不改动线上数据', '每次更新写入新版本，可回切/删除归档版本', '质量问题按错误/警告/提示分级，可追溯到规则与样本'],
+          title: '数据来源、质量与一键更新',
+          body: '导入原始文件 → 校验清洗 → 指标计算 → 更新当前数据集 → 看板自动刷新。图表无需逐页修改即可随新数据变化。',
+          points: ['预览会完整重算并与当前数据逐表比对，不改动线上数据', '更新后自动替换当前数据集，全部看板同步刷新', '质量问题按错误/警告/提示分级，可追溯到规则与样本'],
           label: '更新机制',
         }}
-        meta={[{ label: '生效版本', value: meta?.version?.version_no ? `V${String(meta.version.version_no).padStart(3, '0')}` : '—' }]}
+        meta={[{ label: '数据截止', value: dayLabel(meta?.latest_stat_date) }]}
         right={
           <>
             <button className="btn text-[11px]"
-              onClick={meta?.version?.is_sample ? doPreview : doLivePreview}
+              onClick={doLivePreview}
               disabled={!!job || pvBusy}>
-              {pvBusy ? '预览构建中…' : job === 'preview' ? '预览计算中…' : meta?.version?.is_sample ? '更新预览' : '真实数据预览'}
+              {pvBusy ? '预览构建中…' : '数据预览'}
             </button>
             <button className="btn btn-primary text-[11px]"
-              onClick={meta?.version?.is_sample ? doUpdate : doLiveUpdate}
+              onClick={doLiveUpdate}
               disabled={!!job || pvBusy}>
-              {job === 'live' ? '采集执行中…' : job === 'update' ? '更新执行中…' : meta?.version?.is_sample ? '一键更新数据' : '采集并生成新版本'}
+              {job === 'live' ? '采集执行中…' : '采集并更新数据'}
             </button>
           </>
         }
@@ -177,18 +148,64 @@ export default function DataCenter() {
         )}
 
         <div className="mt-3 grid grid-cols-2 gap-px border border-line bg-line md:grid-cols-4">
-          <Mini label="生效版本" value={meta?.version?.version_id?.slice(0, 16) || '—'} note={`统计期 ${dayLabel(meta?.latest_stat_date)}`} />
-          <Mini label="版本数量" value={fmtInt(versions.data?.items?.length)} unit="个" note="含归档版本" />
+          <Mini label="当前数据" value={meta?.version?.is_sample ? '样例' : '真实数据'} note={`统计截止 ${dayLabel(meta?.latest_stat_date)}`} />
+          <Mini label="数据来源" value={meta?.version?.is_sample ? '种子样例' : 'AMAC + 东方财富'} note={meta?.version?.is_sample ? '历史链路' : '官方月报 + 公开接口样本'} />
           <Mini label="质量状态" value={quality.data?.quality?.error ? `${quality.data.quality.error} 项错误` : '通过'} note={`${quality.data?.quality?.warn ?? 0} 项警告 · ${quality.data?.quality?.info ?? 0} 项提示`} tone={quality.data?.quality?.error ? 'text-brick' : 'text-accent'} />
           <Mini label="最近运行" value={latestRun?.status === 'success' ? '成功' : latestRun?.status === 'running' ? '运行中' : latestRun?.status || '—'} note={latestRun?.started_at?.slice(5, 16)} tone={latestRun?.status === 'success' ? 'text-accent' : undefined} />
         </div>
       </div>
 
       <Card
+        eyebrow="数据 SLA"
+        title="新鲜度与覆盖检查"
+        note="只读检查当前数据：市场月报、产品规模、净值快照、样本覆盖、质量与对账。阈值集中定义，取不到数据按需关注处理。"
+        right={<Badge tone={freshness.data?.overall === 'ok' ? 'accent' : freshness.data?.overall === 'error' ? 'brick' : 'gold'}>
+          {freshness.data?.overall === 'ok' ? 'SLA 正常' : freshness.data?.overall === 'error' ? 'SLA 异常' : '需关注'}
+        </Badge>}
+      >
+        <div className="mb-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-[10.5px] text-muted">
+          <span>检查时间 <span className="num text-ink-2">{freshness.data?.as_of || '—'}</span></span>
+          <span>通过 <span className="num text-accent">{freshness.data?.summary?.ok ?? 0}</span> · 关注 <span className="num text-[#8A6A2F]">{freshness.data?.summary?.warn ?? 0}</span> · 异常 <span className="num text-brick">{freshness.data?.summary?.error ?? 0}</span></span>
+        </div>
+        <div className="scroll-thin overflow-x-auto">
+          <table className="w-full table-dense min-w-[620px]">
+            <thead>
+              <tr>
+                <th>检查项</th>
+                <th>当前值</th>
+                <th>阈值</th>
+                <th className="text-right">状态</th>
+                <th>说明</th>
+              </tr>
+            </thead>
+            <tbody>
+              {(freshness.data?.checks || []).map((x: any) => (
+                <tr key={x.key}>
+                  <td className="text-[11px] text-ink-2">{x.label}</td>
+                  <td className="num text-[11px]">{x.display}</td>
+                  <td className="text-[10.5px] text-muted">{x.threshold}</td>
+                  <td className="text-right">
+                    <Badge tone={x.status === 'ok' ? 'accent' : x.status === 'error' ? 'brick' : 'gold'}>
+                      {x.status === 'ok' ? '正常' : x.status === 'error' ? '异常' : '关注'}
+                    </Badge>
+                  </td>
+                  <td className="text-[10px] leading-relaxed text-muted">{x.note}</td>
+                </tr>
+              ))}
+              {!(freshness.data?.checks || []).length && (
+                <tr><td colSpan={5}><Empty text="暂无 SLA 检查结果" /></td></tr>
+              )}
+            </tbody>
+          </table>
+        </div>
+        <CaliberNote>滞后天数按系统当前日期与数据期末日计算；产品规模为季度口径，净值取历史净值与快照最大估值日。覆盖率低只说明样本代表性有限，不等于数据错误。</CaliberNote>
+      </Card>
+
+      <Card
         eyebrow="真实数据接入"
         title="AMAC 官方月报 + 东方财富公开接口"
         note="市场级使用中基协官方月报；产品级使用东财公开接口的代表性样本。样本加总不等于全市场，首页基金总数采用官方主产品口径。"
-        right={<Badge tone={live.data?.is_sample ? 'navy' : 'accent'}>{live.data?.is_sample ? '当前为样例版本' : '当前为真实数据版本'}</Badge>}
+        right={<Badge tone={live.data?.is_sample ? 'navy' : 'accent'}>{live.data?.is_sample ? '当前为样例数据' : '当前为真实数据'}</Badge>}
       >
         <div className="grid grid-cols-2 gap-px border border-line bg-line md:grid-cols-4">
           <Mini label="官方统计期间" value={live.data?.profile?.period_start ? `${live.data.profile.period_start} → ${live.data.profile.period_end}` : '—'} note={`${live.data?.profile?.period_count ?? '—'} 期月报`} />
@@ -199,9 +216,9 @@ export default function DataCenter() {
         <div className="mt-3 flex flex-wrap items-center gap-2">
           <button className="btn text-[11px]" onClick={doLivePreview} disabled={!!job || pvBusy}>{pvBusy ? '预览构建中…' : '真实数据预览'}</button>
           <button className="btn btn-primary text-[11px]" onClick={doLiveUpdate} disabled={!!job}>
-            {job === 'live' ? '采集执行中…' : '采集并生成新版本'}
+            {job === 'live' ? '采集执行中…' : '采集并更新数据'}
           </button>
-          <span className="text-[10px] text-muted">采集会限流访问 AMAC 与东方财富公开接口；写入新版本后自动切换，原样例链路保留可回切。</span>
+          <span className="text-[10px] text-muted">采集会限流访问 AMAC 与东方财富公开接口；更新后自动替换当前数据，全部看板同步刷新。</span>
         </div>
         {liveMsg && <div className="mt-2 border border-accent/30 bg-accent/5 px-3 py-2 text-[10.5px] text-accent">{liveMsg}</div>}
         <div className="mt-3 grid grid-cols-1 gap-3 md:grid-cols-2">
@@ -248,124 +265,8 @@ export default function DataCenter() {
         <CaliberNote>AMAC 2025-11 起按六分类披露；更早月份保留封闭式/开放式旧口径，两套口径不能直接相加。QDII 归入“其他基金”的区域标签，不重复计入股票型。分类覆盖率为规模口径，管理人为家数口径。</CaliberNote>
       </Card>
 
-      <div className="grid grid-cols-1 gap-4 xl:grid-cols-5">
+      <div className="grid grid-cols-1 gap-4">
         <Card
-          className="xl:col-span-3"
-          eyebrow="样例/文件导入链路"
-          title="CSV 标准层更新（回归与离线导入）"
-          note="当前生效为真实数据时，此链路不会自动覆盖线上版本；用于样例回归、人工 CSV 导入与离线验收。真实数据采集请使用上方入口。"
-          right={<Badge tone={job ? 'gold' : 'accent'}>{job ? '后台执行中' : '空闲'}</Badge>}
-        >
-          <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
-            <div className="border border-line p-3">
-              <div className="flex items-center justify-between">
-                <span className="text-[12px] text-ink">样例链路预览</span>
-                <button className="btn text-[10.5px]" onClick={doPreview} disabled={!!job}>运行</button>
-              </div>
-              <p className="mt-1 text-[10.5px] leading-relaxed text-muted">读取 data/raw CSV，完整重算并与生效版本逐表比对，不改动线上数据。</p>
-            </div>
-            <div className="border border-line p-3">
-              <div className="flex items-center justify-between">
-                <span className="text-[12px] text-ink">样例链路更新</span>
-                <button className="btn text-[10.5px]" onClick={doUpdate} disabled={!!job}>运行</button>
-              </div>
-              <p className="mt-1 text-[10.5px] leading-relaxed text-muted">增量读取新增/变更 CSV；成功后切换版本，可用于回切样例或验证导入字段。</p>
-            </div>
-          </div>
-
-          {latestRun && (
-            <div className="mt-3 border border-line">
-              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line bg-[#F7F4EC] px-3 py-1.5 text-[11px]">
-                <span className="num text-ink-2">{latestRun.run_id}</span>
-                <span className="text-muted">{latestRun.mode === 'preview' ? '预览' : '更新'} · {latestRun.trigger} · {latestRun.started_at}</span>
-                <Badge tone={latestRun.status === 'success' ? 'accent' : latestRun.status === 'failed' ? 'brick' : 'gold'}>{latestRun.stage || latestRun.status}</Badge>
-              </div>
-              <div className="px-3 py-2">
-                <div className="h-1.5 w-full bg-[#EEEADF]">
-                  <div className="h-full bg-accent transition-all" style={{ width: `${latestRun.progress ?? 0}%` }} />
-                </div>
-                <div className="mt-1.5 flex items-center justify-between text-[10px] text-muted">
-                  <span>{latestRun.log || '—'}</span>
-                  <span className="num">{latestRun.progress ?? 0}%</span>
-                </div>
-                {latestRun.stats && Object.keys(latestRun.stats).length > 0 && (
-                  <div className="mt-2 flex flex-wrap gap-1.5">
-                    {Object.entries(latestRun.stats).slice(0, 12).map(([k, v]: any) => (
-                      <span key={k} className="chip">
-                        {k}: <span className="num text-ink-2">{typeof v === 'number' ? fmtInt(v) : String(v)}</span>
-                      </span>
-                    ))}
-                  </div>
-                )}
-              </div>
-            </div>
-          )}
-
-          {preview && (
-            <div className="mt-3">
-              <button className="mb-1.5 text-[11px] text-accent hover:underline" onClick={() => setShowPreview(!showPreview)}>
-                {showPreview ? '收起' : '展开'}最近一次预览结果
-              </button>
-              {showPreview && (
-                <div className="border border-line">
-                  {preview.diff?.totals ? (
-                    <div className="grid grid-cols-2 gap-px bg-line md:grid-cols-4">
-                      {[
-                        ['新增', preview.diff.totals.added, 'text-accent'],
-                        ['更新', preview.diff.totals.updated, 'text-navy'],
-                        ['剔除', preview.diff.totals.removed, 'text-brick'],
-                        ['未变化', preview.diff.totals.unchanged, 'text-muted'],
-                      ].map(([label, v, tone]: any) => (
-                        <div key={label} className="bg-surface px-3 py-2">
-                          <div className="text-[10px] uppercase tracking-[0.12em] text-muted">{label}</div>
-                          <div className={`num mt-0.5 text-[16px] ${tone}`}>{fmtInt(v ?? 0)}</div>
-                        </div>
-                      ))}
-                    </div>
-                  ) : (
-                    <div className="px-3 py-2 text-[11px] text-muted">当期为首个版本，无对比基准。</div>
-                  )}
-                  {Array.isArray(preview.diff?.tables) && preview.diff.tables.length > 0 && (
-                    <table className="w-full table-dense">
-                      <thead>
-                        <tr><th>指标表</th><th className="text-right">旧行数</th><th className="text-right">新行数</th><th className="text-right">新增</th><th className="text-right">更新</th><th className="text-right">剔除</th></tr>
-                      </thead>
-                      <tbody>
-                        {preview.diff.tables.map((t: any) => (
-                          <tr key={t.table}>
-                            <td className="text-[11px] text-ink-2">{t.label || t.table}</td>
-                            <td className="num text-right text-muted">{fmtInt(t.old_rows)}</td>
-                            <td className="num text-right">{fmtInt(t.new_rows)}</td>
-                            <td className="num text-right text-accent">{fmtInt(t.added)}</td>
-                            <td className="num text-right text-navy">{fmtInt(t.updated)}</td>
-                            <td className="num text-right text-brick">{fmtInt(t.removed)}</td>
-                          </tr>
-                        ))}
-                      </tbody>
-                    </table>
-                  )}
-                  <div className="flex flex-wrap items-center gap-x-4 gap-y-1 border-t border-line px-3 py-1.5 text-[10px] text-muted">
-                    <span>统计期 {dayLabel(preview.stat_period)}</span>
-                    <span>下一版本号 V{String(preview.next_version_no ?? 0).padStart(3, '0')}</span>
-                    <span>{preview.same_as_active ? '原始指纹与生效版本一致' : '原始指纹已变化'}</span>
-                    <span className="num">质量 {preview.quality?.error ?? 0}E / {preview.quality?.warn ?? 0}W / {preview.quality?.info ?? 0}I</span>
-                  </div>
-                  {Array.isArray(preview.warnings) && preview.warnings.length > 0 && (
-                    <ul className="border-t border-line bg-gold/5 px-3 py-1.5">
-                      {preview.warnings.map((w: string, i: number) => (
-                        <li key={i} className="text-[10px] leading-relaxed text-[#8A6A2F]">· {w}</li>
-                      ))}
-                    </ul>
-                  )}
-                </div>
-              )}
-            </div>
-          )}
-          <CaliberNote>更新为幂等操作：同一批原始文件重复执行不会产生重复记录；原始层文件保持不变，所有清洗与指标结果按版本隔离。</CaliberNote>
-        </Card>
-
-        <Card
-          className="xl:col-span-2"
           eyebrow="原始层"
           title="原始文件与导入"
           note={`增量文件放入 ${raw.data?.incoming_dir || 'data/raw/incoming'}，或在此上传 CSV。`}
@@ -398,37 +299,7 @@ export default function DataCenter() {
         </Card>
       </div>
 
-      <div className="grid grid-cols-1 gap-4 xl:grid-cols-2">
-        <Card eyebrow="数据版本" title="版本列表与切换" note="切换版本后，全部看板立即按所选版本重算展示，无需修改图表配置。">
-          {(versions.data?.items || []).map((v: any) => (
-            <div key={v.version_id} className={`mb-2 border px-3 py-2 ${v.is_active ? 'border-accent bg-accent/5' : 'border-line'}`}>
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <div>
-                  <div className="flex items-center gap-2">
-                    <span className="num text-[12px] text-ink">V{String(v.version_no).padStart(3, '0')}</span>
-                    <span className="text-[11px] text-ink-2">{v.label}</span>
-                    {v.is_active ? <Badge tone="accent">生效中</Badge> : <Badge tone="neutral">{v.status}</Badge>}
-                    {v.is_sample ? <Badge tone="navy">样例</Badge> : null}
-                  </div>
-                  <div className="num mt-0.5 text-[10px] text-muted">
-                    {v.version_id} · 统计期 {v.stat_period} · 创建 {v.created_at}
-                  </div>
-                </div>
-                <div className="flex items-center gap-2">
-                  <span className="text-[10px] text-muted">错误 {v.quality?.error ?? 0} / 警告 {v.quality?.warn ?? 0}</span>
-                  {!v.is_active && (
-                    <>
-                      <button className="btn text-[10.5px]" onClick={async () => { await api.activateVersion(v.version_id); versions.reload(); window.location.reload() }}>切换</button>
-                      <button className="btn btn-ghost text-[10.5px] text-brick" onClick={async () => { await api.removeVersion(v.version_id); versions.reload() }}>删除</button>
-                    </>
-                  )}
-                </div>
-              </div>
-            </div>
-          ))}
-          {versions.loading && <Loading />}
-        </Card>
-
+      <div className="grid grid-cols-1 gap-4">
         <Card eyebrow="数据源" title="接入的数据源与分层" note={sources.data?.disclaimer}>
           <table className="w-full table-dense">
             <thead>
@@ -506,7 +377,7 @@ export default function DataCenter() {
               {!(quality.data?.issues || []).length && <tr><td colSpan={4}><Empty text="本期无质量问题" /></td></tr>}
             </tbody>
           </table>
-          <CaliberNote>所有问题记录写入 data_quality_issue 表，随版本留存，可回溯到触发的原始行。</CaliberNote>
+          <CaliberNote>所有问题记录写入 data_quality_issue 表，可回溯到触发的原始行。</CaliberNote>
         </Card>
       </div>
 
@@ -532,7 +403,7 @@ export default function DataCenter() {
                     <td className={`num text-right ${(x.daily_return ?? 0) >= 0 ? 'text-accent' : 'text-brick'}`}>{fmt(x.daily_return, 2)}%</td>
                   </tr>
                 ))}
-                {!(latest.data?.items || []).length && <tr><td colSpan={6}><Empty text="当前版本无快照或未命中" /></td></tr>}
+                {!(latest.data?.items || []).length && <tr><td colSpan={6}><Empty text="当前数据无快照或未命中" /></td></tr>}
               </tbody>
             </table>
           </div>
@@ -550,7 +421,7 @@ export default function DataCenter() {
                     <td className="num text-right">{fmt(x.aum_yi, 1)}</td>
                   </tr>
                 ))}
-                {!(legacy.data?.items || []).length && <tr><td colSpan={4}><Empty text="当前版本无旧口径数据" /></td></tr>}
+                {!(legacy.data?.items || []).length && <tr><td colSpan={4}><Empty text="当前数据无旧口径数据" /></td></tr>}
               </tbody>
             </table>
           </div>
