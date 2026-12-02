@@ -1,0 +1,3502 @@
+[
+  {
+    "基金代码": "000001",
+    "拼音缩写": "HXCZHH",
+    "基金简称": "华夏成长混合",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "HUAXIACHENGZHANGHUNHE"
+  },
+  {
+    "基金代码": "000002",
+    "拼音缩写": "HXCZHH",
+    "基金简称": "华夏成长混合(后端)",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "HUAXIACHENGZHANGHUNHE"
+  },
+  {
+    "基金代码": "000003",
+    "拼音缩写": "ZHKZZZQA",
+    "基金简称": "中海可转债债券A",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "ZHONGHAIKEZHUANZHAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000004",
+    "拼音缩写": "ZHKZZZQC",
+    "基金简称": "中海可转债债券C",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "ZHONGHAIKEZHUANZHAIZHAIQUANC"
+  },
+  {
+    "基金代码": "000005",
+    "拼音缩写": "JSZQXYDQZQ",
+    "基金简称": "嘉实增强信用定期债券",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "JIASHIZENGQIANGXINYONGDINGQIZHAIQUAN"
+  },
+  {
+    "基金代码": "000006",
+    "拼音缩写": "XBLDLHCZHHA",
+    "基金简称": "西部利得量化成长混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "XIBULIDELIANGHUACHENGZHANGHUNHEA"
+  },
+  {
+    "基金代码": "000008",
+    "拼音缩写": "JSZZ500ETFLJA",
+    "基金简称": "嘉实中证500ETF联接A",
+    "基金类型": "指数型-股票",
+    "拼音全称": "JIASHIZHONGZHENG500ETFLIANJIEA"
+  },
+  {
+    "基金代码": "000009",
+    "拼音缩写": "YFDTTLCHBA",
+    "基金简称": "易方达天天理财货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "YIFANGDATIANTIANLICAIHUOBIA"
+  },
+  {
+    "基金代码": "000010",
+    "拼音缩写": "YFDTTLCHBB",
+    "基金简称": "易方达天天理财货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "YIFANGDATIANTIANLICAIHUOBIB"
+  },
+  {
+    "基金代码": "000011",
+    "拼音缩写": "HXDPJXHHA",
+    "基金简称": "华夏大盘精选混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "HUAXIADAPANJINGXUANHUNHEA"
+  },
+  {
+    "基金代码": "000012",
+    "拼音缩写": "HXDPJXHHA",
+    "基金简称": "华夏大盘精选混合A(后端)",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "HUAXIADAPANJINGXUANHUNHEA"
+  },
+  {
+    "基金代码": "000013",
+    "拼音缩写": "YFDTTLCHBR",
+    "基金简称": "易方达天天理财货币R",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "YIFANGDATIANTIANLICAIHUOBIR"
+  },
+  {
+    "基金代码": "000014",
+    "拼音缩写": "HXJLZQA",
+    "基金简称": "华夏聚利债券A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "HUAXIAJULIZHAIQUANA"
+  },
+  {
+    "基金代码": "000015",
+    "拼音缩写": "HXCZZQA",
+    "基金简称": "华夏纯债债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "HUAXIACHUNZHAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000016",
+    "拼音缩写": "HXCZZQC",
+    "基金简称": "华夏纯债债券C",
+    "基金类型": "债券型-长债",
+    "拼音全称": "HUAXIACHUNZHAIZHAIQUANC"
+  },
+  {
+    "基金代码": "000017",
+    "拼音缩写": "CTKCXHHA",
+    "基金简称": "财通可持续混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "CAITONGKECHIXUHUNHEA"
+  },
+  {
+    "基金代码": "000020",
+    "拼音缩写": "JSCCPZTZHHA",
+    "基金简称": "景顺长城品质投资混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "JINGSHUNCHANGCHENGPINZHITOUZIHUNHEA"
+  },
+  {
+    "基金代码": "000021",
+    "拼音缩写": "HXYSZZHH",
+    "基金简称": "华夏优势增长混合",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "HUAXIAYOUSHIZENGZHANGHUNHE"
+  },
+  {
+    "基金代码": "000024",
+    "拼音缩写": "DMSLZQZQA",
+    "基金简称": "大摩双利增强债券A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "DAMOSHUANGLIZENGQIANGZHAIQUANA"
+  },
+  {
+    "基金代码": "000025",
+    "拼音缩写": "DMSLZQZQC",
+    "基金简称": "大摩双利增强债券C",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "DAMOSHUANGLIZENGQIANGZHAIQUANC"
+  },
+  {
+    "基金代码": "000028",
+    "拼音缩写": "HFAXZQA",
+    "基金简称": "华富安鑫债券A",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "HUAFUANXINZHAIQUANA"
+  },
+  {
+    "基金代码": "000029",
+    "拼音缩写": "FGHGCLLHPZHHA",
+    "基金简称": "富国宏观策略灵活配置混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "FUGUOHONGGUANCELUELINGHUOPEIZHIHUNHEA"
+  },
+  {
+    "基金代码": "000030",
+    "拼音缩写": "CCHXYXHHA",
+    "基金简称": "长城核心优选混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "CHANGCHENGHEXINYOUXUANHUNHEA"
+  },
+  {
+    "基金代码": "000031",
+    "拼音缩写": "HXFXHHA",
+    "基金简称": "华夏复兴混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "HUAXIAFUXINGHUNHEA"
+  },
+  {
+    "基金代码": "000032",
+    "拼音缩写": "YFDXYZZQA",
+    "基金简称": "易方达信用债债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "YIFANGDAXINYONGZHAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000033",
+    "拼音缩写": "YFDXYZZQC",
+    "基金简称": "易方达信用债债券C",
+    "基金类型": "债券型-长债",
+    "拼音全称": "YIFANGDAXINYONGZHAIZHAIQUANC"
+  },
+  {
+    "基金代码": "000037",
+    "拼音缩写": "GFJNZQA",
+    "基金简称": "广发景宁债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "GUANGFAJINGNINGZHAIQUANA"
+  },
+  {
+    "基金代码": "000039",
+    "拼音缩写": "NYGZZHH",
+    "基金简称": "农银高增长混合",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "NONGYINGAOZENGZHANGHUNHE"
+  },
+  {
+    "基金代码": "000041",
+    "拼音缩写": "HXQQGPQDIIRMB",
+    "基金简称": "华夏全球股票(QDII)(人民币)",
+    "基金类型": "QDII-普通股票",
+    "拼音全称": "HUAXIAQUANQIUGUPIAOQDIIRENMINBI"
+  },
+  {
+    "基金代码": "000042",
+    "拼音缩写": "CTZZESG100ZSZQA",
+    "基金简称": "财通中证ESG100指数增强A",
+    "基金类型": "指数型-股票",
+    "拼音全称": "CAITONGZHONGZHENGESG100ZHISHUZENGQIANGA"
+  },
+  {
+    "基金代码": "000043",
+    "拼音缩写": "JSMGCZGPRMB",
+    "基金简称": "嘉实美国成长股票人民币",
+    "基金类型": "QDII-普通股票",
+    "拼音全称": "JIASHIMEIGUOCHENGZHANGGUPIAORENMINBI"
+  },
+  {
+    "基金代码": "000044",
+    "拼音缩写": "JSMGCZGPMYXH",
+    "基金简称": "嘉实美国成长股票美元现汇",
+    "基金类型": "QDII-普通股票",
+    "拼音全称": "JIASHIMEIGUOCHENGZHANGGUPIAOMEIYUANXIANHUI"
+  },
+  {
+    "基金代码": "000045",
+    "拼音缩写": "GYCYZZQA",
+    "基金简称": "工银产业债债券A",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "GONGYINCHANYEZHAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000046",
+    "拼音缩写": "GYCYZZQB",
+    "基金简称": "工银产业债债券B",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "GONGYINCHANYEZHAIZHAIQUANB"
+  },
+  {
+    "基金代码": "000047",
+    "拼音缩写": "HXSZZQA",
+    "基金简称": "华夏双债债券A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "HUAXIASHUANGZHAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000048",
+    "拼音缩写": "HXSZZQC",
+    "基金简称": "华夏双债债券C",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "HUAXIASHUANGZHAIZHAIQUANC"
+  },
+  {
+    "基金代码": "000051",
+    "拼音缩写": "HXHS300ETFLJA",
+    "基金简称": "华夏沪深300ETF联接A",
+    "基金类型": "指数型-股票",
+    "拼音全称": "HUAXIAHUSHEN300ETFLIANJIEA"
+  },
+  {
+    "基金代码": "000053",
+    "拼音缩写": "PHYCYNDKZQA",
+    "基金简称": "鹏华永诚一年定开债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "PENGHUAYONGCHENGYINIANDINGKAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000054",
+    "拼音缩写": "PHSZZLZQA",
+    "基金简称": "鹏华双债增利债券A",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "PENGHUASHUANGZHAIZENGLIZHAIQUANA"
+  },
+  {
+    "基金代码": "000055",
+    "拼音缩写": "GFNSDK100ETFLJMYQDIIA",
+    "基金简称": "广发纳斯达克100ETF联接美元(QDII)A",
+    "基金类型": "指数型-海外股票",
+    "拼音全称": "GUANGFANASIDAKE100ETFLIANJIEMEIYUANQDIIA"
+  },
+  {
+    "基金代码": "000056",
+    "拼音缩写": "JXXFSJHH",
+    "基金简称": "建信消费升级混合",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "JIANXINXIAOFEISHENGJIHUNHE"
+  },
+  {
+    "基金代码": "000057",
+    "拼音缩写": "ZYXFZTHHA",
+    "基金简称": "中银消费主题混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "ZHONGYINXIAOFEIZHUTIHUNHEA"
+  },
+  {
+    "基金代码": "000058",
+    "拼音缩写": "GLAATLHPZHHA",
+    "基金简称": "国联安安泰灵活配置混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "GUOLIANANANTAILINGHUOPEIZHIHUNHEA"
+  },
+  {
+    "基金代码": "000059",
+    "拼音缩写": "GLAZZYY100A",
+    "基金简称": "国联安中证医药100A",
+    "基金类型": "指数型-股票",
+    "拼音全称": "GUOLIANANZHONGZHENGYIYAO100A"
+  },
+  {
+    "基金代码": "000061",
+    "拼音缩写": "HXSSHH",
+    "基金简称": "华夏盛世混合",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "HUAXIASHENGSHIHUNHE"
+  },
+  {
+    "基金代码": "000063",
+    "拼音缩写": "CSDZXXZTHHA",
+    "基金简称": "长盛电子信息主题混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "CHANGSHENGDIANZIXINXIZHUTIHUNHEA"
+  },
+  {
+    "基金代码": "000064",
+    "拼音缩写": "DM18GYDKZC",
+    "基金简称": "大摩18个月定开债C",
+    "基金类型": "债券型-长债",
+    "拼音全称": "DAMO18GEYUEDINGKAIZHAIC"
+  },
+  {
+    "基金代码": "000065",
+    "拼音缩写": "GFJDQDHHA",
+    "基金简称": "国富焦点驱动混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "GUOFUJIAODIANQUDONGHUNHEA"
+  },
+  {
+    "基金代码": "000066",
+    "拼音缩写": "NAHXHHA",
+    "基金简称": "诺安鸿鑫混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "NUOANHONGXINHUNHEA"
+  },
+  {
+    "基金代码": "000067",
+    "拼音缩写": "MSJYZZYXA",
+    "基金简称": "民生加银转债优选A",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "MINSHENGJIAYINZHUANZHAIYOUXUANA"
+  },
+  {
+    "基金代码": "000068",
+    "拼音缩写": "MSJYZZYXC",
+    "基金简称": "民生加银转债优选C",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "MINSHENGJIAYINZHUANZHAIYOUXUANC"
+  },
+  {
+    "基金代码": "000069",
+    "拼音缩写": "GTRYZGDJZQA",
+    "基金简称": "国投瑞银中高等级债券A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "GUOTOURUIYINZHONGGAODENGJIZHAIQUANA"
+  },
+  {
+    "基金代码": "000070",
+    "拼音缩写": "GTRYZGDJZQC",
+    "基金简称": "国投瑞银中高等级债券C",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "GUOTOURUIYINZHONGGAODENGJIZHAIQUANC"
+  },
+  {
+    "基金代码": "000071",
+    "拼音缩写": "HXHSETFLJA",
+    "基金简称": "华夏恒生ETF联接A",
+    "基金类型": "指数型-海外股票",
+    "拼音全称": "HUAXIAHENGSHENGETFLIANJIEA"
+  },
+  {
+    "基金代码": "000072",
+    "拼音缩写": "HAWJHBHHA",
+    "基金简称": "华安稳健回报混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "HUAANWENJIANHUIBAOHUNHEA"
+  },
+  {
+    "基金代码": "000073",
+    "拼音缩写": "MGCZDLHHA",
+    "基金简称": "摩根成长动力混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "MOGENCHENGZHANGDONGLIHUNHEA"
+  },
+  {
+    "基金代码": "000074",
+    "拼音缩写": "GYXYCZYNDKZA",
+    "基金简称": "工银信用纯债一年定开债A",
+    "基金类型": "债券型-信用债",
+    "拼音全称": "GONGYINXINYONGCHUNZHAIYINIANDINGKAIZHAIA"
+  },
+  {
+    "基金代码": "000075",
+    "拼音缩写": "HXHSETFLJXH",
+    "基金简称": "华夏恒生ETF联接现汇",
+    "基金类型": "指数型-海外股票",
+    "拼音全称": "HUAXIAHENGSHENGETFLIANJIEXIANHUI"
+  },
+  {
+    "基金代码": "000076",
+    "拼音缩写": "HXHSETFLJXC",
+    "基金简称": "华夏恒生ETF联接现钞",
+    "基金类型": "指数型-海外股票",
+    "拼音全称": "HUAXIAHENGSHENGETFLIANJIEXIANCHAO"
+  },
+  {
+    "基金代码": "000077",
+    "拼音缩写": "GYXYCZYNDKZC",
+    "基金简称": "工银信用纯债一年定开债C",
+    "基金类型": "债券型-信用债",
+    "拼音全称": "GONGYINXINYONGCHUNZHAIYINIANDINGKAIZHAIC"
+  },
+  {
+    "基金代码": "000078",
+    "拼音缩写": "GYXYCZSGYDKZA",
+    "基金简称": "工银信用纯债三个月定开债A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "GONGYINXINYONGCHUNZHAISANGEYUEDINGKAIZHAIA"
+  },
+  {
+    "基金代码": "000079",
+    "拼音缩写": "GYXYCZSGYDKZC",
+    "基金简称": "工银信用纯债三个月定开债C",
+    "基金类型": "债券型-长债",
+    "拼音全称": "GONGYINXINYONGCHUNZHAISANGEYUEDINGKAIZHAIC"
+  },
+  {
+    "基金代码": "000080",
+    "拼音缩写": "TZKZZZQZQA",
+    "基金简称": "天治可转债增强债券A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "TIANZHIKEZHUANZHAIZENGQIANGZHAIQUANA"
+  },
+  {
+    "基金代码": "000081",
+    "拼音缩写": "TZKZZZQZQC",
+    "基金简称": "天治可转债增强债券C",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "TIANZHIKEZHUANZHAIZENGQIANGZHAIQUANC"
+  },
+  {
+    "基金代码": "000082",
+    "拼音缩写": "JSYJAEFGPA",
+    "基金简称": "嘉实研究阿尔法股票A",
+    "基金类型": "股票型",
+    "拼音全称": "JIASHIYANJIUAERFAGUPIAOA"
+  },
+  {
+    "基金代码": "000083",
+    "拼音缩写": "HTFXFHYHHA",
+    "基金简称": "汇添富消费行业混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "HUITIANFUXIAOFEIHANGYEHUNHEA"
+  },
+  {
+    "基金代码": "000084",
+    "拼音缩写": "BSAYZQA",
+    "基金简称": "博时安盈债券A",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "BOSHIANYINGZHAIQUANA"
+  },
+  {
+    "基金代码": "000085",
+    "拼音缩写": "BSAYZQC",
+    "基金简称": "博时安盈债券C",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "BOSHIANYINGZHAIQUANC"
+  },
+  {
+    "基金代码": "000086",
+    "拼音缩写": "NFWL1NCYQZQA",
+    "基金简称": "南方稳利1年持有期债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "NANFANGWENLI1NIANCHIYOUQIZHAIQUANA"
+  },
+  {
+    "基金代码": "000089",
+    "拼音缩写": "MSJYGDJXYZC",
+    "基金简称": "民生加银高等级信用债C",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "MINSHENGJIAYINGAODENGJIXINYONGZHAIC"
+  },
+  {
+    "基金代码": "000090",
+    "拼音缩写": "MSJYGDJXYZA",
+    "基金简称": "民生加银高等级信用债A",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "MINSHENGJIAYINGAODENGJIXINYONGZHAIA"
+  },
+  {
+    "基金代码": "000103",
+    "拼音缩写": "GTJWGSYZQDII",
+    "基金简称": "国泰境外高收益债(QDII)",
+    "基金类型": "QDII-混合债",
+    "拼音全称": "GUOTAIJINGWAIGAOSHOUYIZHAIQDII"
+  },
+  {
+    "基金代码": "000104",
+    "拼音缩写": "FGFTZQA",
+    "基金简称": "富国丰泰债券A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "FUGUOFENGTAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000105",
+    "拼音缩写": "JXAXHBZQA",
+    "基金简称": "建信安心回报债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "JIANXINANXINHUIBAOZHAIQUANA"
+  },
+  {
+    "基金代码": "000106",
+    "拼音缩写": "JXAXHBZQC",
+    "基金简称": "建信安心回报债券C",
+    "基金类型": "债券型-长债",
+    "拼音全称": "JIANXINANXINHUIBAOZHAIQUANC"
+  },
+  {
+    "基金代码": "000107",
+    "拼音缩写": "FGWJZQZQAB",
+    "基金简称": "富国稳健增强债券A/B",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "FUGUOWENJIANZENGQIANGZHAIQUANAB"
+  },
+  {
+    "基金代码": "000108",
+    "拼音缩写": "FGWJZQZQAB",
+    "基金简称": "富国稳健增强债券A/B(后端)",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "FUGUOWENJIANZENGQIANGZHAIQUANAB"
+  },
+  {
+    "基金代码": "000109",
+    "拼音缩写": "FGWJZQZQC",
+    "基金简称": "富国稳健增强债券C",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "FUGUOWENJIANZENGQIANGZHAIQUANC"
+  },
+  {
+    "基金代码": "000110",
+    "拼音缩写": "JYYAHHA",
+    "基金简称": "金鹰元安混合A",
+    "基金类型": "混合型-偏债",
+    "拼音全称": "JINYINGYUANANHUNHEA"
+  },
+  {
+    "基金代码": "000111",
+    "拼音缩写": "YFDCZ1NDKZA",
+    "基金简称": "易方达纯债1年定开债A",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "YIFANGDACHUNZHAI1NIANDINGKAIZHAIA"
+  },
+  {
+    "基金代码": "000112",
+    "拼音缩写": "YFDCZ1NDKZC",
+    "基金简称": "易方达纯债1年定开债C",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "YIFANGDACHUNZHAI1NIANDINGKAIZHAIC"
+  },
+  {
+    "基金代码": "000116",
+    "拼音缩写": "JSFYCZDQZQA",
+    "基金简称": "嘉实丰益纯债定期债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "JIASHIFENGYICHUNZHAIDINGQIZHAIQUANA"
+  },
+  {
+    "基金代码": "000117",
+    "拼音缩写": "GFLDPZHH",
+    "基金简称": "广发轮动配置混合",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "GUANGFALUNDONGPEIZHIHUNHE"
+  },
+  {
+    "基金代码": "000118",
+    "拼音缩写": "GFJXZQA",
+    "基金简称": "广发聚鑫债券A",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "GUANGFAJUXINZHAIQUANA"
+  },
+  {
+    "基金代码": "000119",
+    "拼音缩写": "GFJXZQC",
+    "基金简称": "广发聚鑫债券C",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "GUANGFAJUXINZHAIQUANC"
+  },
+  {
+    "基金代码": "000120",
+    "拼音缩写": "ZYMLZGHHA",
+    "基金简称": "中银美丽中国混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "ZHONGYINMEILIZHONGGUOHUNHEA"
+  },
+  {
+    "基金代码": "000121",
+    "拼音缩写": "HXYFHHA",
+    "基金简称": "华夏永福混合A",
+    "基金类型": "混合型-偏债",
+    "拼音全称": "HUAXIAYONGFUHUNHEA"
+  },
+  {
+    "基金代码": "000122",
+    "拼音缩写": "HTFSYZZQA",
+    "基金简称": "汇添富实业债债券A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "HUITIANFUSHIYEZHAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000123",
+    "拼音缩写": "HTFSYZZQC",
+    "基金简称": "汇添富实业债债券C",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "HUITIANFUSHIYEZHAIZHAIQUANC"
+  },
+  {
+    "基金代码": "000124",
+    "拼音缩写": "HBFWYXHH",
+    "基金简称": "华宝服务优选混合",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "HUABAOFUWUYOUXUANHUNHE"
+  },
+  {
+    "基金代码": "000126",
+    "拼音缩写": "ZSARLHPZHHA",
+    "基金简称": "招商安润灵活配置混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "ZHAOSHANGANRUNLINGHUOPEIZHIHUNHEA"
+  },
+  {
+    "基金代码": "000127",
+    "拼音缩写": "NYHYLXHH",
+    "基金简称": "农银行业领先混合",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "NONGYINHANGYELINGXIANHUNHE"
+  },
+  {
+    "基金代码": "000128",
+    "拼音缩写": "DCJADRZQA",
+    "基金简称": "大成景安短融债券A",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "DACHENGJINGANDUANRONGZHAIQUANA"
+  },
+  {
+    "基金代码": "000129",
+    "拼音缩写": "DCJADRZQB",
+    "基金简称": "大成景安短融债券B",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "DACHENGJINGANDUANRONGZHAIQUANB"
+  },
+  {
+    "基金代码": "000130",
+    "拼音缩写": "DCJXXYZZQA",
+    "基金简称": "大成景兴信用债债券A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "DACHENGJINGXINGXINYONGZHAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000131",
+    "拼音缩写": "DCJXXYZZQC",
+    "基金简称": "大成景兴信用债债券C",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "DACHENGJINGXINGXINYONGZHAIZHAIQUANC"
+  },
+  {
+    "基金代码": "000134",
+    "拼音缩写": "ZXBCJHZQA",
+    "基金简称": "中信保诚嘉鸿债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "ZHONGXINBAOCHENGJIAHONGZHAIQUANA"
+  },
+  {
+    "基金代码": "000135",
+    "拼音缩写": "ZXBCJHZQC",
+    "基金简称": "中信保诚嘉鸿债券C",
+    "基金类型": "债券型-长债",
+    "拼音全称": "ZHONGXINBAOCHENGJIAHONGZHAIQUANC"
+  },
+  {
+    "基金代码": "000136",
+    "拼音缩写": "MSJYCLJXHHA",
+    "基金简称": "民生加银策略精选混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "MINSHENGJIAYINCELUEJINGXUANHUNHEA"
+  },
+  {
+    "基金代码": "000137",
+    "拼音缩写": "MSJYSSZLZQA",
+    "基金简称": "民生加银岁岁增利债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "MINSHENGJIAYINSUISUIZENGLIZHAIQUANA"
+  },
+  {
+    "基金代码": "000138",
+    "拼音缩写": "MSJYSSZLZQC",
+    "基金简称": "民生加银岁岁增利债券C",
+    "基金类型": "债券型-长债",
+    "拼音全称": "MINSHENGJIAYINSUISUIZENGLIZHAIQUANC"
+  },
+  {
+    "基金代码": "000139",
+    "拼音缩写": "FGGYQYZZQAB",
+    "基金简称": "富国国有企业债债券A/B",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "FUGUOGUOYOUQIYEZHAIZHAIQUANAB"
+  },
+  {
+    "基金代码": "000140",
+    "拼音缩写": "FGGYQYZZQAB",
+    "基金简称": "富国国有企业债债券A/B(后端)",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "FUGUOGUOYOUQIYEZHAIZHAIQUANAB"
+  },
+  {
+    "基金代码": "000141",
+    "拼音缩写": "FGGYQYZZQC",
+    "基金简称": "富国国有企业债债券C",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "FUGUOGUOYOUQIYEZHAIZHAIQUANC"
+  },
+  {
+    "基金代码": "000142",
+    "拼音缩写": "RTZQSYZQA",
+    "基金简称": "融通增强收益债券A",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "RONGTONGZENGQIANGSHOUYIZHAIQUANA"
+  },
+  {
+    "基金代码": "000143",
+    "拼音缩写": "PHSZJLZQA",
+    "基金简称": "鹏华双债加利债券A",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "PENGHUASHUANGZHAIJIALIZHAIQUANA"
+  },
+  {
+    "基金代码": "000147",
+    "拼音缩写": "YFDGDJXYZZQA",
+    "基金简称": "易方达高等级信用债债券A",
+    "基金类型": "债券型-信用债",
+    "拼音全称": "YIFANGDAGAODENGJIXINYONGZHAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000148",
+    "拼音缩写": "YFDGDJXYZZQC",
+    "基金简称": "易方达高等级信用债债券C",
+    "基金类型": "债券型-信用债",
+    "拼音全称": "YIFANGDAGAODENGJIXINYONGZHAIZHAIQUANC"
+  },
+  {
+    "基金代码": "000149",
+    "拼音缩写": "HASZTLZQA",
+    "基金简称": "华安双债添利债券A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "HUAANSHUANGZHAITIANLIZHAIQUANA"
+  },
+  {
+    "基金代码": "000150",
+    "拼音缩写": "HASZTLZQC",
+    "基金简称": "华安双债添利债券C",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "HUAANSHUANGZHAITIANLIZHAIQUANC"
+  },
+  {
+    "基金代码": "000152",
+    "拼音缩写": "DCJXCZZQA",
+    "基金简称": "大成景旭纯债债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "DACHENGJINGXUCHUNZHAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000153",
+    "拼音缩写": "DCJXCZZQC",
+    "基金简称": "大成景旭纯债债券C",
+    "基金类型": "债券型-长债",
+    "拼音全称": "DACHENGJINGXUCHUNZHAIZHAIQUANC"
+  },
+  {
+    "基金代码": "000154",
+    "拼音缩写": "FGHS300ZSZQA",
+    "基金简称": "富国沪深300指数增强A(后端)",
+    "基金类型": "指数型-股票",
+    "拼音全称": "FUGUOHUSHEN300ZHISHUZENGQIANGA"
+  },
+  {
+    "基金代码": "000155",
+    "拼音缩写": "FGTZTSZTLDHHA",
+    "基金简称": "富国通胀通缩主题轮动混合A(后端)",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "FUGUOTONGZHANGTONGSUOZHUTILUNDONGHUNHEA"
+  },
+  {
+    "基金代码": "000157",
+    "拼音缩写": "FGQQKJHLWGPQDIIA",
+    "基金简称": "富国全球科技互联网股票(QDII)A(后端)",
+    "基金类型": "QDII-普通股票",
+    "拼音全称": "FUGUOQUANQIUKEJIHULIANWANGGUPIAOQDIIA"
+  },
+  {
+    "基金代码": "000158",
+    "拼音缩写": "FGDTHBHH",
+    "基金简称": "富国低碳环保混合(后端)",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "FUGUODITANHUANBAOHUNHE"
+  },
+  {
+    "基金代码": "000159",
+    "拼音缩写": "FGGXJSCYHH",
+    "基金简称": "富国高新技术产业混合(后端)",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "FUGUOGAOXINJISHUCHANYEHUNHE"
+  },
+  {
+    "基金代码": "000160",
+    "拼音缩写": "FGQHBDKZAB",
+    "基金简称": "富国强回报定开债A/B(后端)",
+    "基金类型": "债券型-信用债",
+    "拼音全称": "FUGUOQIANGHUIBAODINGKAIZHAIAB"
+  },
+  {
+    "基金代码": "000161",
+    "拼音缩写": "FGHGCLLHPZHHA",
+    "基金简称": "富国宏观策略灵活配置混合A(后端)",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "FUGUOHONGGUANCELUELINGHUOPEIZHIHUNHEA"
+  },
+  {
+    "基金代码": "000162",
+    "拼音缩写": "FGZGZXPHHQDIIRMBA",
+    "基金简称": "富国中国中小盘混合(QDII)人民币A(后端)",
+    "基金类型": "QDII-混合偏股",
+    "拼音全称": "FUGUOZHONGGUOZHONGXIAOPANHUNHEQDIIRENMINBIA"
+  },
+  {
+    "基金代码": "000163",
+    "拼音缩写": "FGQQZQQDIIRMBA",
+    "基金简称": "富国全球债券(QDII)人民币A(后端)",
+    "基金类型": "QDII-混合债",
+    "拼音全称": "FUGUOQUANQIUZHAIQUANQDIIRENMINBIA"
+  },
+  {
+    "基金代码": "000164",
+    "拼音缩写": "FGSZZSETFLJA",
+    "基金简称": "富国上证指数ETF联接A(后端)",
+    "基金类型": "指数型-股票",
+    "拼音全称": "FUGUOSHANGZHENGZHISHUETFLIANJIEA"
+  },
+  {
+    "基金代码": "000165",
+    "拼音缩写": "GTRYCLJXHH",
+    "基金简称": "国投瑞银策略精选混合",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "GUOTOURUIYINCELUEJINGXUANHUNHE"
+  },
+  {
+    "基金代码": "000166",
+    "拼音缩写": "ZHXXCYHHA",
+    "基金简称": "中海信息产业混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "ZHONGHAIXINXICHANYEHUNHEA"
+  },
+  {
+    "基金代码": "000167",
+    "拼音缩写": "GFJYLHPZHHA",
+    "基金简称": "广发聚优灵活配置混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "GUANGFAJUYOULINGHUOPEIZHIHUNHEA"
+  },
+  {
+    "基金代码": "000171",
+    "拼音缩写": "YFDYFHBZQA",
+    "基金简称": "易方达裕丰回报债券A",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "YIFANGDAYUFENGHUIBAOZHAIQUANA"
+  },
+  {
+    "基金代码": "000172",
+    "拼音缩写": "HTBRLHZQHHA",
+    "基金简称": "华泰柏瑞量化增强混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "HUATAIBAIRUILIANGHUAZENGQIANGHUNHEA"
+  },
+  {
+    "基金代码": "000173",
+    "拼音缩写": "HTFML30HHA",
+    "基金简称": "汇添富美丽30混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "HUITIANFUMEILI30HUNHEA"
+  },
+  {
+    "基金代码": "000174",
+    "拼音缩写": "HTFGXZZQA",
+    "基金简称": "汇添富高息债债券A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "HUITIANFUGAOXIZHAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000175",
+    "拼音缩写": "HTFGXZZQC",
+    "基金简称": "汇添富高息债债券C",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "HUITIANFUGAOXIZHAIZHAIQUANC"
+  },
+  {
+    "基金代码": "000176",
+    "拼音缩写": "JSHS300ZSYJZQA",
+    "基金简称": "嘉实沪深300指数研究增强A",
+    "基金类型": "指数型-股票",
+    "拼音全称": "JIASHIHUSHEN300ZHISHUYANJIUZENGQIANGA"
+  },
+  {
+    "基金代码": "000179",
+    "拼音缩写": "GFMGFDCZSRMBQDIIA",
+    "基金简称": "广发美国房地产指数人民币(QDII)A",
+    "基金类型": "指数型-海外股票",
+    "拼音全称": "GUANGFAMEIGUOFANGDICHANZHISHURENMINBIQDIIA"
+  },
+  {
+    "基金代码": "000180",
+    "拼音缩写": "GFMGFDCZSMYXHQDIIA",
+    "基金简称": "广发美国房地产指数美元现汇(QDII)A",
+    "基金类型": "指数型-海外股票",
+    "拼音全称": "GUANGFAMEIGUOFANGDICHANZHISHUMEIYUANXIANHUIQDIIA"
+  },
+  {
+    "基金代码": "000181",
+    "拼音缩写": "JSCCSJJLZQA",
+    "基金简称": "景顺长城四季金利债券A",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "JINGSHUNCHANGCHENGSIJIJINLIZHAIQUANA"
+  },
+  {
+    "基金代码": "000182",
+    "拼音缩写": "JSCCSJJLZQC",
+    "基金简称": "景顺长城四季金利债券C",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "JINGSHUNCHANGCHENGSIJIJINLIZHAIQUANC"
+  },
+  {
+    "基金代码": "000183",
+    "拼音缩写": "JSFYCLDQZQ",
+    "基金简称": "嘉实丰益策略定期债券",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "JIASHIFENGYICELUEDINGQIZHAIQUAN"
+  },
+  {
+    "基金代码": "000184",
+    "拼音缩写": "GYTFZQA",
+    "基金简称": "工银添福债券A",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "GONGYINTIANFUZHAIQUANA"
+  },
+  {
+    "基金代码": "000185",
+    "拼音缩写": "GYTFZQB",
+    "基金简称": "工银添福债券B",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "GONGYINTIANFUZHAIQUANB"
+  },
+  {
+    "基金代码": "000186",
+    "拼音缩写": "HTBRJJHZQA",
+    "基金简称": "华泰柏瑞季季红债券A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "HUATAIBAIRUIJIJIHONGZHAIQUANA"
+  },
+  {
+    "基金代码": "000187",
+    "拼音缩写": "HTBRFSCZZQA",
+    "基金简称": "华泰柏瑞丰盛纯债债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "HUATAIBAIRUIFENGSHENGCHUNZHAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000188",
+    "拼音缩写": "HTBRFSCZZQC",
+    "基金简称": "华泰柏瑞丰盛纯债债券C",
+    "基金类型": "债券型-长债",
+    "拼音全称": "HUATAIBAIRUIFENGSHENGCHUNZHAIZHAIQUANC"
+  },
+  {
+    "基金代码": "000189",
+    "拼音缩写": "YFDFHZQA",
+    "基金简称": "易方达丰华债券A",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "YIFANGDAFENGHUAZHAIQUANA"
+  },
+  {
+    "基金代码": "000190",
+    "拼音缩写": "ZYXHBLHPZHHA",
+    "基金简称": "中银新回报灵活配置混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "ZHONGYINXINHUIBAOLINGHUOPEIZHIHUNHEA"
+  },
+  {
+    "基金代码": "000191",
+    "拼音缩写": "FGXYZZQAB",
+    "基金简称": "富国信用债债券A/B",
+    "基金类型": "债券型-信用债",
+    "拼音全称": "FUGUOXINYONGZHAIZHAIQUANAB"
+  },
+  {
+    "基金代码": "000192",
+    "拼音缩写": "FGXYZZQC",
+    "基金简称": "富国信用债债券C",
+    "基金类型": "债券型-信用债",
+    "拼音全称": "FUGUOXINYONGZHAIZHAIQUANC"
+  },
+  {
+    "基金代码": "000194",
+    "拼音缩写": "YHXYSJHZQA",
+    "基金简称": "银华信用四季红债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "YINHUAXINYONGSIJIHONGZHAIQUANA"
+  },
+  {
+    "基金代码": "000195",
+    "拼音缩写": "GYCZSYHHA",
+    "基金简称": "工银成长收益混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "GONGYINCHENGZHANGSHOUYIHUNHEA"
+  },
+  {
+    "基金代码": "000196",
+    "拼音缩写": "GYCZSYHHB",
+    "基金简称": "工银成长收益混合B",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "GONGYINCHENGZHANGSHOUYIHUNHEB"
+  },
+  {
+    "基金代码": "000197",
+    "拼音缩写": "FGMBSYYNQCZZQ",
+    "基金简称": "富国目标收益一年期纯债债券",
+    "基金类型": "债券型-信用债",
+    "拼音全称": "FUGUOMUBIAOSHOUYIYINIANQICHUNZHAIZHAIQUAN"
+  },
+  {
+    "基金代码": "000198",
+    "拼音缩写": "THYEBHB",
+    "基金简称": "天弘余额宝货币",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "TIANHONGYUEBAOHUOBI"
+  },
+  {
+    "基金代码": "000199",
+    "拼音缩写": "GTLHCLSYHHA",
+    "基金简称": "国泰量化策略收益混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "GUOTAILIANGHUACELUESHOUYIHUNHEA"
+  },
+  {
+    "基金代码": "000200",
+    "拼音缩写": "BSSSZLYNCYQZQA",
+    "基金简称": "博时岁岁增利一年持有期债券A",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "BOSHISUISUIZENGLIYINIANCHIYOUQIZHAIQUANA"
+  },
+  {
+    "基金代码": "000201",
+    "拼音缩写": "NATXYNDQKFZQA",
+    "基金简称": "诺安泰鑫一年定期开放债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "NUOANTAIXINYINIANDINGQIKAIFANGZHAIQUANA"
+  },
+  {
+    "基金代码": "000203",
+    "拼音缩写": "GFRRSYHBA",
+    "基金简称": "国富日日收益货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "GUOFURIRISHOUYIHUOBIA"
+  },
+  {
+    "基金代码": "000204",
+    "拼音缩写": "GFRRSYHBB",
+    "基金简称": "国富日日收益货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "GUOFURIRISHOUYIHUOBIB"
+  },
+  {
+    "基金代码": "000205",
+    "拼音缩写": "YFDTZJXYZZQA",
+    "基金简称": "易方达投资级信用债债券A",
+    "基金类型": "债券型-信用债",
+    "拼音全称": "YIFANGDATOUZIJIXINYONGZHAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000206",
+    "拼音缩写": "YFDTZJXYZZQC",
+    "基金简称": "易方达投资级信用债债券C",
+    "基金类型": "债券型-信用债",
+    "拼音全称": "YIFANGDATOUZIJIXINYONGZHAIZHAIQUANC"
+  },
+  {
+    "基金代码": "000207",
+    "拼音缩写": "JXSZZQZQA",
+    "基金简称": "建信双债增强债券A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "JIANXINSHUANGZHAIZENGQIANGZHAIQUANA"
+  },
+  {
+    "基金代码": "000208",
+    "拼音缩写": "JXSZZQZQC",
+    "基金简称": "建信双债增强债券C",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "JIANXINSHUANGZHAIZENGQIANGZHAIQUANC"
+  },
+  {
+    "基金代码": "000209",
+    "拼音缩写": "ZXBCXXCYHHA",
+    "基金简称": "中信保诚新兴产业混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "ZHONGXINBAOCHENGXINXINGCHANYEHUNHEA"
+  },
+  {
+    "基金代码": "000210",
+    "拼音缩写": "GDXJBHBA",
+    "基金简称": "光大现金宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "GUANGDAXIANJINBAOHUOBIA"
+  },
+  {
+    "基金代码": "000211",
+    "拼音缩写": "GDXJBHBB",
+    "基金简称": "光大现金宝货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "GUANGDAXIANJINBAOHUOBIB"
+  },
+  {
+    "基金代码": "000212",
+    "拼音缩写": "TXXYDQKFA",
+    "基金简称": "泰信鑫益定期开放A",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "TAIXINXINYIDINGQIKAIFANGA"
+  },
+  {
+    "基金代码": "000213",
+    "拼音缩写": "TXXYDQKFC",
+    "基金简称": "泰信鑫益定期开放C",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "TAIXINXINYIDINGQIKAIFANGC"
+  },
+  {
+    "基金代码": "000214",
+    "拼音缩写": "GFCZYXHH",
+    "基金简称": "广发成长优选混合",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "GUANGFACHENGZHANGYOUXUANHUNHE"
+  },
+  {
+    "基金代码": "000215",
+    "拼音缩写": "GFQSYXLHPZHHA",
+    "基金简称": "广发趋势优选灵活配置混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "GUANGFAQUSHIYOUXUANLINGHUOPEIZHIHUNHEA"
+  },
+  {
+    "基金代码": "000216",
+    "拼音缩写": "HAHJETFLJA",
+    "基金简称": "华安黄金ETF联接A",
+    "基金类型": "指数型-其他",
+    "拼音全称": "HUAANHUANGJINETFLIANJIEA"
+  },
+  {
+    "基金代码": "000217",
+    "拼音缩写": "HAHJETFLJC",
+    "基金简称": "华安黄金ETF联接C",
+    "基金类型": "指数型-其他",
+    "拼音全称": "HUAANHUANGJINETFLIANJIEC"
+  },
+  {
+    "基金代码": "000218",
+    "拼音缩写": "GTHJETFLJA",
+    "基金简称": "国泰黄金ETF联接A",
+    "基金类型": "指数型-其他",
+    "拼音全称": "GUOTAIHUANGJINETFLIANJIEA"
+  },
+  {
+    "基金代码": "000219",
+    "拼音缩写": "BSYYHHA",
+    "基金简称": "博时裕益混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "BOSHIYUYIHUNHEA"
+  },
+  {
+    "基金代码": "000220",
+    "拼音缩写": "FGYLBJHYHHA",
+    "基金简称": "富国医疗保健行业混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "FUGUOYILIAOBAOJIANHANGYEHUNHEA"
+  },
+  {
+    "基金代码": "000221",
+    "拼音缩写": "HTFNNLDQKFZQA",
+    "基金简称": "汇添富年年利定期开放债券A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "HUITIANFUNIANNIANLIDINGQIKAIFANGZHAIQUANA"
+  },
+  {
+    "基金代码": "000222",
+    "拼音缩写": "HTFNNLDQKFZQC",
+    "基金简称": "汇添富年年利定期开放债券C",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "HUITIANFUNIANNIANLIDINGQIKAIFANGZHAIQUANC"
+  },
+  {
+    "基金代码": "000227",
+    "拼音缩写": "HANNHZQA",
+    "基金简称": "华安年年红债券A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "HUAANNIANNIANHONGZHAIQUANA"
+  },
+  {
+    "基金代码": "000235",
+    "拼音缩写": "NAWGSYYNDQKFZQA",
+    "基金简称": "诺安稳固收益一年定期开放债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "NUOANWENGUSHOUYIYINIANDINGQIKAIFANGZHAIQUANA"
+  },
+  {
+    "基金代码": "000236",
+    "拼音缩写": "GYYYXDQZFZQA",
+    "基金简称": "工银月月薪定期支付债券A",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "GONGYINYUEYUEXINDINGQIZHIFUZHAIQUANA"
+  },
+  {
+    "基金代码": "000239",
+    "拼音缩写": "HANNYDKZA",
+    "基金简称": "华安年年盈定开债A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "HUAANNIANNIANYINGDINGKAIZHAIA"
+  },
+  {
+    "基金代码": "000240",
+    "拼音缩写": "HANNYDKZC",
+    "基金简称": "华安年年盈定开债C",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "HUAANNIANNIANYINGDINGKAIZHAIC"
+  },
+  {
+    "基金代码": "000241",
+    "拼音缩写": "BYHXYSHHC",
+    "基金简称": "宝盈核心优势混合C",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "BAOYINGHEXINYOUSHIHUNHEC"
+  },
+  {
+    "基金代码": "000242",
+    "拼音缩写": "JSCCCLJXLHPZHHA",
+    "基金简称": "景顺长城策略精选灵活配置混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "JINGSHUNCHANGCHENGCELUEJINGXUANLINGHUOPEIZHIHUNHEA"
+  },
+  {
+    "基金代码": "000244",
+    "拼音缩写": "THWLDQKFA",
+    "基金简称": "天弘稳利定期开放A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "TIANHONGWENLIDINGQIKAIFANGA"
+  },
+  {
+    "基金代码": "000245",
+    "拼音缩写": "THWLDQKFB",
+    "基金简称": "天弘稳利定期开放B",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "TIANHONGWENLIDINGQIKAIFANGB"
+  },
+  {
+    "基金代码": "000248",
+    "拼音缩写": "HTFZZZYXFETFLJA",
+    "基金简称": "汇添富中证主要消费ETF联接A",
+    "基金类型": "指数型-股票",
+    "拼音全称": "HUITIANFUZHONGZHENGZHUYAOXIAOFEIETFLIANJIEA"
+  },
+  {
+    "基金代码": "000251",
+    "拼音缩写": "GYJRDCHHA",
+    "基金简称": "工银金融地产混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "GONGYINJINRONGDICHANHUNHEA"
+  },
+  {
+    "基金代码": "000252",
+    "拼音缩写": "JSCCJXXYCZZQA",
+    "基金简称": "景顺长城景兴信用纯债债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "JINGSHUNCHANGCHENGJINGXINGXINYONGCHUNZHAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000253",
+    "拼音缩写": "JSCCJXXYCZZQC",
+    "基金简称": "景顺长城景兴信用纯债债券C",
+    "基金类型": "债券型-长债",
+    "拼音全称": "JINGSHUNCHANGCHENGJINGXINGXINYONGCHUNZHAIZHAIQUANC"
+  },
+  {
+    "基金代码": "000254",
+    "拼音缩写": "CCZQSYDKZQA",
+    "基金简称": "长城增强收益定开债券A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "CHANGCHENGZENGQIANGSHOUYIDINGKAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000255",
+    "拼音缩写": "CCZQSYDKZQC",
+    "基金简称": "长城增强收益定开债券C",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "CHANGCHENGZENGQIANGSHOUYIDINGKAIZHAIQUANC"
+  },
+  {
+    "基金代码": "000259",
+    "拼音缩写": "NYQJSYHH",
+    "基金简称": "农银区间收益混合",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "NONGYINQUJIANSHOUYIHUNHE"
+  },
+  {
+    "基金代码": "000263",
+    "拼音缩写": "GYXXCYHHA",
+    "基金简称": "工银信息产业混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "GONGYINXINXICHANYEHUNHEA"
+  },
+  {
+    "基金代码": "000264",
+    "拼音缩写": "BSNXZZHHA",
+    "基金简称": "博时内需增长混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "BOSHINEIXUZENGZHANGHUNHEA"
+  },
+  {
+    "基金代码": "000265",
+    "拼音缩写": "YFDHJTL1NDKZA",
+    "基金简称": "易方达恒久添利1年定开债A",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "YIFANGDAHENGJIUTIANLI1NIANDINGKAIZHAIA"
+  },
+  {
+    "基金代码": "000266",
+    "拼音缩写": "YFDHJTL1NDKZC",
+    "基金简称": "易方达恒久添利1年定开债C",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "YIFANGDAHENGJIUTIANLI1NIANDINGKAIZHAIC"
+  },
+  {
+    "基金代码": "000267",
+    "拼音缩写": "GFJLYNDKZA",
+    "基金简称": "广发集利一年定开债A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "GUANGFAJILIYINIANDINGKAIZHAIA"
+  },
+  {
+    "基金代码": "000268",
+    "拼音缩写": "GFJLYNDKZC",
+    "基金简称": "广发集利一年定开债C",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "GUANGFAJILIYINIANDINGKAIZHAIC"
+  },
+  {
+    "基金代码": "000270",
+    "拼音缩写": "JXLHPZHHA",
+    "基金简称": "建信灵活配置混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "JIANXINLINGHUOPEIZHIHUNHEA"
+  },
+  {
+    "基金代码": "000271",
+    "拼音缩写": "ZYDKZQA",
+    "基金简称": "中邮定开债券A",
+    "基金类型": "债券型-信用债",
+    "拼音全称": "ZHONGYOUDINGKAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000272",
+    "拼音缩写": "ZYDKZQC",
+    "基金简称": "中邮定开债券C",
+    "基金类型": "债券型-信用债",
+    "拼音全称": "ZHONGYOUDINGKAIZHAIQUANC"
+  },
+  {
+    "基金代码": "000273",
+    "拼音缩写": "HRYDAXLHPZHHA",
+    "基金简称": "华润元大安鑫灵活配置混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "HUARUNYUANDAANXINLINGHUOPEIZHIHUNHEA"
+  },
+  {
+    "基金代码": "000274",
+    "拼音缩写": "GFYTZGSYZQDIIA",
+    "基金简称": "广发亚太中高收益债(QDII)A",
+    "基金类型": "QDII-纯债",
+    "拼音全称": "GUANGFAYATAIZHONGGAOSHOUYIZHAIQDIIA"
+  },
+  {
+    "基金代码": "000275",
+    "拼音缩写": "GFYTZGSYZMYXHQDIIA",
+    "基金简称": "广发亚太中高收益债美元现汇(QDII)A",
+    "基金类型": "QDII-纯债",
+    "拼音全称": "GUANGFAYATAIZHONGGAOSHOUYIZHAIMEIYUANXIANHUIQDIIA"
+  },
+  {
+    "基金代码": "000277",
+    "拼音缩写": "BSSYXZQA",
+    "基金简称": "博时双月薪债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "BOSHISHUANGYUEXINZHAIQUANA"
+  },
+  {
+    "基金代码": "000279",
+    "拼音缩写": "HSHLYXHH",
+    "基金简称": "华商红利优选混合",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "HUASHANGHONGLIYOUXUANHUNHE"
+  },
+  {
+    "基金代码": "000286",
+    "拼音缩写": "YHXYJJHZQA",
+    "基金简称": "银华信用季季红债券A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "YINHUAXINYONGJIJIHONGZHAIQUANA"
+  },
+  {
+    "基金代码": "000289",
+    "拼音缩写": "PHFTDKZA",
+    "基金简称": "鹏华丰泰定开债A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "PENGHUAFENGTAIDINGKAIZHAIA"
+  },
+  {
+    "基金代码": "000290",
+    "拼音缩写": "PHQQGSYZQDII",
+    "基金简称": "鹏华全球高收益债(QDII)",
+    "基金类型": "QDII-纯债",
+    "拼音全称": "PENGHUAQUANQIUGAOSHOUYIZHAIQDII"
+  },
+  {
+    "基金代码": "000294",
+    "拼音缩写": "HASTYXHHA",
+    "基金简称": "华安生态优先混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "HUAANSHENGTAIYOUXIANHUNHEA"
+  },
+  {
+    "基金代码": "000295",
+    "拼音缩写": "PHFSDQKFZQA",
+    "基金简称": "鹏华丰实定期开放债券A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "PENGHUAFENGSHIDINGQIKAIFANGZHAIQUANA"
+  },
+  {
+    "基金代码": "000296",
+    "拼音缩写": "PHFSDQKFZQB",
+    "基金简称": "鹏华丰实定期开放债券B",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "PENGHUAFENGSHIDINGQIKAIFANGZHAIQUANB"
+  },
+  {
+    "基金代码": "000297",
+    "拼音缩写": "PHKZZZQA",
+    "基金简称": "鹏华可转债债券A",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "PENGHUAKEZHUANZHAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000298",
+    "拼音缩写": "ZHCZZQA",
+    "基金简称": "中海纯债债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "ZHONGHAICHUNZHAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000299",
+    "拼音缩写": "ZHCZZQC",
+    "基金简称": "中海纯债债券C",
+    "基金类型": "债券型-长债",
+    "拼音全称": "ZHONGHAICHUNZHAIZHAIQUANC"
+  },
+  {
+    "基金代码": "000300",
+    "拼音缩写": "DBDLHBA",
+    "基金简称": "德邦德利货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "DEBANGDELIHUOBIA"
+  },
+  {
+    "基金代码": "000301",
+    "拼音缩写": "DBDLHBB",
+    "基金简称": "德邦德利货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "DEBANGDELIHUOBIB"
+  },
+  {
+    "基金代码": "000305",
+    "拼音缩写": "ZYZGDJZQA",
+    "基金简称": "中银中高等级债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "ZHONGYINZHONGGAODENGJIZHAIQUANA"
+  },
+  {
+    "基金代码": "000306",
+    "拼音缩写": "THHLZQA",
+    "基金简称": "天弘弘利债券A",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "TIANHONGHONGLIZHAIQUANA"
+  },
+  {
+    "基金代码": "000307",
+    "拼音缩写": "YFDHJETFLJA",
+    "基金简称": "易方达黄金ETF联接A",
+    "基金类型": "指数型-其他",
+    "拼音全称": "YIFANGDAHUANGJINETFLIANJIEA"
+  },
+  {
+    "基金代码": "000308",
+    "拼音缩写": "JXCXZGHH",
+    "基金简称": "建信创新中国混合",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "JIANXINCHUANGXINZHONGGUOHUNHE"
+  },
+  {
+    "基金代码": "000309",
+    "拼音缩写": "DMPZSHJXGPA",
+    "基金简称": "大摩品质生活精选股票A",
+    "基金类型": "股票型",
+    "拼音全称": "DAMOPINZHISHENGHUOJINGXUANGUPIAOA"
+  },
+  {
+    "基金代码": "000310",
+    "拼音缩写": "AXYLXYZQA",
+    "基金简称": "安信永利信用债券A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "ANXINYONGLIXINYONGZHAIQUANA"
+  },
+  {
+    "基金代码": "000311",
+    "拼音缩写": "JSCCHS300ZSZQA",
+    "基金简称": "景顺长城沪深300指数增强A",
+    "基金类型": "指数型-股票",
+    "拼音全称": "JINGSHUNCHANGCHENGHUSHEN300ZHISHUZENGQIANGA"
+  },
+  {
+    "基金代码": "000312",
+    "拼音缩写": "HAHS300ZQA",
+    "基金简称": "华安沪深300增强A",
+    "基金类型": "指数型-股票",
+    "拼音全称": "HUAANHUSHEN300ZENGQIANGA"
+  },
+  {
+    "基金代码": "000313",
+    "拼音缩写": "HAHS300ZQC",
+    "基金简称": "华安沪深300增强C",
+    "基金类型": "指数型-股票",
+    "拼音全称": "HUAANHUSHEN300ZENGQIANGC"
+  },
+  {
+    "基金代码": "000314",
+    "拼音缩写": "ZSRFLHPZHHFQSA",
+    "基金简称": "招商瑞丰灵活配置混合发起式A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "ZHAOSHANGRUIFENGLINGHUOPEIZHIHUNHEFAQISHIA"
+  },
+  {
+    "基金代码": "000319",
+    "拼音缩写": "HLTLZQA",
+    "基金简称": "宏利淘利债券A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "HONGLITAOLIZHAIQUANA"
+  },
+  {
+    "基金代码": "000320",
+    "拼音缩写": "HLTLZQC",
+    "基金简称": "宏利淘利债券C",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "HONGLITAOLIZHAIQUANC"
+  },
+  {
+    "基金代码": "000322",
+    "拼音缩写": "NYHLJHZQA",
+    "基金简称": "农银汇理金汇债券A",
+    "基金类型": "债券型-信用债",
+    "拼音全称": "NONGYINHUILIJINHUIZHAIQUANA"
+  },
+  {
+    "基金代码": "000324",
+    "拼音缩写": "HRYDXJSYHBA",
+    "基金简称": "华润元大现金收益货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "HUARUNYUANDAXIANJINSHOUYIHUOBIA"
+  },
+  {
+    "基金代码": "000325",
+    "拼音缩写": "HRYDXJSYHBB",
+    "基金简称": "华润元大现金收益货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "HUARUNYUANDAXIANJINSHOUYIHUOBIB"
+  },
+  {
+    "基金代码": "000326",
+    "拼音缩写": "NFZXPCZGPA",
+    "基金简称": "南方中小盘成长股票A",
+    "基金类型": "股票型",
+    "拼音全称": "NANFANGZHONGXIAOPANCHENGZHANGGUPIAOA"
+  },
+  {
+    "基金代码": "000327",
+    "拼音缩写": "NFQLXLCHHA",
+    "基金简称": "南方潜力新蓝筹混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "NANFANGQIANLIXINLANCHOUHUNHEA"
+  },
+  {
+    "基金代码": "000328",
+    "拼音缩写": "MGZXDLHHA",
+    "基金简称": "摩根转型动力混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "MOGENZHUANXINGDONGLIHUNHEA"
+  },
+  {
+    "基金代码": "000329",
+    "拼音缩写": "PHFRDKZ",
+    "基金简称": "鹏华丰饶定开债",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "PENGHUAFENGRAODINGKAIZHAI"
+  },
+  {
+    "基金代码": "000330",
+    "拼音缩写": "HTFXJBHBA",
+    "基金简称": "汇添富现金宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "HUITIANFUXIANJINBAOHUOBIA"
+  },
+  {
+    "基金代码": "000331",
+    "拼音缩写": "ZJHBA",
+    "基金简称": "中加货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "ZHONGJIAHUOBIA"
+  },
+  {
+    "基金代码": "000332",
+    "拼音缩写": "ZJHBC",
+    "基金简称": "中加货币C",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "ZHONGJIAHUOBIC"
+  },
+  {
+    "基金代码": "000333",
+    "拼音缩写": "CCWGSYZQA",
+    "基金简称": "长城稳固收益债券A",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "CHANGCHENGWENGUSHOUYIZHAIQUANA"
+  },
+  {
+    "基金代码": "000334",
+    "拼音缩写": "CCWGSYZQC",
+    "基金简称": "长城稳固收益债券C",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "CHANGCHENGWENGUSHOUYIZHAIQUANC"
+  },
+  {
+    "基金代码": "000335",
+    "拼音缩写": "AXYLXYZQC",
+    "基金简称": "安信永利信用债券C",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "ANXINYONGLIXINYONGZHAIQUANC"
+  },
+  {
+    "基金代码": "000336",
+    "拼音缩写": "NYYJJXHH",
+    "基金简称": "农银研究精选混合",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "NONGYINYANJIUJINGXUANHUNHE"
+  },
+  {
+    "基金代码": "000338",
+    "拼音缩写": "PHSZBLZQB",
+    "基金简称": "鹏华双债保利债券B",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "PENGHUASHUANGZHAIBAOLIZHAIQUANB"
+  },
+  {
+    "基金代码": "000339",
+    "拼音缩写": "CCYLBJHHA",
+    "基金简称": "长城医疗保健混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "CHANGCHENGYILIAOBAOJIANHUNHEA"
+  },
+  {
+    "基金代码": "000341",
+    "拼音缩写": "JSXXSCC2QDII",
+    "基金简称": "嘉实新兴市场C2(QDII)",
+    "基金类型": "QDII-纯债",
+    "拼音全称": "JIASHIXINXINGSHICHANGC2QDII"
+  },
+  {
+    "基金代码": "000342",
+    "拼音缩写": "JSXXSCA1QDII",
+    "基金简称": "嘉实新兴市场A1(QDII)",
+    "基金类型": "QDII-纯债",
+    "拼音全称": "JIASHIXINXINGSHICHANGA1QDII"
+  },
+  {
+    "基金代码": "000343",
+    "拼音缩写": "HXCFBHBA",
+    "基金简称": "华夏财富宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "HUAXIACAIFUBAOHUOBIA"
+  },
+  {
+    "基金代码": "000345",
+    "拼音缩写": "PHFRDKZ",
+    "基金简称": "鹏华丰融定开债",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "PENGHUAFENGRONGDINGKAIZHAI"
+  },
+  {
+    "基金代码": "000346",
+    "拼音缩写": "JXAXHB6GYDKA",
+    "基金简称": "建信安心回报6个月定开A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "JIANXINANXINHUIBAO6GEYUEDINGKAIA"
+  },
+  {
+    "基金代码": "000347",
+    "拼音缩写": "JXAXHB6GYDKC",
+    "基金简称": "建信安心回报6个月定开C",
+    "基金类型": "债券型-长债",
+    "拼音全称": "JIANXINANXINHUIBAO6GEYUEDINGKAIC"
+  },
+  {
+    "基金代码": "000351",
+    "拼音缩写": "GFHFYNCYQZQA",
+    "基金简称": "国富恒丰一年持有期债券A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "GUOFUHENGFENGYINIANCHIYOUQIZHAIQUANA"
+  },
+  {
+    "基金代码": "000352",
+    "拼音缩写": "GFHFYNCYQZQC",
+    "基金简称": "国富恒丰一年持有期债券C",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "GUOFUHENGFENGYINIANCHIYOUQIZHAIQUANC"
+  },
+  {
+    "基金代码": "000354",
+    "拼音缩写": "CSCZHZTHHA",
+    "基金简称": "长盛城镇化主题混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "CHANGSHENGCHENGZHENHUAZHUTIHUNHEA"
+  },
+  {
+    "基金代码": "000355",
+    "拼音缩写": "NFFYXYZQZQA",
+    "基金简称": "南方丰元信用增强债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "NANFANGFENGYUANXINYONGZENGQIANGZHAIQUANA"
+  },
+  {
+    "基金代码": "000356",
+    "拼音缩写": "NFFYXYZQZQC",
+    "基金简称": "南方丰元信用增强债券C",
+    "基金类型": "债券型-长债",
+    "拼音全称": "NANFANGFENGYUANXINYONGZENGQIANGZHAIQUANC"
+  },
+  {
+    "基金代码": "000359",
+    "拼音缩写": "YFDYLCHBA",
+    "基金简称": "易方达易理财货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "YIFANGDAYILICAIHUOBIA"
+  },
+  {
+    "基金代码": "000362",
+    "拼音缩写": "GTJXJZYSHHA",
+    "基金简称": "国泰聚信价值优势混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "GUOTAIJUXINJIAZHIYOUSHIHUNHEA"
+  },
+  {
+    "基金代码": "000363",
+    "拼音缩写": "GTJXJZYSHHC",
+    "基金简称": "国泰聚信价值优势混合C",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "GUOTAIJUXINJIAZHIYOUSHIHUNHEC"
+  },
+  {
+    "基金代码": "000366",
+    "拼音缩写": "HTFTFTHBA",
+    "基金简称": "汇添富添富通货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "HUITIANFUTIANFUTONGHUOBIA"
+  },
+  {
+    "基金代码": "000367",
+    "拼音缩写": "GTAKDQZFHHA",
+    "基金简称": "国泰安康定期支付混合A",
+    "基金类型": "混合型-偏债",
+    "拼音全称": "GUOTAIANKANGDINGQIZHIFUHUNHEA"
+  },
+  {
+    "基金代码": "000368",
+    "拼音缩写": "HTFHS300AZZSA",
+    "基金简称": "汇添富沪深300安中指数A",
+    "基金类型": "指数型-股票",
+    "拼音全称": "HUITIANFUHUSHEN300ANZHONGZHISHUA"
+  },
+  {
+    "基金代码": "000369",
+    "拼音缩写": "GFQQYLBJZSRMBQDIIA",
+    "基金简称": "广发全球医疗保健指数人民币(QDII)A",
+    "基金类型": "指数型-海外股票",
+    "拼音全称": "GUANGFAQUANQIUYILIAOBAOJIANZHISHURENMINBIQDIIA"
+  },
+  {
+    "基金代码": "000370",
+    "拼音缩写": "GFQQYLBJMYXHQDIIA",
+    "基金简称": "广发全球医疗保健美元现汇(QDII)A",
+    "基金类型": "指数型-海外股票",
+    "拼音全称": "GUANGFAQUANQIUYILIAOBAOJIANMEIYUANXIANHUIQDIIA"
+  },
+  {
+    "基金代码": "000371",
+    "拼音缩写": "MSJYXJBHBA",
+    "基金简称": "民生加银现金宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "MINSHENGJIAYINXIANJINBAOHUOBIA"
+  },
+  {
+    "基金代码": "000372",
+    "拼音缩写": "ZYHLBNDQKFZQA",
+    "基金简称": "中银惠利半年定期开放债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "ZHONGYINHUILIBANNIANDINGQIKAIFANGZHAIQUANA"
+  },
+  {
+    "基金代码": "000373",
+    "拼音缩写": "HAZZXFYYETFLJA",
+    "基金简称": "华安中证细分医药ETF联接A",
+    "基金类型": "指数型-股票",
+    "拼音全称": "HUAANZHONGZHENGXIFENYIYAOETFLIANJIEA"
+  },
+  {
+    "基金代码": "000376",
+    "拼音缩写": "HAZZXFYYETFLJC",
+    "基金简称": "华安中证细分医药ETF联接C",
+    "基金类型": "指数型-股票",
+    "拼音全称": "HUAANZHONGZHENGXIFENYIYAOETFLIANJIEC"
+  },
+  {
+    "基金代码": "000377",
+    "拼音缩写": "MGSZZLZQA",
+    "基金简称": "摩根双债增利债券A",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "MOGENSHUANGZHAIZENGLIZHAIQUANA"
+  },
+  {
+    "基金代码": "000378",
+    "拼音缩写": "MGSZZLZQC",
+    "基金简称": "摩根双债增利债券C",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "MOGENSHUANGZHAIZENGLIZHAIQUANC"
+  },
+  {
+    "基金代码": "000379",
+    "拼音缩写": "PARZLHBA",
+    "基金简称": "平安日增利货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "PINGANRIZENGLIHUOBIA"
+  },
+  {
+    "基金代码": "000380",
+    "拼音缩写": "JSCCJYHBA",
+    "基金简称": "景顺长城景益货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "JINGSHUNCHANGCHENGJINGYIHUOBIA"
+  },
+  {
+    "基金代码": "000381",
+    "拼音缩写": "JSCCJYHBB",
+    "基金简称": "景顺长城景益货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "JINGSHUNCHANGCHENGJINGYIHUOBIB"
+  },
+  {
+    "基金代码": "000385",
+    "拼音缩写": "JSCCJYSLZQA",
+    "基金简称": "景顺长城景颐双利债券A",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "JINGSHUNCHANGCHENGJINGYISHUANGLIZHAIQUANA"
+  },
+  {
+    "基金代码": "000386",
+    "拼音缩写": "JSCCJYSLZQC",
+    "基金简称": "景顺长城景颐双利债券C",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "JINGSHUNCHANGCHENGJINGYISHUANGLIZHAIQUANC"
+  },
+  {
+    "基金代码": "000389",
+    "拼音缩写": "GFTTHHBA",
+    "基金简称": "广发天天红货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "GUANGFATIANTIANHONGHUOBIA"
+  },
+  {
+    "基金代码": "000390",
+    "拼音缩写": "HSYSHYHHA",
+    "基金简称": "华商优势行业混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "HUASHANGYOUSHIHANGYEHUNHEA"
+  },
+  {
+    "基金代码": "000394",
+    "拼音缩写": "RTTYDRZQA",
+    "基金简称": "融通通源短融债券A",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "RONGTONGTONGYUANDUANRONGZHAIQUANA"
+  },
+  {
+    "基金代码": "000395",
+    "拼音缩写": "HTFAXZGZQA",
+    "基金简称": "汇添富安心中国债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "HUITIANFUANXINZHONGGUOZHAIQUANA"
+  },
+  {
+    "基金代码": "000396",
+    "拼音缩写": "HTFAXZGZQC",
+    "基金简称": "汇添富安心中国债券C",
+    "基金类型": "债券型-长债",
+    "拼音全称": "HUITIANFUANXINZHONGGUOZHAIQUANC"
+  },
+  {
+    "基金代码": "000397",
+    "拼音缩写": "HTFQEBHBA",
+    "基金简称": "汇添富全额宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "HUITIANFUQUANEBAOHUOBIA"
+  },
+  {
+    "基金代码": "000398",
+    "拼音缩写": "HFLHPZHHA",
+    "基金简称": "华富灵活配置混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "HUAFULINGHUOPEIZHIHUNHEA"
+  },
+  {
+    "基金代码": "000402",
+    "拼音缩写": "GYCZZQA",
+    "基金简称": "工银纯债债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "GONGYINCHUNZHAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000403",
+    "拼音缩写": "GYCZZQB",
+    "基金简称": "工银纯债债券B",
+    "基金类型": "债券型-长债",
+    "拼音全称": "GONGYINCHUNZHAIZHAIQUANB"
+  },
+  {
+    "基金代码": "000404",
+    "拼音缩写": "YFDXXCZLHPZ",
+    "基金简称": "易方达新兴成长灵活配置",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "YIFANGDAXINXINGCHENGZHANGLINGHUOPEIZHI"
+  },
+  {
+    "基金代码": "000406",
+    "拼音缩写": "HTFSLZQZQA",
+    "基金简称": "汇添富双利增强债券A",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "HUITIANFUSHUANGLIZENGQIANGZHAIQUANA"
+  },
+  {
+    "基金代码": "000407",
+    "拼音缩写": "HTFSLZQZQC",
+    "基金简称": "汇添富双利增强债券C",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "HUITIANFUSHUANGLIZENGQIANGZHAIQUANC"
+  },
+  {
+    "基金代码": "000408",
+    "拼音缩写": "MSJYCZHHHA",
+    "基金简称": "民生加银城镇化混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "MINSHENGJIAYINCHENGZHENHUAHUNHEA"
+  },
+  {
+    "基金代码": "000409",
+    "拼音缩写": "PHHBCYGPA",
+    "基金简称": "鹏华环保产业股票A",
+    "基金类型": "股票型",
+    "拼音全称": "PENGHUAHUANBAOCHANYEGUPIAOA"
+  },
+  {
+    "基金代码": "000410",
+    "拼音缩写": "YMFWLXHHA",
+    "基金简称": "益民服务领先混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "YIMINFUWULINGXIANHUNHEA"
+  },
+  {
+    "基金代码": "000411",
+    "拼音缩写": "JSCCYZCZGPA",
+    "基金简称": "景顺长城优质成长股票A",
+    "基金类型": "股票型",
+    "拼音全称": "JINGSHUNCHANGCHENGYOUZHICHENGZHANGGUPIAOA"
+  },
+  {
+    "基金代码": "000414",
+    "拼音缩写": "JSJDSYCLDQHHA",
+    "基金简称": "嘉实绝对收益策略定期混合A",
+    "基金类型": "混合型-绝对收益",
+    "拼音全称": "JIASHIJUEDUISHOUYICELUEDINGQIHUNHEA"
+  },
+  {
+    "基金代码": "000415",
+    "拼音缩写": "DMTL18GYDKZA",
+    "基金简称": "大摩添利18个月定开债A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "DAMOTIANLI18GEYUEDINGKAIZHAIA"
+  },
+  {
+    "基金代码": "000416",
+    "拼音缩写": "DMTL18GYDKZC",
+    "基金简称": "大摩添利18个月定开债C",
+    "基金类型": "债券型-长债",
+    "拼音全称": "DAMOTIANLI18GEYUEDINGKAIZHAIC"
+  },
+  {
+    "基金代码": "000418",
+    "拼音缩写": "JSCCCZZXGPA",
+    "基金简称": "景顺长城成长之星股票A",
+    "基金类型": "股票型",
+    "拼音全称": "JINGSHUNCHANGCHENGCHENGZHANGZHIXINGGUPIAOA"
+  },
+  {
+    "基金代码": "000419",
+    "拼音缩写": "DMYZXJCZA",
+    "基金简称": "大摩优质信价纯债A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "DAMOYOUZHIXINJIACHUNZHAIA"
+  },
+  {
+    "基金代码": "000420",
+    "拼音缩写": "DMYZXJCZC",
+    "基金简称": "大摩优质信价纯债C",
+    "基金类型": "债券型-长债",
+    "拼音全称": "DAMOYOUZHIXINJIACHUNZHAIC"
+  },
+  {
+    "基金代码": "000423",
+    "拼音缩写": "QHKYSJQDHHA",
+    "基金简称": "前海开源事件驱动混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "QIANHAIKAIYUANSHIJIANQUDONGHUNHEA"
+  },
+  {
+    "基金代码": "000424",
+    "拼音缩写": "CSTLBHBA",
+    "基金简称": "长盛添利宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "CHANGSHENGTIANLIBAOHUOBIA"
+  },
+  {
+    "基金代码": "000425",
+    "拼音缩写": "CSTLBHBB",
+    "基金简称": "长盛添利宝货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "CHANGSHENGTIANLIBAOHUOBIB"
+  },
+  {
+    "基金代码": "000431",
+    "拼音缩写": "PHPPCCHH",
+    "基金简称": "鹏华品牌传承混合",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "PENGHUAPINPAICHUANCHENGHUNHE"
+  },
+  {
+    "基金代码": "000432",
+    "拼音缩写": "ZYYXQYHHA",
+    "基金简称": "中银优秀企业混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "ZHONGYINYOUXIUQIYEHUNHEA"
+  },
+  {
+    "基金代码": "000433",
+    "拼音缩写": "AXXFYXHHA",
+    "基金简称": "安信鑫发优选混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "ANXINXINFAYOUXUANHUNHEA"
+  },
+  {
+    "基金代码": "000434",
+    "拼音缩写": "XHYNBHBA",
+    "基金简称": "新华壹诺宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "XINHUAYINUOBAOHUOBIA"
+  },
+  {
+    "基金代码": "000436",
+    "拼音缩写": "YFDYHDKHHA",
+    "基金简称": "易方达裕惠定开混合A",
+    "基金类型": "混合型-偏债",
+    "拼音全称": "YIFANGDAYUHUIDINGKAIHUNHEA"
+  },
+  {
+    "基金代码": "000452",
+    "拼音缩写": "NFYYBJHHA",
+    "基金简称": "南方医药保健混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "NANFANGYIYAOBAOJIANHUNHEA"
+  },
+  {
+    "基金代码": "000457",
+    "拼音缩写": "MGHXCZGPA",
+    "基金简称": "摩根核心成长股票A",
+    "基金类型": "股票型",
+    "拼音全称": "MOGENHEXINCHENGZHANGGUPIAOA"
+  },
+  {
+    "基金代码": "000458",
+    "拼音缩写": "YDLXHBA",
+    "基金简称": "英大领先回报A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "YINGDALINGXIANHUIBAOA"
+  },
+  {
+    "基金代码": "000459",
+    "拼音缩写": "YDLXHBB",
+    "基金简称": "英大领先回报B",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "YINGDALINGXIANHUIBAOB"
+  },
+  {
+    "基金代码": "000462",
+    "拼音缩写": "NYZTLDHHA",
+    "基金简称": "农银主题轮动混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "NONGYINZHUTILUNDONGHUNHEA"
+  },
+  {
+    "基金代码": "000464",
+    "拼音缩写": "JSHQBHBA",
+    "基金简称": "嘉实活期宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "JIASHIHUOQIBAOHUOBIA"
+  },
+  {
+    "基金代码": "000465",
+    "拼音缩写": "JSCCXYXDQZFZQ",
+    "基金简称": "景顺长城鑫月薪定期支付债券",
+    "基金类型": "债券型-长债",
+    "拼音全称": "JINGSHUNCHANGCHENGXINYUEXINDINGQIZHIFUZHAIQUAN"
+  },
+  {
+    "基金代码": "000469",
+    "拼音缩写": "FGMBQLYNQCZZQ",
+    "基金简称": "富国目标齐利一年期纯债债券",
+    "基金类型": "债券型-长债",
+    "拼音全称": "FUGUOMUBIAOQILIYINIANQICHUNZHAIZHAIQUAN"
+  },
+  {
+    "基金代码": "000470",
+    "拼音缩写": "FGMBQLYNQCZZQ",
+    "基金简称": "富国目标齐利一年期纯债债券(后端)",
+    "基金类型": "债券型-长债",
+    "拼音全称": "FUGUOMUBIAOQILIYINIANQICHUNZHAIZHAIQUAN"
+  },
+  {
+    "基金代码": "000471",
+    "拼音缩写": "FGCZFZGP",
+    "基金简称": "富国城镇发展股票",
+    "基金类型": "股票型",
+    "拼音全称": "FUGUOCHENGZHENFAZHANGUPIAO"
+  },
+  {
+    "基金代码": "000472",
+    "拼音缩写": "FGCZFZGP",
+    "基金简称": "富国城镇发展股票(后端)",
+    "基金类型": "股票型",
+    "拼音全称": "FUGUOCHENGZHENFAZHANGUPIAO"
+  },
+  {
+    "基金代码": "000475",
+    "拼音缩写": "GFTTLHBA",
+    "基金简称": "广发天天利货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "GUANGFATIANTIANLIHUOBIA"
+  },
+  {
+    "基金代码": "000476",
+    "拼音缩写": "GFTTLHBB",
+    "基金简称": "广发天天利货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "GUANGFATIANTIANLIHUOBIB"
+  },
+  {
+    "基金代码": "000477",
+    "拼音缩写": "GFZTLXHHA",
+    "基金简称": "广发主题领先混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "GUANGFAZHUTILINGXIANHUNHEA"
+  },
+  {
+    "基金代码": "000478",
+    "拼音缩写": "JXZZ500ZSZQA",
+    "基金简称": "建信中证500指数增强A",
+    "基金类型": "指数型-股票",
+    "拼音全称": "JIANXINZHONGZHENG500ZHISHUZENGQIANGA"
+  },
+  {
+    "基金代码": "000480",
+    "拼音缩写": "DFHXDLHHA",
+    "基金简称": "东方红新动力混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "DONGFANGHONGXINDONGLIHUNHEA"
+  },
+  {
+    "基金代码": "000483",
+    "拼音缩写": "XYHBA",
+    "基金简称": "鑫元货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "XINYUANHUOBIA"
+  },
+  {
+    "基金代码": "000484",
+    "拼音缩写": "XYHBB",
+    "基金简称": "鑫元货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "XINYUANHUOBIB"
+  },
+  {
+    "基金代码": "000487",
+    "拼音缩写": "JS3GYLCZQA",
+    "基金简称": "嘉实3个月理财债券A",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "JIASHI3GEYUELICAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000488",
+    "拼音缩写": "JS3GYLCZQE",
+    "基金简称": "嘉实3个月理财债券E",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "JIASHI3GEYUELICAIZHAIQUANE"
+  },
+  {
+    "基金代码": "000493",
+    "拼音缩写": "NFXJTA",
+    "基金简称": "南方现金通A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "NANFANGXIANJINTONGA"
+  },
+  {
+    "基金代码": "000494",
+    "拼音缩写": "NFXJTB",
+    "基金简称": "南方现金通B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "NANFANGXIANJINTONGB"
+  },
+  {
+    "基金代码": "000495",
+    "拼音缩写": "NFXJTC",
+    "基金简称": "南方现金通C",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "NANFANGXIANJINTONGC"
+  },
+  {
+    "基金代码": "000496",
+    "拼音缩写": "CACYJXHHA",
+    "基金简称": "长安产业精选混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "CHANGANCHANYEJINGXUANHUNHEA"
+  },
+  {
+    "基金代码": "000497",
+    "拼音缩写": "CTCZZQA",
+    "基金简称": "财通纯债债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "CAITONGCHUNZHAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000503",
+    "拼音缩写": "ZXJTJHZDZA",
+    "基金简称": "中信建投景和中短债A",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "ZHONGXINJIANTOUJINGHEZHONGDUANZHAIA"
+  },
+  {
+    "基金代码": "000504",
+    "拼音缩写": "ZXJTJHZDZC",
+    "基金简称": "中信建投景和中短债C",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "ZHONGXINJIANTOUJINGHEZHONGDUANZHAIC"
+  },
+  {
+    "基金代码": "000505",
+    "拼音缩写": "GSABHBA",
+    "基金简称": "国寿安保货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "GUOSHOUANBAOHUOBIA"
+  },
+  {
+    "基金代码": "000506",
+    "拼音缩写": "GSABHBB",
+    "基金简称": "国寿安保货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "GUOSHOUANBAOHUOBIB"
+  },
+  {
+    "基金代码": "000507",
+    "拼音缩写": "HLHDHHA",
+    "基金简称": "宏利宏达混合A",
+    "基金类型": "混合型-偏债",
+    "拼音全称": "HONGLIHONGDAHUNHEA"
+  },
+  {
+    "基金代码": "000508",
+    "拼音缩写": "HLHDHHB",
+    "基金简称": "宏利宏达混合B",
+    "基金类型": "混合型-偏债",
+    "拼音全称": "HONGLIHONGDAHUNHEB"
+  },
+  {
+    "基金代码": "000509",
+    "拼音缩写": "GFQDZHBA",
+    "基金简称": "广发钱袋子货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "GUANGFAQIANDAIZIHUOBIA"
+  },
+  {
+    "基金代码": "000511",
+    "拼音缩写": "GTGCQDLHPZHHA",
+    "基金简称": "国泰国策驱动灵活配置混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "GUOTAIGUOCEQUDONGLINGHUOPEIZHIHUNHEA"
+  },
+  {
+    "基金代码": "000512",
+    "拼音缩写": "GTHS300ZSZQA",
+    "基金简称": "国泰沪深300指数增强A",
+    "基金类型": "指数型-股票",
+    "拼音全称": "GUOTAIHUSHEN300ZHISHUZENGQIANGA"
+  },
+  {
+    "基金代码": "000513",
+    "拼音缩写": "FGGDZZHYGPA",
+    "基金简称": "富国高端制造行业股票A",
+    "基金类型": "股票型",
+    "拼音全称": "FUGUOGAODUANZHIZAOHANGYEGUPIAOA"
+  },
+  {
+    "基金代码": "000514",
+    "拼音缩写": "FGGDZZHYGPA",
+    "基金简称": "富国高端制造行业股票A(后端)",
+    "基金类型": "股票型",
+    "拼音全称": "FUGUOGAODUANZHIZAOHANGYEGUPIAOA"
+  },
+  {
+    "基金代码": "000516",
+    "拼音缩写": "FGXLYNQDQKFZQXA",
+    "基金简称": "富国祥利一年期定期开放债券型A",
+    "基金类型": "债券型-信用债",
+    "拼音全称": "FUGUOXIANGLIYINIANQIDINGQIKAIFANGZHAIQUANXINGA"
+  },
+  {
+    "基金代码": "000517",
+    "拼音缩写": "FGXLYNQDQKFZQXC",
+    "基金简称": "富国祥利一年期定期开放债券型C",
+    "基金类型": "债券型-信用债",
+    "拼音全称": "FUGUOXIANGLIYINIANQIDINGQIKAIFANGZHAIQUANXINGC"
+  },
+  {
+    "基金代码": "000520",
+    "拼音缩写": "SYXXJZCZHHA",
+    "基金简称": "上银新兴价值成长混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "SHANGYINXINXINGJIAZHICHENGZHANGHUNHEA"
+  },
+  {
+    "基金代码": "000521",
+    "拼音缩写": "NARXDKZQ",
+    "基金简称": "诺安瑞鑫定开债券",
+    "基金类型": "债券型-长债",
+    "拼音全称": "NUOANRUIXINDINGKAIZHAIQUAN"
+  },
+  {
+    "基金代码": "000522",
+    "拼音缩写": "HRYDXXCMKJHHA",
+    "基金简称": "华润元大信息传媒科技混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "HUARUNYUANDAXINXICHUANMEIKEJIHUNHEA"
+  },
+  {
+    "基金代码": "000523",
+    "拼音缩写": "GTRYYLBJHHA",
+    "基金简称": "国投瑞银医疗保健混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "GUOTOURUIYINYILIAOBAOJIANHUNHEA"
+  },
+  {
+    "基金代码": "000524",
+    "拼音缩写": "MGMSXQGPA",
+    "基金简称": "摩根民生需求股票A",
+    "基金类型": "股票型",
+    "拼音全称": "MOGENMINSHENGXUQIUGUPIAOA"
+  },
+  {
+    "基金代码": "000526",
+    "拼音缩写": "GTNYLHPZHHA",
+    "基金简称": "国泰浓益灵活配置混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "GUOTAINONGYILINGHUOPEIZHIHUNHEA"
+  },
+  {
+    "基金代码": "000527",
+    "拼音缩写": "NFXYXLHPZHHA",
+    "基金简称": "南方新优享灵活配置混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "NANFANGXINYOUXIANGLINGHUOPEIZHIHUNHEA"
+  },
+  {
+    "基金代码": "000528",
+    "拼音缩写": "GYXJHBA",
+    "基金简称": "工银薪金货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "GONGYINXINJINHUOBIA"
+  },
+  {
+    "基金代码": "000529",
+    "拼音缩写": "GFJZYSHHA",
+    "基金简称": "广发竞争优势混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "GUANGFAJINGZHENGYOUSHIHUNHEA"
+  },
+  {
+    "基金代码": "000530",
+    "拼音缩写": "ZSFSWDZZHHA",
+    "基金简称": "招商丰盛稳定增长混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "ZHAOSHANGFENGSHENGWENDINGZENGZHANGHUNHEA"
+  },
+  {
+    "基金代码": "000531",
+    "拼音缩写": "DWAEFLHPZHHA",
+    "基金简称": "东吴阿尔法灵活配置混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "DONGWUAERFALINGHUOPEIZHIHUNHEA"
+  },
+  {
+    "基金代码": "000532",
+    "拼音缩写": "JSCCYSQYHHA",
+    "基金简称": "景顺长城优势企业混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "JINGSHUNCHANGCHENGYOUSHIQIYEHUNHEA"
+  },
+  {
+    "基金代码": "000533",
+    "拼音缩写": "YYHBA",
+    "基金简称": "永赢货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "YONGYINGHUOBIA"
+  },
+  {
+    "基金代码": "000534",
+    "拼音缩写": "CSGDZBHHA",
+    "基金简称": "长盛高端装备混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "CHANGSHENGGAODUANZHUANGBEIHUNHEA"
+  },
+  {
+    "基金代码": "000535",
+    "拼音缩写": "CSHTHGHHA",
+    "基金简称": "长盛航天海工混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "CHANGSHENGHANGTIANHAIGONGHUNHEA"
+  },
+  {
+    "基金代码": "000536",
+    "拼音缩写": "QHKYKZZZQA",
+    "基金简称": "前海开源可转债债券A",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "QIANHAIKAIYUANKEZHUANZHAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000538",
+    "拼音缩写": "NAYSHYHHA",
+    "基金简称": "诺安优势行业混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "NUOANYOUSHIHANGYEHUNHEA"
+  },
+  {
+    "基金代码": "000539",
+    "拼音缩写": "ZYHQBHBA",
+    "基金简称": "中银活期宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "ZHONGYINHUOQIBAOHUOBIA"
+  },
+  {
+    "基金代码": "000540",
+    "拼音缩写": "GJJTTHBA",
+    "基金简称": "国金金腾通货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "GUOJINJINTENGTONGHUOBIA"
+  },
+  {
+    "基金代码": "000541",
+    "拼音缩写": "HSCXCZHHFQSA",
+    "基金简称": "华商创新成长混合发起式A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "HUASHANGCHUANGXINCHENGZHANGHUNHEFAQISHIA"
+  },
+  {
+    "基金代码": "000542",
+    "拼音缩写": "SYHCBHBA",
+    "基金简称": "上银慧财宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "SHANGYINHUICAIBAOHUOBIA"
+  },
+  {
+    "基金代码": "000543",
+    "拼音缩写": "SYHCBHBB",
+    "基金简称": "上银慧财宝货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "SHANGYINHUICAIBAOHUOBIB"
+  },
+  {
+    "基金代码": "000545",
+    "拼音缩写": "ZYHXJZLLHPZHH",
+    "基金简称": "中邮核心竞争力灵活配置混合",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "ZHONGYOUHEXINJINGZHENGLILINGHUOPEIZHIHUNHE"
+  },
+  {
+    "基金代码": "000546",
+    "拼音缩写": "XYDKZA",
+    "基金简称": "兴业定开债A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "XINGYEDINGKAIZHAIA"
+  },
+  {
+    "基金代码": "000547",
+    "拼音缩写": "JXJKMSHHA",
+    "基金简称": "建信健康民生混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "JIANXINJIANKANGMINSHENGHUNHEA"
+  },
+  {
+    "基金代码": "000548",
+    "拼音缩写": "PHJCTHB",
+    "基金简称": "鹏华聚财通货币",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "PENGHUAJUCAITONGHUOBI"
+  },
+  {
+    "基金代码": "000549",
+    "拼音缩写": "HADGXJJGPA",
+    "基金简称": "华安大国新经济股票A",
+    "基金类型": "股票型",
+    "拼音全称": "HUAANDAGUOXINJINGJIGUPIAOA"
+  },
+  {
+    "基金代码": "000550",
+    "拼音缩写": "GFXDLHHA",
+    "基金简称": "广发新动力混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "GUANGFAXINDONGLIHUNHEA"
+  },
+  {
+    "基金代码": "000551",
+    "拼音缩写": "ZXBCXFXFHHA",
+    "基金简称": "中信保诚幸福消费混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "ZHONGXINBAOCHENGXINGFUXIAOFEIHUNHEA"
+  },
+  {
+    "基金代码": "000552",
+    "拼音缩写": "ZJCZYNA",
+    "基金简称": "中加纯债一年A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "ZHONGJIACHUNZHAIYINIANA"
+  },
+  {
+    "基金代码": "000553",
+    "拼音缩写": "ZJCZYNC",
+    "基金简称": "中加纯债一年C",
+    "基金类型": "债券型-长债",
+    "拼音全称": "ZHONGJIACHUNZHAIYINIANC"
+  },
+  {
+    "基金代码": "000554",
+    "拼音缩写": "NFZGMLHPZHHA",
+    "基金简称": "南方中国梦灵活配置混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "NANFANGZHONGGUOMENGLINGHUOPEIZHIHUNHEA"
+  },
+  {
+    "基金代码": "000556",
+    "拼音缩写": "GTRYXJYLHPZHHA",
+    "基金简称": "国投瑞银新机遇灵活配置混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "GUOTOURUIYINXINJIYULINGHUOPEIZHIHUNHEA"
+  },
+  {
+    "基金代码": "000557",
+    "拼音缩写": "GTRYXJYLHPZHHC",
+    "基金简称": "国投瑞银新机遇灵活配置混合C",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "GUOTOURUIYINXINJIYULINGHUOPEIZHIHUNHEC"
+  },
+  {
+    "基金代码": "000559",
+    "拼音缩写": "NATTBA",
+    "基金简称": "诺安天天宝A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "NUOANTIANTIANBAOA"
+  },
+  {
+    "基金代码": "000560",
+    "拼音缩写": "NATTBE",
+    "基金简称": "诺安天天宝E",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "NUOANTIANTIANBAOE"
+  },
+  {
+    "基金代码": "000561",
+    "拼音缩写": "NFQYZQA",
+    "基金简称": "南方启元债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "NANFANGQIYUANZHAIQUANA"
+  },
+  {
+    "基金代码": "000562",
+    "拼音缩写": "NFQYZQC",
+    "基金简称": "南方启元债券C",
+    "基金类型": "债券型-长债",
+    "拼音全称": "NANFANGQIYUANZHAIQUANC"
+  },
+  {
+    "基金代码": "000563",
+    "拼音缩写": "NFTLZQA",
+    "基金简称": "南方通利债券A",
+    "基金类型": "债券型-长债",
+    "拼音全称": "NANFANGTONGLIZHAIQUANA"
+  },
+  {
+    "基金代码": "000564",
+    "拼音缩写": "NFTLZQC",
+    "基金简称": "南方通利债券C",
+    "基金类型": "债券型-长债",
+    "拼音全称": "NANFANGTONGLIZHAIQUANC"
+  },
+  {
+    "基金代码": "000565",
+    "拼音缩写": "FGYLBJHYHHA",
+    "基金简称": "富国医疗保健行业混合A(后端)",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "FUGUOYILIAOBAOJIANHANGYEHUNHEA"
+  },
+  {
+    "基金代码": "000566",
+    "拼音缩写": "HTBRCXSJHHA",
+    "基金简称": "华泰柏瑞创新升级混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "HUATAIBAIRUICHUANGXINSHENGJIHUNHEA"
+  },
+  {
+    "基金代码": "000567",
+    "拼音缩写": "GFJXLHHH",
+    "基金简称": "广发聚祥灵活混合",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "GUANGFAJUXIANGLINGHUOHUNHE"
+  },
+  {
+    "基金代码": "000569",
+    "拼音缩写": "PHZZBHB",
+    "基金简称": "鹏华增值宝货币",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "PENGHUAZENGZHIBAOHUOBI"
+  },
+  {
+    "基金代码": "000572",
+    "拼音缩写": "ZYDCLHHA",
+    "基金简称": "中银多策略混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "ZHONGYINDUOCELUEHUNHEA"
+  },
+  {
+    "基金代码": "000573",
+    "拼音缩写": "THTLHHA",
+    "基金简称": "天弘通利混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "TIANHONGTONGLIHUNHEA"
+  },
+  {
+    "基金代码": "000574",
+    "拼音缩写": "BYXJZHHA",
+    "基金简称": "宝盈新价值混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "BAOYINGXINJIAZHIHUNHEA"
+  },
+  {
+    "基金代码": "000575",
+    "拼音缩写": "XQTLBHB",
+    "基金简称": "兴全添利宝货币",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "XINGQUANTIANLIBAOHUOBI"
+  },
+  {
+    "基金代码": "000576",
+    "拼音缩写": "ZYHBA",
+    "基金简称": "中邮货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "ZHONGYOUHUOBIA"
+  },
+  {
+    "基金代码": "000577",
+    "拼音缩写": "AXJZJXGPA",
+    "基金简称": "安信价值精选股票A",
+    "基金类型": "股票型",
+    "拼音全称": "ANXINJIAZHIJINGXUANGUPIAOA"
+  },
+  {
+    "基金代码": "000578",
+    "拼音缩写": "XYHXSYZQZQXFQSA",
+    "基金简称": "鑫元恒鑫收益增强债券型发起式A",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "XINYUANHENGXINSHOUYIZENGQIANGZHAIQUANXINGFAQISHIA"
+  },
+  {
+    "基金代码": "000579",
+    "拼音缩写": "XYHXSYZQZQXFQSC",
+    "基金简称": "鑫元恒鑫收益增强债券型发起式C",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "XINYUANHENGXINSHOUYIZENGQIANGZHAIQUANXINGFAQISHIC"
+  },
+  {
+    "基金代码": "000580",
+    "拼音缩写": "ZYHBB",
+    "基金简称": "中邮货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "ZHONGYOUHUOBIB"
+  },
+  {
+    "基金代码": "000581",
+    "拼音缩写": "JSHQBHBA",
+    "基金简称": "嘉实活钱包货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "JIASHIHUOQIANBAOHUOBIA"
+  },
+  {
+    "基金代码": "000582",
+    "拼音缩写": "FGXYZZQAB",
+    "基金简称": "富国信用债债券A/B(后端)",
+    "基金类型": "债券型-信用债",
+    "拼音全称": "FUGUOXINYONGZHAIZHAIQUANAB"
+  },
+  {
+    "基金代码": "000583",
+    "拼音缩写": "JXJFDKZ",
+    "基金简称": "江信聚福定开债",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "JIANGXINJUFUDINGKAIZHAI"
+  },
+  {
+    "基金代码": "000584",
+    "拼音缩写": "XHXYLHPZHHC",
+    "基金简称": "新华鑫益灵活配置混合C",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "XINHUAXINYILINGHUOPEIZHIHUNHEC"
+  },
+  {
+    "基金代码": "000585",
+    "拼音缩写": "JSDCTLDQHHA",
+    "基金简称": "嘉实对冲套利定期混合A",
+    "基金类型": "混合型-绝对收益",
+    "拼音全称": "JIASHIDUICHONGTAOLIDINGQIHUNHEA"
+  },
+  {
+    "基金代码": "000586",
+    "拼音缩写": "JSCCZXCJXGPA",
+    "基金简称": "景顺长城中小创精选股票A",
+    "基金类型": "股票型",
+    "拼音全称": "JINGSHUNCHANGCHENGZHONGXIAOCHUANGJINGXUANGUPIAOA"
+  },
+  {
+    "基金代码": "000587",
+    "拼音缩写": "DCLHPZHHA",
+    "基金简称": "大成灵活配置混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "DACHENGLINGHUOPEIZHIHUNHEA"
+  },
+  {
+    "基金代码": "000588",
+    "拼音缩写": "ZSZQBHBA",
+    "基金简称": "招商招钱宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "ZHAOSHANGZHAOQIANBAOHUOBIA"
+  },
+  {
+    "基金代码": "000589",
+    "拼音缩写": "GDYFSJHHA",
+    "基金简称": "光大银发商机混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "GUANGDAYINFASHANGJIHUNHEA"
+  },
+  {
+    "基金代码": "000591",
+    "拼音缩写": "ZYJKSHHHA",
+    "基金简称": "中银健康生活混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "ZHONGYINJIANKANGSHENGHUOHUNHEA"
+  },
+  {
+    "基金代码": "000592",
+    "拼音缩写": "JXGGHLGPA",
+    "基金简称": "建信改革红利股票A",
+    "基金类型": "股票型",
+    "拼音全称": "JIANXINGAIGEHONGLIGUPIAOA"
+  },
+  {
+    "基金代码": "000593",
+    "拼音缩写": "YFDBPXFPZSMYXHA",
+    "基金简称": "易方达标普消费品指数美元现汇A",
+    "基金类型": "指数型-海外股票",
+    "拼音全称": "YIFANGDABIAOPUXIAOFEIPINZHISHUMEIYUANXIANHUIA"
+  },
+  {
+    "基金代码": "000594",
+    "拼音缩写": "DMJQYXGP",
+    "基金简称": "大摩进取优选股票",
+    "基金类型": "股票型",
+    "拼音全称": "DAMOJINQUYOUXUANGUPIAO"
+  },
+  {
+    "基金代码": "000595",
+    "拼音缩写": "JSTHHH",
+    "基金简称": "嘉实泰和混合",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "JIASHITAIHEHUNHE"
+  },
+  {
+    "基金代码": "000596",
+    "拼音缩写": "QHKYZZJGZSA",
+    "基金简称": "前海开源中证军工指数A",
+    "基金类型": "指数型-股票",
+    "拼音全称": "QIANHAIKAIYUANZHONGZHENGJUNGONGZHISHUA"
+  },
+  {
+    "基金代码": "000597",
+    "拼音缩写": "ZHJJSYHH",
+    "基金简称": "中海积极收益混合",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "ZHONGHAIJIJISHOUYIHUNHE"
+  },
+  {
+    "基金代码": "000598",
+    "拼音缩写": "CSSTHJHHA",
+    "基金简称": "长盛生态环境混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "CHANGSHENGSHENGTAIHUANJINGHUNHEA"
+  },
+  {
+    "基金代码": "000599",
+    "拼音缩写": "ZXBCXJBHBA",
+    "基金简称": "中信保诚薪金宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "ZHONGXINBAOCHENGXINJINBAOHUOBIA"
+  },
+  {
+    "基金代码": "000600",
+    "拼音缩写": "HTFHJBHBA",
+    "基金简称": "汇添富和聚宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "HUITIANFUHEJUBAOHUOBIA"
+  },
+  {
+    "基金代码": "000601",
+    "拼音缩写": "HBCXYXHH",
+    "基金简称": "华宝创新优选混合",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "HUABAOCHUANGXINYOUXUANHUNHE"
+  },
+  {
+    "基金代码": "000602",
+    "拼音缩写": "FGAYHBA",
+    "基金简称": "富国安益货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "FUGUOANYIHUOBIA"
+  },
+  {
+    "基金代码": "000603",
+    "拼音缩写": "YFDCXQDLHPZHH",
+    "基金简称": "易方达创新驱动灵活配置混合",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "YIFANGDACHUANGXINQUDONGLINGHUOPEIZHIHUNHE"
+  },
+  {
+    "基金代码": "000604",
+    "拼音缩写": "YHDLBHBA",
+    "基金简称": "银华多利宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "YINHUADUOLIBAOHUOBIA"
+  },
+  {
+    "基金代码": "000605",
+    "拼音缩写": "YHDLBHBB",
+    "基金简称": "银华多利宝货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "YINHUADUOLIBAOHUOBIB"
+  },
+  {
+    "基金代码": "000606",
+    "拼音缩写": "THYXZQA",
+    "基金简称": "天弘优选债券A",
+    "基金类型": "债券型-利率债",
+    "拼音全称": "TIANHONGYOUXUANZHAIQUANA"
+  },
+  {
+    "基金代码": "000607",
+    "拼音缩写": "ZSZQBHBB",
+    "基金简称": "招商招钱宝货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "ZHAOSHANGZHAOQIANBAOHUOBIB"
+  },
+  {
+    "基金代码": "000609",
+    "拼音缩写": "HSXLHHHA",
+    "基金简称": "华商新量化混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "HUASHANGXINLIANGHUAHUNHEA"
+  },
+  {
+    "基金代码": "000612",
+    "拼音缩写": "HBSTZGHHA",
+    "基金简称": "华宝生态中国混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "HUABAOSHENGTAIZHONGGUOHUNHEA"
+  },
+  {
+    "基金代码": "000613",
+    "拼音缩写": "GSABHS300ETFLJA",
+    "基金简称": "国寿安保沪深300ETF联接A",
+    "基金类型": "指数型-股票",
+    "拼音全称": "GUOSHOUANBAOHUSHEN300ETFLIANJIEA"
+  },
+  {
+    "基金代码": "000614",
+    "拼音缩写": "HADGDAXLJQDIIA",
+    "基金简称": "华安德国(DAX)联接(QDII)A",
+    "基金类型": "指数型-海外股票",
+    "拼音全称": "HUAANDEGUODAXLIANJIEQDIIA"
+  },
+  {
+    "基金代码": "000615",
+    "拼音缩写": "CCGZBHBA",
+    "基金简称": "长城工资宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "CHANGCHENGGONGZIBAOHUOBIA"
+  },
+  {
+    "基金代码": "000618",
+    "拼音缩写": "JSXJBHBA",
+    "基金简称": "嘉实薪金宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "JIASHIXINJINBAOHUOBIA"
+  },
+  {
+    "基金代码": "000619",
+    "拼音缩写": "DFHCYSJHH",
+    "基金简称": "东方红产业升级混合",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "DONGFANGHONGCHANYESHENGJIHUNHE"
+  },
+  {
+    "基金代码": "000620",
+    "拼音缩写": "YFDXJZLHBA",
+    "基金简称": "易方达现金增利货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "YIFANGDAXIANJINZENGLIHUOBIA"
+  },
+  {
+    "基金代码": "000621",
+    "拼音缩写": "YFDXJZLHBB",
+    "基金简称": "易方达现金增利货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "YIFANGDAXIANJINZENGLIHUOBIB"
+  },
+  {
+    "基金代码": "000625",
+    "拼音缩写": "NATTBB",
+    "基金简称": "诺安天天宝B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "NUOANTIANTIANBAOB"
+  },
+  {
+    "基金代码": "000626",
+    "拼音缩写": "DCFCBHBA",
+    "基金简称": "大成丰财宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "DACHENGFENGCAIBAOHUOBIA"
+  },
+  {
+    "基金代码": "000627",
+    "拼音缩写": "DCFCBHBB",
+    "基金简称": "大成丰财宝货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "DACHENGFENGCAIBAOHUOBIB"
+  },
+  {
+    "基金代码": "000628",
+    "拼音缩写": "DCGXGPA",
+    "基金简称": "大成高鑫股票A",
+    "基金类型": "股票型",
+    "拼音全称": "DACHENGGAOXINGUPIAOA"
+  },
+  {
+    "基金代码": "000634",
+    "拼音缩写": "FGTSLHPZJJ",
+    "基金简称": "富国天盛灵活配置基金",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "FUGUOTIANSHENGLINGHUOPEIZHIJIJIN"
+  },
+  {
+    "基金代码": "000635",
+    "拼音缩写": "FGTSLHPZJJ",
+    "基金简称": "富国天盛灵活配置基金(后端)",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "FUGUOTIANSHENGLINGHUOPEIZHIJIJIN"
+  },
+  {
+    "基金代码": "000638",
+    "拼音缩写": "FGFQBHBA",
+    "基金简称": "富国富钱包货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "FUGUOFUQIANBAOHUOBIA"
+  },
+  {
+    "基金代码": "000639",
+    "拼音缩写": "BYXRHHA",
+    "基金简称": "宝盈祥瑞混合A",
+    "基金类型": "混合型-偏债",
+    "拼音全称": "BAOYINGXIANGRUIHUNHEA"
+  },
+  {
+    "基金代码": "000640",
+    "拼音缩写": "NALCBHBA",
+    "基金简称": "诺安理财宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "NUOANLICAIBAOHUOBIA"
+  },
+  {
+    "基金代码": "000641",
+    "拼音缩写": "NALCBHBB",
+    "基金简称": "诺安理财宝货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "NUOANLICAIBAOHUOBIB"
+  },
+  {
+    "基金代码": "000642",
+    "拼音缩写": "HTFHBC",
+    "基金简称": "汇添富货币C",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "HUITIANFUHUOBIC"
+  },
+  {
+    "基金代码": "000644",
+    "拼音缩写": "ZSZJBHBA",
+    "基金简称": "招商招金宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "ZHAOSHANGZHAOJINBAOHUOBIA"
+  },
+  {
+    "基金代码": "000645",
+    "拼音缩写": "HXXJBHB",
+    "基金简称": "华夏薪金宝货币",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "HUAXIAXINJINBAOHUOBI"
+  },
+  {
+    "基金代码": "000646",
+    "拼音缩写": "HRYDLHYXHHA",
+    "基金简称": "华润元大量化优选混合A",
+    "基金类型": "混合型-偏股",
+    "拼音全称": "HUARUNYUANDALIANGHUAYOUXUANHUNHEA"
+  },
+  {
+    "基金代码": "000647",
+    "拼音缩写": "YFDCFKXHBA",
+    "基金简称": "易方达财富快线货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "YIFANGDACAIFUKUAIXIANHUOBIA"
+  },
+  {
+    "基金代码": "000648",
+    "拼音缩写": "YFDCFKXHBB",
+    "基金简称": "易方达财富快线货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "YIFANGDACAIFUKUAIXIANHUOBIB"
+  },
+  {
+    "基金代码": "000649",
+    "拼音缩写": "CCJXHHA",
+    "基金简称": "长城久鑫混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "CHANGCHENGJIUXINHUNHEA"
+  },
+  {
+    "基金代码": "000650",
+    "拼音缩写": "HTFHBD",
+    "基金简称": "汇添富货币D",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "HUITIANFUHUOBID"
+  },
+  {
+    "基金代码": "000651",
+    "拼音缩写": "ZSZJBHBB",
+    "基金简称": "招商招金宝货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "ZHAOSHANGZHAOJINBAOHUOBIB"
+  },
+  {
+    "基金代码": "000652",
+    "拼音缩写": "BSYLLHPZHHA",
+    "基金简称": "博时裕隆灵活配置混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "BOSHIYULONGLINGHUOPEIZHIHUNHEA"
+  },
+  {
+    "基金代码": "000654",
+    "拼音缩写": "HSXRCYHH",
+    "基金简称": "华商新锐产业混合",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "HUASHANGXINRUICHANYEHUNHE"
+  },
+  {
+    "基金代码": "000655",
+    "拼音缩写": "XYWLZQ",
+    "基金简称": "鑫元稳利债券",
+    "基金类型": "债券型-长债",
+    "拼音全称": "XINYUANWENLIZHAIQUAN"
+  },
+  {
+    "基金代码": "000656",
+    "拼音缩写": "QHKYHS300ZSA",
+    "基金简称": "前海开源沪深300指数A",
+    "基金类型": "指数型-股票",
+    "拼音全称": "QIANHAIKAIYUANHUSHEN300ZHISHUA"
+  },
+  {
+    "基金代码": "000657",
+    "拼音缩写": "YHHQBHBA",
+    "基金简称": "银华活钱宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "YINHUAHUOQIANBAOHUOBIA"
+  },
+  {
+    "基金代码": "000658",
+    "拼音缩写": "YHHQBHBB",
+    "基金简称": "银华活钱宝货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "YINHUAHUOQIANBAOHUOBIB"
+  },
+  {
+    "基金代码": "000659",
+    "拼音缩写": "YHHQBHBC",
+    "基金简称": "银华活钱宝货币C",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "YINHUAHUOQIANBAOHUOBIC"
+  },
+  {
+    "基金代码": "000660",
+    "拼音缩写": "YHHQBHBD",
+    "基金简称": "银华活钱宝货币D",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "YINHUAHUOQIANBAOHUOBID"
+  },
+  {
+    "基金代码": "000661",
+    "拼音缩写": "YHHQBHBE",
+    "基金简称": "银华活钱宝货币E",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "YINHUAHUOQIANBAOHUOBIE"
+  },
+  {
+    "基金代码": "000662",
+    "拼音缩写": "YHHQBHBF",
+    "基金简称": "银华活钱宝货币F",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "YINHUAHUOQIANBAOHUOBIF"
+  },
+  {
+    "基金代码": "000663",
+    "拼音缩写": "GTRYMLZGHHA",
+    "基金简称": "国投瑞银美丽中国混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "GUOTOURUIYINMEILIZHONGGUOHUNHEA"
+  },
+  {
+    "基金代码": "000665",
+    "拼音缩写": "BSXJSYHBB",
+    "基金简称": "博时现金收益货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "BOSHIXIANJINSHOUYIHUOBIB"
+  },
+  {
+    "基金代码": "000667",
+    "拼音缩写": "GYJDSYHHFQA",
+    "基金简称": "工银绝对收益混合发起A",
+    "基金类型": "混合型-绝对收益",
+    "拼音全称": "GONGYINJUEDUISHOUYIHUNHEFAQIA"
+  },
+  {
+    "基金代码": "000668",
+    "拼音缩写": "GSABZXZQA",
+    "基金简称": "国寿安保尊享债券A",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "GUOSHOUANBAOZUNXIANGZHAIQUANA"
+  },
+  {
+    "基金代码": "000669",
+    "拼音缩写": "GSABZXZQC",
+    "基金简称": "国寿安保尊享债券C",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "GUOSHOUANBAOZUNXIANGZHAIQUANC"
+  },
+  {
+    "基金代码": "000672",
+    "拼音缩写": "GYJDSYHHFQB",
+    "基金简称": "工银绝对收益混合发起B",
+    "基金类型": "混合型-绝对收益",
+    "拼音全称": "GONGYINJUEDUISHOUYIHUNHEFAQIB"
+  },
+  {
+    "基金代码": "000673",
+    "拼音缩写": "RTSJTLZQLOFC",
+    "基金简称": "融通四季添利债券(LOF)C",
+    "基金类型": "债券型-混合一级",
+    "拼音全称": "RONGTONGSIJITIANLIZHAIQUANLOFC"
+  },
+  {
+    "基金代码": "000674",
+    "拼音缩写": "ZHZDZZQA",
+    "基金简称": "中海中短债债券A",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "ZHONGHAIZHONGDUANZHAIZHAIQUANA"
+  },
+  {
+    "基金代码": "000677",
+    "拼音缩写": "GYXJHBA",
+    "基金简称": "工银现金货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "GONGYINXIANJINHUOBIA"
+  },
+  {
+    "基金代码": "000678",
+    "拼音缩写": "HBXJBHBE",
+    "基金简称": "华宝现金宝货币E",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "HUABAOXIANJINBAOHUOBIE"
+  },
+  {
+    "基金代码": "000679",
+    "拼音缩写": "ZSFLLHPZHHA",
+    "基金简称": "招商丰利灵活配置混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "ZHAOSHANGFENGLILINGHUOPEIZHIHUNHEA"
+  },
+  {
+    "基金代码": "000681",
+    "拼音缩写": "XAHGJHBA",
+    "基金简称": "信澳慧管家货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "XINAOHUIGUANJIAHUOBIA"
+  },
+  {
+    "基金代码": "000682",
+    "拼音缩写": "XAHGJHBC",
+    "基金简称": "信澳慧管家货币C",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "XINAOHUIGUANJIAHUOBIC"
+  },
+  {
+    "基金代码": "000683",
+    "拼音缩写": "XAHGJHBE",
+    "基金简称": "信澳慧管家货币E",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "XINAOHUIGUANJIAHUOBIE"
+  },
+  {
+    "基金代码": "000684",
+    "拼音缩写": "CSYLJKHHA",
+    "基金简称": "长盛养老健康混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "CHANGSHENGYANGLAOJIANKANGHUNHEA"
+  },
+  {
+    "基金代码": "000686",
+    "拼音缩写": "JXJXBHBA",
+    "基金简称": "建信嘉薪宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "JIANXINJIAXINBAOHUOBIA"
+  },
+  {
+    "基金代码": "000687",
+    "拼音缩写": "NFXJBHBA",
+    "基金简称": "南方薪金宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "NANFANGXINJINBAOHUOBIA"
+  },
+  {
+    "基金代码": "000688",
+    "拼音缩写": "JSCCYJJXGPA",
+    "基金简称": "景顺长城研究精选股票A",
+    "基金类型": "股票型",
+    "拼音全称": "JINGSHUNCHANGCHENGYANJIUJINGXUANGUPIAOA"
+  },
+  {
+    "基金代码": "000689",
+    "拼音缩写": "QHKYXJJHHA",
+    "基金简称": "前海开源新经济混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "QIANHAIKAIYUANXINJINGJIHUNHEA"
+  },
+  {
+    "基金代码": "000690",
+    "拼音缩写": "QHKYDHYHH",
+    "基金简称": "前海开源大海洋混合",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "QIANHAIKAIYUANDAHAIYANGHUNHE"
+  },
+  {
+    "基金代码": "000692",
+    "拼音缩写": "HTFSLZQC",
+    "基金简称": "汇添富双利债券C",
+    "基金类型": "债券型-混合二级",
+    "拼音全称": "HUITIANFUSHUANGLIZHAIQUANC"
+  },
+  {
+    "基金代码": "000693",
+    "拼音缩写": "JXXJTLHBA",
+    "基金简称": "建信现金添利货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "JIANXINXIANJINTIANLIHUOBIA"
+  },
+  {
+    "基金代码": "000694",
+    "拼音缩写": "XYHLA",
+    "基金简称": "鑫元鸿利A",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "XINYUANHONGLIA"
+  },
+  {
+    "基金代码": "000696",
+    "拼音缩写": "HTFHBHYGP",
+    "基金简称": "汇添富环保行业股票",
+    "基金类型": "股票型",
+    "拼音全称": "HUITIANFUHUANBAOHANGYEGUPIAO"
+  },
+  {
+    "基金代码": "000697",
+    "拼音缩写": "HTFYDHLGPA",
+    "基金简称": "汇添富移动互联股票A",
+    "基金类型": "股票型",
+    "拼音全称": "HUITIANFUYIDONGHULIANGUPIAOA"
+  },
+  {
+    "基金代码": "000698",
+    "拼音缩写": "BYKJ30HH",
+    "基金简称": "宝盈科技30混合",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "BAOYINGKEJI30HUNHE"
+  },
+  {
+    "基金代码": "000699",
+    "拼音缩写": "ZYXQBHB",
+    "基金简称": "中银薪钱包货币",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "ZHONGYINXINQIANBAOHUOBI"
+  },
+  {
+    "基金代码": "000700",
+    "拼音缩写": "HLHBB",
+    "基金简称": "宏利货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "HONGLIHUOBIB"
+  },
+  {
+    "基金代码": "000701",
+    "拼音缩写": "JSCCJFHBA",
+    "基金简称": "景顺长城景丰货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "JINGSHUNCHANGCHENGJINGFENGHUOBIA"
+  },
+  {
+    "基金代码": "000704",
+    "拼音缩写": "YFDTTZLHBA",
+    "基金简称": "易方达天天增利货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "YIFANGDATIANTIANZENGLIHUOBIA"
+  },
+  {
+    "基金代码": "000705",
+    "拼音缩写": "YFDTTZLHBB",
+    "基金简称": "易方达天天增利货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "YIFANGDATIANTIANZENGLIHUOBIB"
+  },
+  {
+    "基金代码": "000706",
+    "拼音缩写": "ZYDCLLHPZHH",
+    "基金简称": "中邮多策略灵活配置混合",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "ZHONGYOUDUOCELUELINGHUOPEIZHIHUNHE"
+  },
+  {
+    "基金代码": "000707",
+    "拼音缩写": "JSCCJFHBB",
+    "基金简称": "景顺长城景丰货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "JINGSHUNCHANGCHENGJINGFENGHUOBIB"
+  },
+  {
+    "基金代码": "000709",
+    "拼音缩写": "HAHCTHB",
+    "基金简称": "华安汇财通货币",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "HUAANHUICAITONGHUOBI"
+  },
+  {
+    "基金代码": "000710",
+    "拼音缩写": "JYXJBHBA",
+    "基金简称": "交银现金宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "JIAOYINXIANJINBAOHUOBIA"
+  },
+  {
+    "基金代码": "000711",
+    "拼音缩写": "JSYLBJGP",
+    "基金简称": "嘉实医疗保健股票",
+    "基金类型": "股票型",
+    "拼音全称": "JIASHIYILIAOBAOJIANGUPIAO"
+  },
+  {
+    "基金代码": "000712",
+    "拼音缩写": "MGTTBHBA",
+    "基金简称": "摩根天添宝货币A",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "MOGENTIANTIANBAOHUOBIA"
+  },
+  {
+    "基金代码": "000713",
+    "拼音缩写": "MGTTBHBB",
+    "基金简称": "摩根天添宝货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "MOGENTIANTIANBAOHUOBIB"
+  },
+  {
+    "基金代码": "000714",
+    "拼音缩写": "NAWJHBHHA",
+    "基金简称": "诺安稳健回报混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "NUOANWENJIANHUIBAOHUNHEA"
+  },
+  {
+    "基金代码": "000715",
+    "拼音缩写": "MSJYGDJXYZE",
+    "基金简称": "民生加银高等级信用债E",
+    "基金类型": "债券型-中短债",
+    "拼音全称": "MINSHENGJIAYINGAODENGJIXINYONGZHAIE"
+  },
+  {
+    "基金代码": "000716",
+    "拼音缩写": "GYXJHBB",
+    "基金简称": "工银薪金货币B",
+    "基金类型": "货币型-普通货币",
+    "拼音全称": "GONGYINXINJINHUOBIB"
+  },
+  {
+    "基金代码": "000717",
+    "拼音缩写": "RTZXSDLLHPZHHA",
+    "基金简称": "融通转型三动力灵活配置混合A",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "RONGTONGZHUANXINGSANDONGLILINGHUOPEIZHIHUNHEA"
+  },
+  {
+    "基金代码": "000718",
+    "拼音缩写": "RTZXSDLLHPZHHA",
+    "基金简称": "融通转型三动力灵活配置混合A(后端)",
+    "基金类型": "混合型-灵活",
+    "拼音全称": "RONGTONGZHUANXINGSANDONGLILINGHUOPEIZHIHUNHEA"
+  }
+]

@@ -1,0 +1,439 @@
+[
+  {
+    "code": "000082",
+    "pingzhong": {
+      "code": "000082",
+      "name": "嘉实研究阿尔法股票A",
+      "nav_points": 3260,
+      "nav_first": 1369670400000,
+      "nav_last": 1795968000000,
+      "latest_nav": 2.029,
+      "latest_accum": 2.864,
+      "scale_quarters": 5,
+      "latest_aum_yi": 4.47,
+      "managers": [
+        "张露",
+        "肖觅"
+      ],
+      "raw_bytes": 504179
+    },
+    "gmbd": {
+      "code": "000082",
+      "quarters": 65,
+      "recent": [
+        {
+          "date": "2026-09-30",
+          "subscribe_yi": 0.29,
+          "redeem_yi": 0.17,
+          "shares_yi": 2.03,
+          "aum_yi": 4.47,
+          "aum_change": -8.4
+        },
+        {
+          "date": "2026-06-30",
+          "subscribe_yi": 0.22,
+          "redeem_yi": 0.4,
+          "shares_yi": 1.91,
+          "aum_yi": 4.88,
+          "aum_change": 7.86
+        },
+        {
+          "date": "2026-03-31",
+          "subscribe_yi": 0.12,
+          "redeem_yi": 0.28,
+          "shares_yi": 2.09,
+          "aum_yi": 4.52,
+          "aum_change": -6.56
+        },
+        {
+          "date": "2025-12-31",
+          "subscribe_yi": 0.08,
+          "redeem_yi": 0.35,
+          "shares_yi": 2.25,
+          "aum_yi": 4.84,
+          "aum_change": -11.05
+        }
+      ]
+    },
+    "adj_return": {
+      "code": "000082",
+      "points": 205,
+      "first": [
+        1369670400000.0,
+        0.0
+      ],
+      "last": [
+        1796054400000.0,
+        292.77
+      ]
+    }
+  },
+  {
+    "code": "000309",
+    "pingzhong": {
+      "code": "000309",
+      "name": "大摩品质生活精选股票A",
+      "nav_points": 3145,
+      "nav_first": 1382976000000,
+      "nav_last": 1796054400000,
+      "latest_nav": 4.829,
+      "latest_accum": 4.829,
+      "scale_quarters": 5,
+      "latest_aum_yi": 3.67,
+      "managers": [
+        "赵伟捷"
+      ],
+      "raw_bytes": 486632
+    },
+    "gmbd": {
+      "code": "000309",
+      "quarters": 66,
+      "recent": [
+        {
+          "date": "2026-09-30",
+          "subscribe_yi": 0.14,
+          "redeem_yi": 0.04,
+          "shares_yi": 0.72,
+          "aum_yi": 3.67,
+          "aum_change": 14.49
+        },
+        {
+          "date": "2026-06-30",
+          "subscribe_yi": 0.09,
+          "redeem_yi": 0.09,
+          "shares_yi": 0.63,
+          "aum_yi": 3.2,
+          "aum_change": 11.19
+        },
+        {
+          "date": "2026-03-31",
+          "subscribe_yi": 0.07,
+          "redeem_yi": 0.08,
+          "shares_yi": 0.63,
+          "aum_yi": 2.88,
+          "aum_change": 4.14
+        },
+        {
+          "date": "2025-12-31",
+          "subscribe_yi": 0.03,
+          "redeem_yi": 0.06,
+          "shares_yi": 0.63,
+          "aum_yi": 2.76,
+          "aum_change": 0.25
+        }
+      ]
+    },
+    "adj_return": {
+      "code": "000309",
+      "points": 212,
+      "first": [
+        1382976000000.0,
+        0.0
+      ],
+      "last": [
+        1796054400000.0,
+        382.9
+      ]
+    }
+  },
+  {
+    "code": "000001",
+    "pingzhong": {
+      "code": "000001",
+      "name": "华夏成长混合",
+      "nav_points": 6056,
+      "nav_first": 1008604800000,
+      "nav_last": 1796054400000,
+      "latest_nav": 1.046,
+      "latest_accum": 3.619,
+      "scale_quarters": 5,
+      "latest_aum_yi": 29.19,
+      "managers": [
+        "郑晓辉",
+        "刘睿聪"
+      ],
+      "raw_bytes": 768290
+    },
+    "gmbd": {
+      "code": "000001",
+      "quarters": 100,
+      "recent": [
+        {
+          "date": "2026-09-30",
+          "subscribe_yi": 1.51,
+          "redeem_yi": 1.68,
+          "shares_yi": 23.89,
+          "aum_yi": 29.19,
+          "aum_change": -25.89
+        },
+        {
+          "date": "2026-06-30",
+          "subscribe_yi": 1.49,
+          "redeem_yi": 3.36,
+          "shares_yi": 24.06,
+          "aum_yi": 39.38,
+          "aum_change": 48.93
+        },
+        {
+          "date": "2026-03-31",
+          "subscribe_yi": 1.25,
+          "redeem_yi": 2.44,
+          "shares_yi": 25.92,
+          "aum_yi": 26.44,
+          "aum_change": -9.96
+        },
+        {
+          "date": "2025-12-31",
+          "subscribe_yi": 0.86,
+          "redeem_yi": 1.77,
+          "shares_yi": 27.12,
+          "aum_yi": 29.37,
+          "aum_change": -7.02
+        }
+      ]
+    },
+    "adj_return": {
+      "code": "000001",
+      "points": 203,
+      "first": [
+        1008604800000.0,
+        0.0
+      ],
+      "last": [
+        1796054400000.0,
+        555.4
+      ]
+    }
+  },
+  {
+    "code": "000002",
+    "pingzhong": {
+      "code": "000002",
+      "name": null,
+      "nav_points": 0,
+      "nav_first": null,
+      "nav_last": null,
+      "latest_nav": null,
+      "latest_accum": null,
+      "scale_quarters": 0,
+      "latest_aum_yi": null,
+      "managers": [],
+      "raw_bytes": 3924
+    },
+    "gmbd": {
+      "code": "000002",
+      "quarters": 0,
+      "recent": []
+    },
+    "adj_return": {
+      "code": "000002",
+      "points": 0,
+      "first": null,
+      "last": null
+    }
+  },
+  {
+    "code": "000003",
+    "pingzhong": {
+      "code": "000003",
+      "name": "中海可转债债券A",
+      "nav_points": 3314,
+      "nav_first": 1363708800000,
+      "nav_last": 1795968000000,
+      "latest_nav": 0.922,
+      "latest_accum": 1.132,
+      "scale_quarters": 5,
+      "latest_aum_yi": 0.37,
+      "managers": [
+        "邵强"
+      ],
+      "raw_bytes": 510552
+    },
+    "gmbd": {
+      "code": "000003",
+      "quarters": 57,
+      "recent": [
+        {
+          "date": "2026-09-30",
+          "subscribe_yi": 0.01,
+          "redeem_yi": 0.05,
+          "shares_yi": 0.38,
+          "aum_yi": 0.37,
+          "aum_change": -17.88
+        },
+        {
+          "date": "2026-06-30",
+          "subscribe_yi": 0.06,
+          "redeem_yi": 0.15,
+          "shares_yi": 0.42,
+          "aum_yi": 0.45,
+          "aum_change": -11.24
+        },
+        {
+          "date": "2026-03-31",
+          "subscribe_yi": 0.16,
+          "redeem_yi": 0.17,
+          "shares_yi": 0.51,
+          "aum_yi": 0.51,
+          "aum_change": -3.92
+        },
+        {
+          "date": "2025-12-31",
+          "subscribe_yi": 0.09,
+          "redeem_yi": 0.19,
+          "shares_yi": 0.52,
+          "aum_yi": 0.53,
+          "aum_change": -18.24
+        }
+      ]
+    },
+    "adj_return": {
+      "code": "000003",
+      "points": 209,
+      "first": [
+        1363708800000.0,
+        0.0
+      ],
+      "last": [
+        1796054400000.0,
+        8.05
+      ]
+    }
+  },
+  {
+    "code": "000004",
+    "pingzhong": {
+      "code": "000004",
+      "name": "中海可转债债券C",
+      "nav_points": 3315,
+      "nav_first": 1363708800000,
+      "nav_last": 1796054400000,
+      "latest_nav": 0.893,
+      "latest_accum": 1.103,
+      "scale_quarters": 5,
+      "latest_aum_yi": 0.43,
+      "managers": [
+        "邵强"
+      ],
+      "raw_bytes": 510656
+    },
+    "gmbd": {
+      "code": "000004",
+      "quarters": 57,
+      "recent": [
+        {
+          "date": "2026-09-30",
+          "subscribe_yi": 0.2,
+          "redeem_yi": 0.31,
+          "shares_yi": 0.46,
+          "aum_yi": 0.43,
+          "aum_change": -28.4
+        },
+        {
+          "date": "2026-06-30",
+          "subscribe_yi": 0.06,
+          "redeem_yi": 0.19,
+          "shares_yi": 0.57,
+          "aum_yi": 0.6,
+          "aum_change": -13.0
+        },
+        {
+          "date": "2026-03-31",
+          "subscribe_yi": 0.12,
+          "redeem_yi": 0.34,
+          "shares_yi": 0.71,
+          "aum_yi": 0.69,
+          "aum_change": -25.77
+        },
+        {
+          "date": "2025-12-31",
+          "subscribe_yi": 0.39,
+          "redeem_yi": 0.17,
+          "shares_yi": 0.93,
+          "aum_yi": 0.93,
+          "aum_change": 27.68
+        }
+      ]
+    },
+    "adj_return": {
+      "code": "000004",
+      "points": 209,
+      "first": [
+        1363708800000.0,
+        0.0
+      ],
+      "last": [
+        1796054400000.0,
+        4.99
+      ]
+    }
+  },
+  {
+    "code": "000008",
+    "pingzhong": {
+      "code": "000008",
+      "name": "嘉实中证500ETF联接A",
+      "nav_points": 3313,
+      "nav_first": 1363881600000,
+      "nav_last": 1796054400000,
+      "latest_nav": 1.942,
+      "latest_accum": 2.008,
+      "scale_quarters": 5,
+      "latest_aum_yi": 15.02,
+      "managers": [
+        "李直"
+      ],
+      "raw_bytes": 521600
+    },
+    "gmbd": {
+      "code": "000008",
+      "quarters": 62,
+      "recent": [
+        {
+          "date": "2026-09-30",
+          "subscribe_yi": 0.65,
+          "redeem_yi": 0.63,
+          "shares_yi": 6.82,
+          "aum_yi": 15.02,
+          "aum_change": -15.96
+        },
+        {
+          "date": "2026-06-30",
+          "subscribe_yi": 0.95,
+          "redeem_yi": 1.15,
+          "shares_yi": 6.8,
+          "aum_yi": 17.87,
+          "aum_change": 14.85
+        },
+        {
+          "date": "2026-03-31",
+          "subscribe_yi": 1.08,
+          "redeem_yi": 1.37,
+          "shares_yi": 7.0,
+          "aum_yi": 15.56,
+          "aum_change": -2.18
+        },
+        {
+          "date": "2025-12-31",
+          "subscribe_yi": 0.81,
+          "redeem_yi": 1.03,
+          "shares_yi": 7.29,
+          "aum_yi": 15.9,
+          "aum_change": -2.03
+        }
+      ]
+    },
+    "adj_return": {
+      "code": "000008",
+      "points": 208,
+      "first": [
+        1363881600000.0,
+        0.0
+      ],
+      "last": [
+        1796054400000.0,
+        104.18
+      ]
+    }
+  }
+]

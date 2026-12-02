@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --paper: #f4f1ea;
+  --surface: #ffffff;
+  --ink: #14171a;
+  --line: #ded8ca;
+}
+
+@layer base {
+  * {
+    -webkit-font-smoothing: antialiased;
+  }
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    background-color: var(--paper);
+    background-image:
+      radial-gradient(circle at 12% 4%, rgba(11, 91, 71, 0.06), transparent 42%),
+      radial-gradient(circle at 88% 96%, rgba(30, 58, 95, 0.05), transparent 46%);
+    color: var(--ink);
+    @apply font-sans text-[13px] leading-relaxed;
+  }
+  ::selection {
+    background: #0b5b47;
+    color: #f4f1ea;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-serif;
+    letter-spacing: -0.01em;
+  }
+}
+
+@layer components {
+  .num {
+    font-family: 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: 'tnum';
+    letter-spacing: -0.02em;
+  }
+  .card {
+    @apply border border-line bg-surface;
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.7) inset, 0 1px 2px rgba(20, 23, 26, 0.03);
+  }
+  .hairline {
+    @apply border-line;
+  }
+  .label-eyebrow {
+    @apply text-2xs uppercase tracking-[0.18em] text-muted;
+  }
+  .btn {
+    @apply inline-flex items-center gap-2 border border-line-strong bg-surface px-3 py-1.5 text-[12px]
+      text-ink-2 transition-all hover:border-accent hover:text-accent disabled:cursor-not-allowed
+      disabled:opacity-40 disabled:hover:border-line-strong disabled:hover:text-ink-2;
+  }
+  .btn-primary {
+    @apply border-accent bg-accent text-white hover:bg-[#084637] hover:text-white;
+  }
+  .btn-ghost {
+    @apply border-transparent bg-transparent px-2 py-1 hover:bg-[#EFEBE1];
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 border border-line bg-[#FAF8F3] px-2 py-0.5 text-[11px] text-ink-2;
+  }
+  .table-dense th {
+    @apply sticky top-0 z-10 border-b border-line-strong bg-[#F7F4EC] px-3 py-2 text-left text-2xs font-medium
+      uppercase tracking-[0.12em] text-muted;
+  }
+  .table-dense td {
+    @apply border-b border-line/70 px-3 py-2 align-middle;
+  }
+  .table-dense tbody tr:hover {
+    @apply bg-[#FBF9F3];
+  }
+  .scroll-thin {
+    scrollbar-width: thin;
+    scrollbar-color: #c3bca9 transparent;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.rise {
+  animation: rise 0.36s cubic-bezier(0.22, 0.8, 0.3, 1) both;
+}

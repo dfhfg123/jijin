@@ -1,0 +1,21 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+.vite/
+
+# Data (large / generated)
+data/processed/*.db
+data/processed/*.db-journal
+data/raw/live/
+data/raw/incoming/
+
+# Misc
+.DS_Store
+*.log
