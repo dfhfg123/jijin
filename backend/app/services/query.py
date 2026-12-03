@@ -157,7 +157,7 @@ def market_overview(conn: sqlite3.Connection, vid: str, stat_date: str | None) -
              mom_pct=pct(cur["non_money_aum_yi"], prev_row["non_money_aum_yi"] if prev_row else None),
              yoy_pct=None, caliber="剔除货币市场型基金", drill="/funds?category=NON_MONEY", highlight=False),
         dict(key="manager_count", label="基金管理人数量", value=cur["manager_count"], unit="家",
-             mom_pct=None, yoy_pct=None, caliber="统计期内有存续产品的管理人", drill="/research/managers", highlight=False),
+             mom_pct=None, yoy_pct=None, caliber="统计期内有存续产品的管理人", drill="/research?tab=managers", highlight=False),
         dict(key="sample_coverage", label="产品明细样本覆盖率",
              value=round(float(sample["a"] or 0) / float(cur["aum_yi"]) * 100, 2) if cur["aum_yi"] else None,
              unit="%", mom_pct=None, yoy_pct=None, caliber="样本规模/全市场规模，明细合计不等于行业总规模",

@@ -1,4 +1,4 @@
-import { NavLink, Route, Routes, useLocation } from 'react-router-dom'
+import { Navigate, NavLink, Route, Routes, useLocation, useParams } from 'react-router-dom'
 import { DashProvider, useDash } from './lib/store'
 import { dayLabel } from './lib/format'
 import { Badge, QualityBadge, Segmented, Select } from './components/ui'
@@ -181,6 +181,13 @@ function FilterItem({ label, children }: { label: string; children: React.ReactN
   )
 }
 
+/** 兼容旧链接 /research/{tab}，统一回到带 tab 参数的市场专题页。 */
+function ResearchPathRedirect() {
+  const { tab } = useParams()
+  const target = ['type', 'growth', 'managers'].includes(tab || '') ? tab : 'type'
+  return <Navigate to={`/research?tab=${target}`} replace />
+}
+
 export default function App() {
   return (
     <DashProvider>
@@ -192,6 +199,8 @@ export default function App() {
             <Routes>
               <Route path="/" element={<Overview />} />
               <Route path="/research" element={<Research />} />
+              <Route path="/research/:tab" element={<ResearchPathRedirect />} />
+              <Route path="/managers" element={<Navigate to="/research?tab=managers" replace />} />
               <Route path="/funds" element={<Funds />} />
               <Route path="/funds/:fundId" element={<FundDetail />} />
               <Route path="/issues" element={<Issues />} />

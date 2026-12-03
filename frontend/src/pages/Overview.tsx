@@ -211,7 +211,7 @@ export default function Overview() {
           <Badge tone="gold">筛选提示</Badge>
           <span>市场总览始终展示全市场行业口径，不受分类/管理人筛选影响。</span>
           {category !== 'all' && (
-            <button className="text-accent hover:underline" onClick={() => nav(`/research?tab=structure&category=${category}`)}>
+            <button className="text-accent hover:underline" onClick={() => nav(`/research?tab=type&category=${category}`)}>
               查看「{meta?.categories?.find((c: any) => c.category_code === category)?.category_name || category}」专题 →
             </button>
           )}

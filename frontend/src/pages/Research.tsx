@@ -10,7 +10,8 @@ import { aum, dayLabel, fmt, fmtInt } from '../lib/format'
 export default function Research() {
   const { statDate, months, category } = useDash()
   const nav = useNavigate()
-  const [tab, setTab] = useState(new URLSearchParams(location.search).get('tab') || 'type')
+  const rawTab = new URLSearchParams(location.search).get('tab') || 'type'
+  const [tab, setTab] = useState(['type', 'growth', 'managers'].includes(rawTab) ? rawTab : 'type')
   const [focus, setFocus] = useState(category !== 'all' ? category : 'EQUITY')
   const [period, setPeriod] = useState('ytd')
 
