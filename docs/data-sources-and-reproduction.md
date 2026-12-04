@@ -94,7 +94,7 @@
 ## 3. 精确复现需要哪些文件
 
 ```
-jijin/
+fund/
   backend/                       # 后端代码（必须一致）
   frontend/                      # 前端代码（必须一致）
   docs/
@@ -130,7 +130,7 @@ jijin/
 ### 4.2 放置当前数据集数据库
 
 ```bash
-cd jijin
+cd fund
 mkdir -p data/processed
 cp /path/to/dashboard.db data/processed/dashboard.db
 ```

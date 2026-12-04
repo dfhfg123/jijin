@@ -11,7 +11,7 @@
 在项目根目录执行：
 
 ```bash
-cd /Users/changzhi/Desktop/demo/jijin
+cd /Users/changzhi/Desktop/demo/fund
 rm -rf /tmp/fund_dash_demo
 .venv/bin/python backend/scripts/demo_replay_month.py prepare
 ```
@@ -27,7 +27,7 @@ rm -rf /tmp/fund_dash_demo
 
 ```bash
 # 终端 A：演示后端 8001
-cd /Users/changzhi/Desktop/demo/jijin/backend
+cd /Users/changzhi/Desktop/demo/fund/backend
 FUND_DASH_DB=/tmp/fund_dash_demo/dashboard.db \
 FUND_DASH_DEMO_MODE=1 \
   ../.venv/bin/python -m uvicorn app.main:app --port 8001
@@ -35,7 +35,7 @@ FUND_DASH_DEMO_MODE=1 \
 
 ```bash
 # 终端 B：演示前端 5174
-cd /Users/changzhi/Desktop/demo/jijin/frontend
+cd /Users/changzhi/Desktop/demo/fund/frontend
 VITE_API_TARGET=http://127.0.0.1:8001 \
   npm run dev -- --host 127.0.0.1 --port 5174
 ```
