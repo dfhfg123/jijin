@@ -1,0 +1,64 @@
+{
+  "stat_date": "2026-04-30",
+  "format": "six_category",
+  "manager_count": 165,
+  "total_aum_wanyi": 39.36,
+  "rows": [
+    {
+      "name": "股票基金",
+      "category_code": "EQUITY",
+      "fund_count": 3650,
+      "shares_yi": 37734.37,
+      "aum_yi": 52777.86
+    },
+    {
+      "name": "债券基金",
+      "category_code": "BOND",
+      "fund_count": 3943,
+      "shares_yi": 93664.46,
+      "aum_yi": 113993.03
+    },
+    {
+      "name": "货币市场基金",
+      "category_code": "MMF",
+      "fund_count": 358,
+      "shares_yi": 162241.23,
+      "aum_yi": 162254.31
+    },
+    {
+      "name": "混合基金",
+      "category_code": "HYBRID",
+      "fund_count": 4946,
+      "shares_yi": 26002.78,
+      "aum_yi": 41633.87
+    },
+    {
+      "name": "基金中基金",
+      "category_code": "FOF",
+      "fund_count": 605,
+      "shares_yi": 3136.2,
+      "aum_yi": 3430.8
+    },
+    {
+      "name": "其他基金",
+      "category_code": "OTHER",
+      "fund_count": 562,
+      "shares_yi": 12392.79,
+      "aum_yi": 19467.06
+    },
+    {
+      "name": "其中：QDII基金",
+      "category_code": "QDII",
+      "fund_count": 337,
+      "shares_yi": 9384.62,
+      "aum_yi": 10539.19
+    },
+    {
+      "name": "全部",
+      "category_code": "ALL",
+      "fund_count": 14064,
+      "shares_yi": 335171.82,
+      "aum_yi": 393556.94
+    }
+  ]
+}

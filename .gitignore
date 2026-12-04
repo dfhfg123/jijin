@@ -10,14 +10,13 @@ dist/
 *.tsbuildinfo
 .vite/
 
-# Data (large / generated)
-data/processed/*.db
-data/processed/*.db-journal
-data/raw/live/
-data/raw/incoming/
+
 公募基金驾驶舱介绍/
 .workbuddy/
 
 # Misc
 .DS_Store
 *.log
+
+# 数据库文件（体积过大，不入库）
+data/processed/

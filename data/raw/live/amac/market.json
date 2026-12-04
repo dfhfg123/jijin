@@ -1,0 +1,5424 @@
+{
+  "generated_at": "2026-12-03T11:24:31",
+  "reports": [
+    {
+      "stat_date": "2026-09-30",
+      "format": "six_category",
+      "manager_count": 165,
+      "total_aum_wanyi": 39.32,
+      "rows": [
+        {
+          "name": "股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 4018,
+          "shares_yi": 39984.45,
+          "aum_yi": 47897.65
+        },
+        {
+          "name": "债券基金",
+          "category_code": "BOND",
+          "fund_count": 4030,
+          "shares_yi": 102159.19,
+          "aum_yi": 126359.55
+        },
+        {
+          "name": "货币市场基金",
+          "category_code": "MMF",
+          "fund_count": 358,
+          "shares_yi": 158009.68,
+          "aum_yi": 158030.61
+        },
+        {
+          "name": "混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5094,
+          "shares_yi": 24824.08,
+          "aum_yi": 38688.42
+        },
+        {
+          "name": "基金中基金",
+          "category_code": "FOF",
+          "fund_count": 670,
+          "shares_yi": 2984.42,
+          "aum_yi": 3202.01
+        },
+        {
+          "name": "其他基金",
+          "category_code": "OTHER",
+          "fund_count": 590,
+          "shares_yi": 11839.51,
+          "aum_yi": 19026.62
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 346,
+          "shares_yi": 8803.12,
+          "aum_yi": 10348.92
+        },
+        {
+          "name": "全部",
+          "category_code": "ALL",
+          "fund_count": 14760,
+          "shares_yi": 339801.32,
+          "aum_yi": 393204.86
+        }
+      ],
+      "title": "公募基金市场数据（2026年9月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202610/P020261028612999638714.pdf",
+      "file": "amac/2026-09.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2026-08-31",
+      "format": "six_category",
+      "manager_count": 165,
+      "total_aum_wanyi": 39.63,
+      "rows": [
+        {
+          "name": "股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 3920,
+          "shares_yi": 39696.84,
+          "aum_yi": 50370.7
+        },
+        {
+          "name": "债券基金",
+          "category_code": "BOND",
+          "fund_count": 4010,
+          "shares_yi": 96768.15,
+          "aum_yi": 119698.17
+        },
+        {
+          "name": "货币市场基金",
+          "category_code": "MMF",
+          "fund_count": 358,
+          "shares_yi": 163148.04,
+          "aum_yi": 163088.36
+        },
+        {
+          "name": "混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5070,
+          "shares_yi": 24846.82,
+          "aum_yi": 40892.95
+        },
+        {
+          "name": "基金中基金",
+          "category_code": "FOF",
+          "fund_count": 645,
+          "shares_yi": 3011.55,
+          "aum_yi": 3271.83
+        },
+        {
+          "name": "其他基金",
+          "category_code": "OTHER",
+          "fund_count": 582,
+          "shares_yi": 11549.77,
+          "aum_yi": 19024.73
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 344,
+          "shares_yi": 8574.77,
+          "aum_yi": 10303.64
+        },
+        {
+          "name": "全部",
+          "category_code": "ALL",
+          "fund_count": 14585,
+          "shares_yi": 339021.17,
+          "aum_yi": 396346.73
+        }
+      ],
+      "title": "公募基金市场数据（2026年8月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202609/P020260918624509873296.pdf",
+      "file": "amac/2026-08.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2026-07-31",
+      "format": "six_category",
+      "manager_count": 165,
+      "total_aum_wanyi": 39.11,
+      "rows": [
+        {
+          "name": "股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 3859,
+          "shares_yi": 40485.99,
+          "aum_yi": 49874.09
+        },
+        {
+          "name": "债券基金",
+          "category_code": "BOND",
+          "fund_count": 3990,
+          "shares_yi": 97310.4,
+          "aum_yi": 119541.36
+        },
+        {
+          "name": "货币市场基金",
+          "category_code": "MMF",
+          "fund_count": 358,
+          "shares_yi": 161594.55,
+          "aum_yi": 161611.56
+        },
+        {
+          "name": "混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5044,
+          "shares_yi": 24899.45,
+          "aum_yi": 38325.02
+        },
+        {
+          "name": "基金中基金",
+          "category_code": "FOF",
+          "fund_count": 639,
+          "shares_yi": 3084.38,
+          "aum_yi": 3305.8
+        },
+        {
+          "name": "其他基金",
+          "category_code": "OTHER",
+          "fund_count": 578,
+          "shares_yi": 11593.98,
+          "aum_yi": 18395.81
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 341,
+          "shares_yi": 8629.2,
+          "aum_yi": 10165.28
+        },
+        {
+          "name": "全部",
+          "category_code": "ALL",
+          "fund_count": 14468,
+          "shares_yi": 338968.75,
+          "aum_yi": 391053.64
+        }
+      ],
+      "title": "公募基金市场数据（2026年7月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202608/P020260826598616947853.pdf",
+      "file": "amac/2026-07.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2026-06-30",
+      "format": "six_category",
+      "manager_count": 165,
+      "total_aum_wanyi": 39.67,
+      "rows": [
+        {
+          "name": "股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 3801,
+          "shares_yi": 35522.33,
+          "aum_yi": 50325.13
+        },
+        {
+          "name": "债券基金",
+          "category_code": "BOND",
+          "fund_count": 3977,
+          "shares_yi": 98655.36,
+          "aum_yi": 121128.32
+        },
+        {
+          "name": "货币市场基金",
+          "category_code": "MMF",
+          "fund_count": 358,
+          "shares_yi": 156220.84,
+          "aum_yi": 156235.89
+        },
+        {
+          "name": "混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5022,
+          "shares_yi": 25130.08,
+          "aum_yi": 46796.46
+        },
+        {
+          "name": "基金中基金",
+          "category_code": "FOF",
+          "fund_count": 619,
+          "shares_yi": 3039.06,
+          "aum_yi": 3358.46
+        },
+        {
+          "name": "其他基金",
+          "category_code": "OTHER",
+          "fund_count": 576,
+          "shares_yi": 11944.77,
+          "aum_yi": 18840.02
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 342,
+          "shares_yi": 8915.93,
+          "aum_yi": 10694.51
+        },
+        {
+          "name": "全部",
+          "category_code": "ALL",
+          "fund_count": 14353,
+          "shares_yi": 330512.44,
+          "aum_yi": 396684.27
+        }
+      ],
+      "title": "公募基金市场数据（2026年6月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202607/P020260723642575271747.pdf",
+      "file": "amac/2026-06.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2026-05-31",
+      "format": "six_category",
+      "manager_count": 165,
+      "total_aum_wanyi": 39.48,
+      "rows": [
+        {
+          "name": "股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 3713,
+          "shares_yi": 36198.54,
+          "aum_yi": 49603.36
+        },
+        {
+          "name": "债券基金",
+          "category_code": "BOND",
+          "fund_count": 3950,
+          "shares_yi": 95505.78,
+          "aum_yi": 116734.29
+        },
+        {
+          "name": "货币市场基金",
+          "category_code": "MMF",
+          "fund_count": 358,
+          "shares_yi": 162636.72,
+          "aum_yi": 162650.91
+        },
+        {
+          "name": "混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4975,
+          "shares_yi": 25552.41,
+          "aum_yi": 42841.47
+        },
+        {
+          "name": "基金中基金",
+          "category_code": "FOF",
+          "fund_count": 611,
+          "shares_yi": 3063.14,
+          "aum_yi": 3360.37
+        },
+        {
+          "name": "其他基金",
+          "category_code": "OTHER",
+          "fund_count": 566,
+          "shares_yi": 12218.07,
+          "aum_yi": 19594.08
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 338,
+          "shares_yi": 9216.83,
+          "aum_yi": 10874.04
+        },
+        {
+          "name": "全部",
+          "category_code": "ALL",
+          "fund_count": 14173,
+          "shares_yi": 335174.66,
+          "aum_yi": 394784.48
+        }
+      ],
+      "title": "公募基金市场数据（2026年5月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202606/P020260617606470583907.pdf",
+      "file": "amac/2026-05.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2026-04-30",
+      "format": "six_category",
+      "manager_count": 165,
+      "total_aum_wanyi": 39.36,
+      "rows": [
+        {
+          "name": "股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 3650,
+          "shares_yi": 37734.37,
+          "aum_yi": 52777.86
+        },
+        {
+          "name": "债券基金",
+          "category_code": "BOND",
+          "fund_count": 3943,
+          "shares_yi": 93664.46,
+          "aum_yi": 113993.03
+        },
+        {
+          "name": "货币市场基金",
+          "category_code": "MMF",
+          "fund_count": 358,
+          "shares_yi": 162241.23,
+          "aum_yi": 162254.31
+        },
+        {
+          "name": "混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4946,
+          "shares_yi": 26002.78,
+          "aum_yi": 41633.87
+        },
+        {
+          "name": "基金中基金",
+          "category_code": "FOF",
+          "fund_count": 605,
+          "shares_yi": 3136.2,
+          "aum_yi": 3430.8
+        },
+        {
+          "name": "其他基金",
+          "category_code": "OTHER",
+          "fund_count": 562,
+          "shares_yi": 12392.79,
+          "aum_yi": 19467.06
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 337,
+          "shares_yi": 9384.62,
+          "aum_yi": 10539.19
+        },
+        {
+          "name": "全部",
+          "category_code": "ALL",
+          "fund_count": 14064,
+          "shares_yi": 335171.82,
+          "aum_yi": 393556.94
+        }
+      ],
+      "title": "公募基金市场数据（2026年4月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202605/P020260527642499680112.pdf",
+      "file": "amac/2026-04.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2026-03-31",
+      "format": "six_category",
+      "manager_count": 165,
+      "total_aum_wanyi": 37.53,
+      "rows": [
+        {
+          "name": "股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 3585,
+          "shares_yi": 39349.05,
+          "aum_yi": 51128.57
+        },
+        {
+          "name": "债券基金",
+          "category_code": "BOND",
+          "fund_count": 3920,
+          "shares_yi": 90423.72,
+          "aum_yi": 108865.49
+        },
+        {
+          "name": "货币市场基金",
+          "category_code": "MMF",
+          "fund_count": 358,
+          "shares_yi": 155827.43,
+          "aum_yi": 155839.02
+        },
+        {
+          "name": "混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4915,
+          "shares_yi": 26267.97,
+          "aum_yi": 37710.71
+        },
+        {
+          "name": "基金中基金",
+          "category_code": "FOF",
+          "fund_count": 593,
+          "shares_yi": 3027.47,
+          "aum_yi": 3248.06
+        },
+        {
+          "name": "其他基金",
+          "category_code": "OTHER",
+          "fund_count": 559,
+          "shares_yi": 12323.36,
+          "aum_yi": 18530.46
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 335,
+          "shares_yi": 9345.95,
+          "aum_yi": 9702.62
+        },
+        {
+          "name": "全部",
+          "category_code": "ALL",
+          "fund_count": 13930,
+          "shares_yi": 327219.0,
+          "aum_yi": 375322.31
+        }
+      ],
+      "title": "公募基金市场数据（2026年3月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202604/P020260422599009744026.pdf",
+      "file": "amac/2026-03.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2026-02-28",
+      "format": "six_category",
+      "manager_count": 165,
+      "total_aum_wanyi": 38.61,
+      "rows": [
+        {
+          "name": "股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 3533,
+          "shares_yi": 39209.08,
+          "aum_yi": 56297.06
+        },
+        {
+          "name": "债券基金",
+          "category_code": "BOND",
+          "fund_count": 3904,
+          "shares_yi": 88716.43,
+          "aum_yi": 107476.68
+        },
+        {
+          "name": "货币市场基金",
+          "category_code": "MMF",
+          "fund_count": 358,
+          "shares_yi": 158502.37,
+          "aum_yi": 158513.82
+        },
+        {
+          "name": "混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4893,
+          "shares_yi": 26370.3,
+          "aum_yi": 40989.81
+        },
+        {
+          "name": "基金中基金",
+          "category_code": "FOF",
+          "fund_count": 576,
+          "shares_yi": 2851.24,
+          "aum_yi": 3157.14
+        },
+        {
+          "name": "其他基金",
+          "category_code": "OTHER",
+          "fund_count": 557,
+          "shares_yi": 12036.78,
+          "aum_yi": 19617.42
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 333,
+          "shares_yi": 9131.9,
+          "aum_yi": 10305.63
+        },
+        {
+          "name": "全部",
+          "category_code": "ALL",
+          "fund_count": 13821,
+          "shares_yi": 327686.2,
+          "aum_yi": 386051.94
+        }
+      ],
+      "title": "公募基金市场数据（2026年2月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202603/P020260326626512708384.pdf",
+      "file": "amac/2026-02.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2026-01-31",
+      "format": "six_category",
+      "manager_count": 165,
+      "total_aum_wanyi": 37.77,
+      "rows": [
+        {
+          "name": "股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 3494,
+          "shares_yi": 39194.86,
+          "aum_yi": 57087.41
+        },
+        {
+          "name": "债券基金",
+          "category_code": "BOND",
+          "fund_count": 3893,
+          "shares_yi": 87346.34,
+          "aum_yi": 105309.34
+        },
+        {
+          "name": "货币市场基金",
+          "category_code": "MMF",
+          "fund_count": 358,
+          "shares_yi": 152709.33,
+          "aum_yi": 152718.71
+        },
+        {
+          "name": "混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4869,
+          "shares_yi": 26006.27,
+          "aum_yi": 40056.4
+        },
+        {
+          "name": "基金中基金",
+          "category_code": "FOF",
+          "fund_count": 556,
+          "shares_yi": 2522.76,
+          "aum_yi": 2811.78
+        },
+        {
+          "name": "其他基金",
+          "category_code": "OTHER",
+          "fund_count": 555,
+          "shares_yi": 11286.37,
+          "aum_yi": 19670.52
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 331,
+          "shares_yi": 8459.72,
+          "aum_yi": 10265.45
+        },
+        {
+          "name": "全部",
+          "category_code": "ALL",
+          "fund_count": 13725,
+          "shares_yi": 319065.93,
+          "aum_yi": 377654.16
+        }
+      ],
+      "title": "公募基金市场数据（2026年1月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202602/P020260326626510228095.pdf",
+      "file": "amac/2026-01.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2025-12-31",
+      "format": "six_category",
+      "manager_count": 165,
+      "total_aum_wanyi": 37.71,
+      "rows": [
+        {
+          "name": "股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 3442,
+          "shares_yi": 39527.06,
+          "aum_yi": 60525.58
+        },
+        {
+          "name": "债券基金",
+          "category_code": "BOND",
+          "fund_count": 3884,
+          "shares_yi": 91493.63,
+          "aum_yi": 109361.39
+        },
+        {
+          "name": "货币市场基金",
+          "category_code": "MMF",
+          "fund_count": 358,
+          "shares_yi": 150331.15,
+          "aum_yi": 150339.66
+        },
+        {
+          "name": "混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4836,
+          "shares_yi": 25527.43,
+          "aum_yi": 36754.12
+        },
+        {
+          "name": "基金中基金",
+          "category_code": "FOF",
+          "fund_count": 549,
+          "shares_yi": 2238.9,
+          "aum_yi": 2443.93
+        },
+        {
+          "name": "其他基金",
+          "category_code": "OTHER",
+          "fund_count": 553,
+          "shares_yi": 11182.34,
+          "aum_yi": 17712.3
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 329,
+          "shares_yi": 8245.94,
+          "aum_yi": 9815.59
+        },
+        {
+          "name": "全部",
+          "category_code": "ALL",
+          "fund_count": 13622,
+          "shares_yi": 320300.51,
+          "aum_yi": 377136.98
+        }
+      ],
+      "title": "公募基金市场数据（2025年12月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202601/P020260130653247595798.pdf",
+      "file": "amac/2025-12.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2025-11-30",
+      "format": "six_category",
+      "manager_count": 165,
+      "total_aum_wanyi": 37.02,
+      "rows": [
+        {
+          "name": "股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 3371,
+          "shares_yi": 38210.97,
+          "aum_yi": 57982.89
+        },
+        {
+          "name": "债券基金",
+          "category_code": "BOND",
+          "fund_count": 3858,
+          "shares_yi": 88657.06,
+          "aum_yi": 105240.51
+        },
+        {
+          "name": "货币市场基金",
+          "category_code": "MMF",
+          "fund_count": 362,
+          "shares_yi": 151859.24,
+          "aum_yi": 151876.09
+        },
+        {
+          "name": "混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4820,
+          "shares_yi": 25832.1,
+          "aum_yi": 35988.03
+        },
+        {
+          "name": "基金中基金",
+          "category_code": "FOF",
+          "fund_count": 532,
+          "shares_yi": 2167.63,
+          "aum_yi": 2355.44
+        },
+        {
+          "name": "其他基金",
+          "category_code": "OTHER",
+          "fund_count": 547,
+          "shares_yi": 10322.51,
+          "aum_yi": 16736.54
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 328,
+          "shares_yi": 7902.46,
+          "aum_yi": 9657.26
+        },
+        {
+          "name": "全部",
+          "category_code": "ALL",
+          "fund_count": 13490,
+          "shares_yi": 317049.5,
+          "aum_yi": 370179.5
+        }
+      ],
+      "title": "公募基金市场数据（2025年11月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202512/P020251231664117376494.pdf",
+      "file": "amac/2025-11.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2025-10-31",
+      "format": "closed_open",
+      "manager_count": 165,
+      "total_aum_wanyi": 36.96,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1329,
+          "shares_yi": 33388.5,
+          "aum_yi": 36855.15
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 12052,
+          "shares_yi": 280411.4,
+          "aum_yi": 332743.67
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 3304,
+          "shares_yi": 37404.06,
+          "aum_yi": 59259.18
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5284,
+          "shares_yi": 28807.61,
+          "aum_yi": 42569.36
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2776,
+          "shares_yi": 56326.11,
+          "aum_yi": 71003.45
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 364,
+          "shares_yi": 150506.34,
+          "aum_yi": 150521.6
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 324,
+          "shares_yi": 7367.27,
+          "aum_yi": 9390.08
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 13381,
+          "shares_yi": 313799.9,
+          "aum_yi": 369598.82
+        }
+      ],
+      "title": "公募基金市场数据（2025年10月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202511/P020251128620586063951.pdf",
+      "file": "amac/2025-10.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2025-09-30",
+      "format": "closed_open",
+      "manager_count": 165,
+      "total_aum_wanyi": 36.74,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1329,
+          "shares_yi": 33578.87,
+          "aum_yi": 36931.06
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 11978,
+          "shares_yi": 276880.11,
+          "aum_yi": 330485.03
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 3262,
+          "shares_yi": 36747.21,
+          "aum_yi": 59548.42
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5262,
+          "shares_yi": 28935.07,
+          "aum_yi": 43117.48
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2766,
+          "shares_yi": 57665.02,
+          "aum_yi": 72046.67
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 366,
+          "shares_yi": 146653.56,
+          "aum_yi": 146666.24
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 322,
+          "shares_yi": 6879.25,
+          "aum_yi": 9106.21
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 13307,
+          "shares_yi": 310458.98,
+          "aum_yi": 367416.08
+        }
+      ],
+      "title": "公募基金市场数据（2025年9月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202510/P020251029604965668911.pdf",
+      "file": "amac/2025-09.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2025-08-31",
+      "format": "closed_open",
+      "manager_count": 164,
+      "total_aum_wanyi": 36.25,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1330,
+          "shares_yi": 33812.06,
+          "aum_yi": 37247.2
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 11798,
+          "shares_yi": 277851.69,
+          "aum_yi": 325280.77
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 3156,
+          "shares_yi": 35171.79,
+          "aum_yi": 55506.25
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5219,
+          "shares_yi": 29551.2,
+          "aum_yi": 41602.03
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2736,
+          "shares_yi": 58556.83,
+          "aum_yi": 72109.78
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 367,
+          "shares_yi": 148077.78,
+          "aum_yi": 148089.54
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 320,
+          "shares_yi": 6494.08,
+          "aum_yi": 7973.17
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 13128,
+          "shares_yi": 311663.74,
+          "aum_yi": 362527.97
+        }
+      ],
+      "title": "公募基金市场数据（2025年8月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202509/P020250925618050813084.pdf",
+      "file": "amac/2025-08.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2025-07-31",
+      "format": "closed_open",
+      "manager_count": 164,
+      "total_aum_wanyi": 35.08,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1333,
+          "shares_yi": 34099.11,
+          "aum_yi": 37434.01
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 11681,
+          "shares_yi": 276017.58,
+          "aum_yi": 313321.86
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 3074,
+          "shares_yi": 34375.11,
+          "aum_yi": 49225.56
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5203,
+          "shares_yi": 30001.29,
+          "aum_yi": 38274.99
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2714,
+          "shares_yi": 59508.3,
+          "aum_yi": 72394.83
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 369,
+          "shares_yi": 146173.6,
+          "aum_yi": 146126.05
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 321,
+          "shares_yi": 5959.27,
+          "aum_yi": 7300.44
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 13014,
+          "shares_yi": 310116.69,
+          "aum_yi": 350755.87
+        }
+      ],
+      "title": "公募基金市场数据（2025年7月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202508/P020250826607095443025.pdf",
+      "file": "amac/2025-07.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2025-06-30",
+      "format": "closed_open",
+      "manager_count": 164,
+      "total_aum_wanyi": 34.39,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1332,
+          "shares_yi": 34466.96,
+          "aum_yi": 37710.2
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 11573,
+          "shares_yi": 274428.59,
+          "aum_yi": 306215.74
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 3002,
+          "shares_yi": 34489.76,
+          "aum_yi": 47299.62
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5191,
+          "shares_yi": 30371.88,
+          "aum_yi": 36889.43
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2690,
+          "shares_yi": 61452.72,
+          "aum_yi": 72876.75
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 371,
+          "shares_yi": 142376.72,
+          "aum_yi": 142312.21
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 319,
+          "shares_yi": 5737.51,
+          "aum_yi": 6837.73
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 12905,
+          "shares_yi": 308895.55,
+          "aum_yi": 343925.94
+        }
+      ],
+      "title": "公募基金市场数据（2025年6月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202507/P020250724603501155479.pdf",
+      "file": "amac/2025-06.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2025-05-31",
+      "format": "closed_open",
+      "manager_count": 164,
+      "total_aum_wanyi": 33.74,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1336,
+          "shares_yi": 34393.79,
+          "aum_yi": 37585.62
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 11436,
+          "shares_yi": 272498.39,
+          "aum_yi": 299821.03
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2939,
+          "shares_yi": 34591.54,
+          "aum_yi": 45816.15
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5142,
+          "shares_yi": 30274.72,
+          "aum_yi": 35676.12
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2667,
+          "shares_yi": 57916.5,
+          "aum_yi": 67798.05
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 371,
+          "shares_yi": 144022.28,
+          "aum_yi": 143987.93
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 317,
+          "shares_yi": 5693.35,
+          "aum_yi": 6542.78
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 12772,
+          "shares_yi": 306892.18,
+          "aum_yi": 337406.65
+        }
+      ],
+      "title": "公募基金市场数据（2025年5月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202506/P020250626622640443161.pdf",
+      "file": "amac/2025-05.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2025-04-30",
+      "format": "closed_open",
+      "manager_count": 163,
+      "total_aum_wanyi": 33.12,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1339,
+          "shares_yi": 34455.45,
+          "aum_yi": 37622.76
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 11366,
+          "shares_yi": 267717.36,
+          "aum_yi": 293528.56
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2879,
+          "shares_yi": 35053.8,
+          "aum_yi": 45781.84
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5149,
+          "shares_yi": 30539.55,
+          "aum_yi": 35810.55
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2651,
+          "shares_yi": 56321.59,
+          "aum_yi": 65579.29
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 371,
+          "shares_yi": 139942.86,
+          "aum_yi": 139916.63
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 316,
+          "shares_yi": 5859.57,
+          "aum_yi": 6440.24
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 12705,
+          "shares_yi": 302172.81,
+          "aum_yi": 331151.32
+        }
+      ],
+      "title": "公募基金市场数据（2025年4月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202505/P020250527617658347356.pdf",
+      "file": "amac/2025-04.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2025-03-31",
+      "format": "closed_open",
+      "manager_count": 163,
+      "total_aum_wanyi": 32.22,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1339,
+          "shares_yi": 34759.85,
+          "aum_yi": 37878.59
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 11260,
+          "shares_yi": 258999.27,
+          "aum_yi": 284287.69
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2794,
+          "shares_yi": 33959.9,
+          "aum_yi": 44661.4
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5144,
+          "shares_yi": 30513.09,
+          "aum_yi": 35823.28
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2636,
+          "shares_yi": 55604.76,
+          "aum_yi": 64177.47
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 371,
+          "shares_yi": 133292.84,
+          "aum_yi": 133268.24
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 315,
+          "shares_yi": 5628.68,
+          "aum_yi": 6357.3
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 12599,
+          "shares_yi": 293759.12,
+          "aum_yi": 322166.28
+        }
+      ],
+      "title": "公募基金市场数据（2025年3月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202504/P020250429577858251990.pdf",
+      "file": "amac/2025-03.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2025-02-28",
+      "format": "closed_open",
+      "manager_count": 163,
+      "total_aum_wanyi": 32.23,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1338,
+          "shares_yi": 34277.86,
+          "aum_yi": 37487.9
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 11147,
+          "shares_yi": 259034.8,
+          "aum_yi": 284776.42
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2727,
+          "shares_yi": 33527.51,
+          "aum_yi": 44844.54
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5119,
+          "shares_yi": 30286.84,
+          "aum_yi": 35323.07
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2618,
+          "shares_yi": 55002.09,
+          "aum_yi": 63542.86
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 371,
+          "shares_yi": 134783.6,
+          "aum_yi": 134747.16
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 312,
+          "shares_yi": 5434.76,
+          "aum_yi": 6318.8
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 12448,
+          "shares_yi": 293300.23,
+          "aum_yi": 319324.11
+        }
+      ],
+      "title": "公募基金市场数据（2025年2月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202503/P020250327635138711379.pdf",
+      "file": "amac/2025-02.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2025-01-31",
+      "format": "closed_open",
+      "manager_count": 163,
+      "total_aum_wanyi": 31.93,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1343,
+          "shares_yi": 34079.46,
+          "aum_yi": 37342.6
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 11105,
+          "shares_yi": 259220.77,
+          "aum_yi": 281981.51
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2698,
+          "shares_yi": 34159.31,
+          "aum_yi": 43935.4
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5111,
+          "shares_yi": 30497.22,
+          "aum_yi": 34267.53
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2613,
+          "shares_yi": 56680.71,
+          "aum_yi": 65617.02
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 371,
+          "shares_yi": 132092.45,
+          "aum_yi": 131991.18
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 312,
+          "shares_yi": 5791.08,
+          "aum_yi": 6170.37
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 12448,
+          "shares_yi": 293300.23,
+          "aum_yi": 319324.11
+        }
+      ],
+      "title": "公募基金市场数据（2025年1月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202502/P020250226610356872211.pdf",
+      "file": "amac/2025-01.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2024-12-31",
+      "format": "closed_open",
+      "manager_count": 163,
+      "total_aum_wanyi": 32.83,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1341,
+          "shares_yi": 34743.8,
+          "aum_yi": 37986.72
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 11026,
+          "shares_yi": 266478.05,
+          "aum_yi": 290263.96
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2645,
+          "shares_yi": 33657.85,
+          "aum_yi": 44527.83
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5103,
+          "shares_yi": 31143.88,
+          "aum_yi": 35094.72
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2598,
+          "shares_yi": 59638.28,
+          "aum_yi": 68442.02
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 371,
+          "shares_yi": 136160.16,
+          "aum_yi": 136086.21
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 309,
+          "shares_yi": 5877.89,
+          "aum_yi": 6113.18
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 12367,
+          "shares_yi": 301221.85,
+          "aum_yi": 328250.68
+        }
+      ],
+      "title": "公募基金市场数据（2024年12月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202501/P020250120614819434355.pdf",
+      "file": "amac/2024-12.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2024-11-30",
+      "format": "closed_open",
+      "manager_count": 163,
+      "total_aum_wanyi": 31.99,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1341,
+          "shares_yi": 34779.54,
+          "aum_yi": 37780.96
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 10951,
+          "shares_yi": 258970.34,
+          "aum_yi": 282098.96
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2604,
+          "shares_yi": 32977.65,
+          "aum_yi": 44355.92
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5097,
+          "shares_yi": 30892.59,
+          "aum_yi": 35137.26
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2571,
+          "shares_yi": 52240.24,
+          "aum_yi": 59760.93
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 371,
+          "shares_yi": 137009.78,
+          "aum_yi": 136946.47
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 308,
+          "shares_yi": 5850.08,
+          "aum_yi": 5898.37
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 12292,
+          "shares_yi": 293749.88,
+          "aum_yi": 319879.92
+        }
+      ],
+      "title": "公募基金市场数据（2024年11月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202412/P020241223622525038000.pdf",
+      "file": "amac/2024-11.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2024-10-31",
+      "format": "closed_open",
+      "manager_count": 163,
+      "total_aum_wanyi": 31.51,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1344,
+          "shares_yi": 35180.68,
+          "aum_yi": 38030.65
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 10868,
+          "shares_yi": 254147.26,
+          "aum_yi": 277054.45
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2550,
+          "shares_yi": 31144.01,
+          "aum_yi": 42648.26
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5088,
+          "shares_yi": 31431.88,
+          "aum_yi": 35872.14
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2552,
+          "shares_yi": 51177.63,
+          "aum_yi": 58177.27
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 371,
+          "shares_yi": 134790.61,
+          "aum_yi": 134724.63
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 307,
+          "shares_yi": 5603.12,
+          "aum_yi": 5632.15
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 12212,
+          "shares_yi": 289327.94,
+          "aum_yi": 315085.1
+        }
+      ],
+      "title": "公募基金市场数据（2024年10月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202411/P020241128595503927691.pdf",
+      "file": "amac/2024-10.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2024-09-30",
+      "format": "closed_open",
+      "manager_count": 163,
+      "total_aum_wanyi": 32.07,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1342,
+          "shares_yi": 35551.88,
+          "aum_yi": 38300.23
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 10833,
+          "shares_yi": 257334.57,
+          "aum_yi": 282381.76
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2531,
+          "shares_yi": 30429.61,
+          "aum_yi": 42703.6
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5082,
+          "shares_yi": 32573.66,
+          "aum_yi": 37465.16
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2544,
+          "shares_yi": 58179.13,
+          "aum_yi": 65933.67
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 371,
+          "shares_yi": 130369.69,
+          "aum_yi": 130334.76
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 305,
+          "shares_yi": 5782.49,
+          "aum_yi": 5944.57
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 12175,
+          "shares_yi": 292886.45,
+          "aum_yi": 320681.99
+        }
+      ],
+      "title": "公募基金市场数据（2024年9月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202410/P020241023614041521031.pdf",
+      "file": "amac/2024-09.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2024-08-31",
+      "format": "closed_open",
+      "manager_count": 163,
+      "total_aum_wanyi": 30.9,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1347,
+          "shares_yi": 35697.45,
+          "aum_yi": 38355.35
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 10785,
+          "shares_yi": 260340.59,
+          "aum_yi": 270683.6
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2505,
+          "shares_yi": 29824.6,
+          "aum_yi": 32931.82
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5075,
+          "shares_yi": 32826.62,
+          "aum_yi": 33011.1
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2529,
+          "shares_yi": 57910.13,
+          "aum_yi": 65527.27
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 371,
+          "shares_yi": 133958.87,
+          "aum_yi": 133922.34
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 305,
+          "shares_yi": 5820.37,
+          "aum_yi": 5291.06
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 12132,
+          "shares_yi": 296038.03,
+          "aum_yi": 309038.95
+        }
+      ],
+      "title": "公募基金市场数据（2024年8月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202409/P020240924602845593527.pdf",
+      "file": "amac/2024-08.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2024-07-31",
+      "format": "closed_open",
+      "manager_count": 163,
+      "total_aum_wanyi": 31.49,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1352,
+          "shares_yi": 35739.14,
+          "aum_yi": 38408.46
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 10742,
+          "shares_yi": 263748.73,
+          "aum_yi": 276460.1
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2492,
+          "shares_yi": 29077.48,
+          "aum_yi": 32857.34
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5058,
+          "shares_yi": 33302.63,
+          "aum_yi": 34517.63
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2515,
+          "shares_yi": 61751.14,
+          "aum_yi": 70059.15
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 371,
+          "shares_yi": 133822.89,
+          "aum_yi": 133789.24
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 306,
+          "shares_yi": 5794.59,
+          "aum_yi": 5236.73
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 12094,
+          "shares_yi": 299487.86,
+          "aum_yi": 314868.56
+        }
+      ],
+      "title": "公募基金市场数据（2024年7月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202408/P020240823643069143347.pdf",
+      "file": "amac/2024-07.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2024-06-30",
+      "format": "closed_open",
+      "manager_count": 163,
+      "total_aum_wanyi": 31.08,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1354,
+          "shares_yi": 36022.57,
+          "aum_yi": 38570.52
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 10682,
+          "shares_yi": 260604.07,
+          "aum_yi": 272255.86
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2474,
+          "shares_yi": 28472.32,
+          "aum_yi": 31048.96
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5046,
+          "shares_yi": 33600.34,
+          "aum_yi": 35461.5
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2490,
+          "shares_yi": 61085.56,
+          "aum_yi": 68896.29
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 371,
+          "shares_yi": 131910.07,
+          "aum_yi": 131870.27
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 301,
+          "shares_yi": 5535.79,
+          "aum_yi": 4978.83
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 12036,
+          "shares_yi": 296626.65,
+          "aum_yi": 310826.38
+        }
+      ],
+      "title": "公募基金市场数据（2024年6月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202407/P020240722632942396302.pdf",
+      "file": "amac/2024-06.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2024-05-31",
+      "format": "closed_open",
+      "manager_count": 162,
+      "total_aum_wanyi": null,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1351,
+          "shares_yi": 35804.01,
+          "aum_yi": 38272.91
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 10590,
+          "shares_yi": 260648.63,
+          "aum_yi": 274151.94
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2447,
+          "shares_yi": 27675.26,
+          "aum_yi": 31394.97
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5024,
+          "shares_yi": 33751.32,
+          "aum_yi": 36640.29
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2449,
+          "shares_yi": 57080.32,
+          "aum_yi": 64640.65
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 371,
+          "shares_yi": 136732.5,
+          "aum_yi": 136677.11
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 299,
+          "shares_yi": 5409.23,
+          "aum_yi": 4798.92
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 11941,
+          "shares_yi": 296452.64,
+          "aum_yi": 312424.85
+        }
+      ],
+      "title": "公募基金市场数据（2024年5月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202406/P020240627378249539916.pdf",
+      "file": "amac/2024-05.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2024-04-30",
+      "format": "closed_open",
+      "manager_count": 162,
+      "total_aum_wanyi": 30.78,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1353,
+          "shares_yi": 35882.48,
+          "aum_yi": 38249.7
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 10515,
+          "shares_yi": 256016.51,
+          "aum_yi": 269527.01
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2406,
+          "shares_yi": 27425.74,
+          "aum_yi": 31802.28
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5021,
+          "shares_yi": 34063.32,
+          "aum_yi": 37193.66
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2421,
+          "shares_yi": 54527.0,
+          "aum_yi": 61412.81
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 371,
+          "shares_yi": 134379.22,
+          "aum_yi": 134322.91
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 296,
+          "shares_yi": 5621.23,
+          "aum_yi": 4795.35
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 11868,
+          "shares_yi": 291898.99,
+          "aum_yi": 307776.71
+        }
+      ],
+      "title": "公募基金市场数据（2024年4月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202405/P020240523621098714490.pdf",
+      "file": "amac/2024-04.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2024-03-31",
+      "format": "closed_open",
+      "manager_count": 159,
+      "total_aum_wanyi": 29.2,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1352,
+          "shares_yi": 35891.66,
+          "aum_yi": 38131.53
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 10404,
+          "shares_yi": 242523.09,
+          "aum_yi": 253852.06
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2355,
+          "shares_yi": 27222.16,
+          "aum_yi": 30942.89
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 5006,
+          "shares_yi": 34278.49,
+          "aum_yi": 36512.78
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2382,
+          "shares_yi": 50589.53,
+          "aum_yi": 56762.94
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 371,
+          "shares_yi": 124774.03,
+          "aum_yi": 124896.31
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 290,
+          "shares_yi": 5658.88,
+          "aum_yi": 4737.15
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 11756,
+          "shares_yi": 278414.75,
+          "aum_yi": 291983.6
+        }
+      ],
+      "title": "公募基金市场数据（2024年3月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202404/P020240424383784610755.pdf",
+      "file": "amac/2024-03.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2024-02-29",
+      "format": "closed_open",
+      "manager_count": 159,
+      "total_aum_wanyi": 29.3,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1351,
+          "shares_yi": 35818.49,
+          "aum_yi": 38078.77
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 10292,
+          "shares_yi": 244427.1,
+          "aum_yi": 254946.04
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2314,
+          "shares_yi": 27351.81,
+          "aum_yi": 30896.6
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4979,
+          "shares_yi": 34571.99,
+          "aum_yi": 36261.92
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2341,
+          "shares_yi": 49315.97,
+          "aum_yi": 55503.0
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 371,
+          "shares_yi": 127631.12,
+          "aum_yi": 127764.51
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 287,
+          "shares_yi": 5556.21,
+          "aum_yi": 4520.01
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 11643,
+          "shares_yi": 280245.59,
+          "aum_yi": 293024.81
+        }
+      ],
+      "title": "公募基金市场数据（2024年2月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202403/P020240318619109385231.pdf",
+      "file": "amac/2024-02.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2024-01-31",
+      "format": "closed_open",
+      "manager_count": 158,
+      "total_aum_wanyi": 27.36,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1355,
+          "shares_yi": 35959.97,
+          "aum_yi": 37927.7
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 10247,
+          "shares_yi": 233745.59,
+          "aum_yi": 235709.73
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2303,
+          "shares_yi": 27100.86,
+          "aum_yi": 26200.2
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4965,
+          "shares_yi": 35007.87,
+          "aum_yi": 33715.0
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2324,
+          "shares_yi": 47048.15,
+          "aum_yi": 52473.38
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 371,
+          "shares_yi": 119090.12,
+          "aum_yi": 119222.46
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 284,
+          "shares_yi": 5498.59,
+          "aum_yi": 4098.69
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 11602,
+          "shares_yi": 269705.56,
+          "aum_yi": 273637.43
+        }
+      ],
+      "title": "公募基金市场数据（2024年1月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202402/P020240226580300463041.pdf",
+      "file": "amac/2024-01.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2023-12-31",
+      "format": "closed_open",
+      "manager_count": 158,
+      "total_aum_wanyi": 27.6,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1354,
+          "shares_yi": 36004.04,
+          "aum_yi": 38026.92
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 10174,
+          "shares_yi": 228130.73,
+          "aum_yi": 237966.03
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2274,
+          "shares_yi": 26485.14,
+          "aum_yi": 28342.41
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4942,
+          "shares_yi": 36503.68,
+          "aum_yi": 39533.25
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2306,
+          "shares_yi": 47680.04,
+          "aum_yi": 53150.93
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 371,
+          "shares_yi": 112241.51,
+          "aum_yi": 112769.62
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 281,
+          "shares_yi": 5220.36,
+          "aum_yi": 4169.82
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 11528,
+          "shares_yi": 264134.77,
+          "aum_yi": 275992.96
+        }
+      ],
+      "title": "公募基金市场数据（2023年12月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202401/P020240125599282291079.pdf",
+      "file": "amac/2023-12.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2023-11-30",
+      "format": "closed_open",
+      "manager_count": 157,
+      "total_aum_wanyi": 27.45,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1344,
+          "shares_yi": 35488.28,
+          "aum_yi": 37500.79
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 10047,
+          "shares_yi": 226468.55,
+          "aum_yi": 237029.58
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2230,
+          "shares_yi": 25603.58,
+          "aum_yi": 27766.49
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4901,
+          "shares_yi": 36312.83,
+          "aum_yi": 40211.39
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2265,
+          "shares_yi": 44265.13,
+          "aum_yi": 49570.26
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 371,
+          "shares_yi": 115340.49,
+          "aum_yi": 115464.96
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 280,
+          "shares_yi": 4946.51,
+          "aum_yi": 4016.49
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 11391,
+          "shares_yi": 261956.83,
+          "aum_yi": 274530.38
+        }
+      ],
+      "title": "公募基金市场数据（2023年11月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202312/P020231226608616055468.pdf",
+      "file": "amac/2023-11.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2023-10-31",
+      "format": "closed_open",
+      "manager_count": 157,
+      "total_aum_wanyi": 27.38,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1338,
+          "shares_yi": 35276.18,
+          "aum_yi": 37263.1
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 9930,
+          "shares_yi": 225720.52,
+          "aum_yi": 236555.52
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2189,
+          "shares_yi": 25285.59,
+          "aum_yi": 27741.16
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4877,
+          "shares_yi": 36563.45,
+          "aum_yi": 40531.56
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2219,
+          "shares_yi": 42186.07,
+          "aum_yi": 47531.84
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 372,
+          "shares_yi": 116847.09,
+          "aum_yi": 116938.33
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 273,
+          "shares_yi": 4838.32,
+          "aum_yi": 3812.63
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 11268,
+          "shares_yi": 260996.7,
+          "aum_yi": 273818.63
+        }
+      ],
+      "title": "公募基金市场数据（2023年10月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202312/P020231206628834034099.pdf",
+      "file": "amac/2023-10.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2023-09-30",
+      "format": "closed_open",
+      "manager_count": 157,
+      "total_aum_wanyi": 27.48,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1336,
+          "shares_yi": 35429.7,
+          "aum_yi": 37425.68
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 9885,
+          "shares_yi": 224400.11,
+          "aum_yi": 237374.77
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2170,
+          "shares_yi": 25143.65,
+          "aum_yi": 28254.55
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4872,
+          "shares_yi": 37416.21,
+          "aum_yi": 42350.03
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2205,
+          "shares_yi": 43344.45,
+          "aum_yi": 49029.56
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 372,
+          "shares_yi": 113812.26,
+          "aum_yi": 113942.27
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 266,
+          "shares_yi": 4683.54,
+          "aum_yi": 3798.35
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 11221,
+          "shares_yi": 259829.8,
+          "aum_yi": 274800.45
+        }
+      ],
+      "title": "公募基金市场数据（2023年9月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126433960681337.pdf",
+      "file": "amac/2023-09.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2023-08-31",
+      "format": "closed_open",
+      "manager_count": 157,
+      "total_aum_wanyi": 28.71,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1333,
+          "shares_yi": 35451.53,
+          "aum_yi": 37658.1
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 9778,
+          "shares_yi": 234134.89,
+          "aum_yi": 249449.72
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2125,
+          "shares_yi": 24732.58,
+          "aum_yi": 28452.29
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4843,
+          "shares_yi": 37716.45,
+          "aum_yi": 43577.52
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2179,
+          "shares_yi": 45621.22,
+          "aum_yi": 51844.51
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 372,
+          "shares_yi": 121564.13,
+          "aum_yi": 121671.65
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 259,
+          "shares_yi": 4500.51,
+          "aum_yi": 3903.75
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 11111,
+          "shares_yi": 269586.42,
+          "aum_yi": 287107.82
+        }
+      ],
+      "title": "公募基金市场数据（2023年8月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126433863894612.pdf",
+      "file": "amac/2023-08.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2023-07-31",
+      "format": "closed_open",
+      "manager_count": 157,
+      "total_aum_wanyi": 28.8,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1329,
+          "shares_yi": 35276.32,
+          "aum_yi": 37457.43
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 9710,
+          "shares_yi": 232329.06,
+          "aum_yi": 250587.23
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2112,
+          "shares_yi": 23484.9,
+          "aum_yi": 28255.48
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4810,
+          "shares_yi": 38129.62,
+          "aum_yi": 45888.72
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2161,
+          "shares_yi": 43526.49,
+          "aum_yi": 49443.58
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 372,
+          "shares_yi": 122904.28,
+          "aum_yi": 122986.44
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 255,
+          "shares_yi": 4283.76,
+          "aum_yi": 4013.02
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 11039,
+          "shares_yi": 267605.38,
+          "aum_yi": 288044.67
+        }
+      ],
+      "title": "公募基金市场数据（2023年7月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126433764713767.pdf",
+      "file": "amac/2023-07.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2023-06-30",
+      "format": "closed_open",
+      "manager_count": 157,
+      "total_aum_wanyi": 27.69,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1332,
+          "shares_yi": 35422.08,
+          "aum_yi": 37545.67
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 9648,
+          "shares_yi": 222575.67,
+          "aum_yi": 239351.96
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2089,
+          "shares_yi": 22932.34,
+          "aum_yi": 26977.71
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4792,
+          "shares_yi": 38580.06,
+          "aum_yi": 46303.03
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2144,
+          "shares_yi": 42133.68,
+          "aum_yi": 47656.68
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 372,
+          "shares_yi": 114727.71,
+          "aum_yi": 114826.52
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 251,
+          "shares_yi": 4201.88,
+          "aum_yi": 3588.04
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 10980,
+          "shares_yi": 257997.74,
+          "aum_yi": 276897.63
+        }
+      ],
+      "title": "公募基金市场数据（2023年6月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126433659593839.pdf",
+      "file": "amac/2023-06.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2023-05-31",
+      "format": "closed_open",
+      "manager_count": 156,
+      "total_aum_wanyi": 27.77,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1320,
+          "shares_yi": 34898.56,
+          "aum_yi": 36993.64
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 9570,
+          "shares_yi": 225061.42,
+          "aum_yi": 240744.52
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2071,
+          "shares_yi": 22279.07,
+          "aum_yi": 26154.07
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4756,
+          "shares_yi": 38852.92,
+          "aum_yi": 46040.53
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2122,
+          "shares_yi": 40819.54,
+          "aum_yi": 46252.77
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 372,
+          "shares_yi": 118813.25,
+          "aum_yi": 118896.01
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 249,
+          "shares_yi": 4296.64,
+          "aum_yi": 3401.15
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 10890,
+          "shares_yi": 259959.98,
+          "aum_yi": 277738.16
+        }
+      ],
+      "title": "公募基金市场数据（2023年5月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126433524944208.pdf",
+      "file": "amac/2023-05.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2023-04-30",
+      "format": "closed_open",
+      "manager_count": 155,
+      "total_aum_wanyi": 27.29,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1314,
+          "shares_yi": 34699.31,
+          "aum_yi": 36749.93
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 9499,
+          "shares_yi": 217864.24,
+          "aum_yi": 236193.36
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2052,
+          "shares_yi": 21385.36,
+          "aum_yi": 26314.9
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4717,
+          "shares_yi": 38991.82,
+          "aum_yi": 47986.72
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 372,
+          "shares_yi": 114700.56,
+          "aum_yi": 114761.81
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2115,
+          "shares_yi": 38590.31,
+          "aum_yi": 43673.28
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 243,
+          "shares_yi": 4196.17,
+          "aum_yi": 3456.65
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 10813,
+          "shares_yi": 252563.55,
+          "aum_yi": 272943.29
+        }
+      ],
+      "title": "公募基金市场数据（2023年4月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126433416059718.pdf",
+      "file": "amac/2023-04.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2023-03-31",
+      "format": "closed_open",
+      "manager_count": 156,
+      "total_aum_wanyi": 26.68,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1303,
+          "shares_yi": 34435.12,
+          "aum_yi": 36437.72
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 9415,
+          "shares_yi": 210536.13,
+          "aum_yi": 230341.8
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 2026,
+          "shares_yi": 20604.42,
+          "aum_yi": 26015.93
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4690,
+          "shares_yi": 39527.56,
+          "aum_yi": 49621.99
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2094,
+          "shares_yi": 36909.5,
+          "aum_yi": 41631.41
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 372,
+          "shares_yi": 109459.56,
+          "aum_yi": 109531.02
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 233,
+          "shares_yi": 4035.09,
+          "aum_yi": 3541.45
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 10718,
+          "shares_yi": 244971.26,
+          "aum_yi": 266779.52
+        }
+      ],
+      "title": "公募基金市场数据（2023年3月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126433271963701.pdf",
+      "file": "amac/2023-03.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2023-02-28",
+      "format": "closed_open",
+      "manager_count": 155,
+      "total_aum_wanyi": 26.94,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1296,
+          "shares_yi": 33975.09,
+          "aum_yi": 35921.12
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 9304,
+          "shares_yi": 213080.75,
+          "aum_yi": 233469.27
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1994,
+          "shares_yi": 20149.37,
+          "aum_yi": 25654.6
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4634,
+          "shares_yi": 39590.47,
+          "aum_yi": 50304.42
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2081,
+          "shares_yi": 35607.2,
+          "aum_yi": 40189.38
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 372,
+          "shares_yi": 114003.24,
+          "aum_yi": 114110.54
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 223,
+          "shares_yi": 3730.47,
+          "aum_yi": 3210.33
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 10600,
+          "shares_yi": 247055.84,
+          "aum_yi": 269390.39
+        }
+      ],
+      "title": "公募基金市场数据（2023年2月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126433161838446.pdf",
+      "file": "amac/2023-02.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2023-01-31",
+      "format": "closed_open",
+      "manager_count": 156,
+      "total_aum_wanyi": 27.25,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1341,
+          "shares_yi": 33906.7,
+          "aum_yi": 35807.0
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 9266,
+          "shares_yi": 214016.05,
+          "aum_yi": 236689.46
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1998,
+          "shares_yi": 20071.41,
+          "aum_yi": 26574.13
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4590,
+          "shares_yi": 39578.65,
+          "aum_yi": 51347.04
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2081,
+          "shares_yi": 35528.66,
+          "aum_yi": 40080.38
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 372,
+          "shares_yi": 115172.66,
+          "aum_yi": 115342.21
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 225,
+          "shares_yi": 3664.68,
+          "aum_yi": 3445.7
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 10607,
+          "shares_yi": 247922.75,
+          "aum_yi": 272496.46
+        }
+      ],
+      "title": "公募基金市场数据（2023年1月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126433028116173.pdf",
+      "file": "amac/2023-01.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2022-12-31",
+      "format": "closed_open",
+      "manager_count": 156,
+      "total_aum_wanyi": 26.03,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1300,
+          "shares_yi": 33265.68,
+          "aum_yi": 35000.29
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 9276,
+          "shares_yi": 206162.67,
+          "aum_yi": 225311.6
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1992,
+          "shares_yi": 20131.94,
+          "aum_yi": 24782.42
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4595,
+          "shares_yi": 40755.25,
+          "aum_yi": 49972.86
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2095,
+          "shares_yi": 38209.47,
+          "aum_yi": 42730.86
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 372,
+          "shares_yi": 103354.25,
+          "aum_yi": 104557.63
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 222,
+          "shares_yi": 3711.76,
+          "aum_yi": 3267.81
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 10576,
+          "shares_yi": 239428.35,
+          "aum_yi": 260311.89
+        }
+      ],
+      "title": "公募基金市场数据（2022年12月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126432900698784.pdf",
+      "file": "amac/2022-12.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2022-11-30",
+      "format": "closed_open",
+      "manager_count": 155,
+      "total_aum_wanyi": 26.38,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1266,
+          "shares_yi": 32481.81,
+          "aum_yi": 34324.97
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 9139,
+          "shares_yi": 210368.03,
+          "aum_yi": 229489.96
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1964,
+          "shares_yi": 19677.4,
+          "aum_yi": 24398.01
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4523,
+          "shares_yi": 39416.61,
+          "aum_yi": 48992.74
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2065,
+          "shares_yi": 40760.97,
+          "aum_yi": 45978.47
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 368,
+          "shares_yi": 106745.7,
+          "aum_yi": 106848.58
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 219,
+          "shares_yi": 3767.35,
+          "aum_yi": 3272.15
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 10405,
+          "shares_yi": 242849.84,
+          "aum_yi": 263814.93
+        }
+      ],
+      "title": "公募基金市场数据（2022年11月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126432774845687.pdf",
+      "file": "amac/2022-11.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2022-10-31",
+      "format": "closed_open",
+      "manager_count": 154,
+      "total_aum_wanyi": 26.55,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1255,
+          "shares_yi": 31927.24,
+          "aum_yi": 33751.38
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 9015,
+          "shares_yi": 215685.88,
+          "aum_yi": 231729.23
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1943,
+          "shares_yi": 19420.32,
+          "aum_yi": 22469.12
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4483,
+          "shares_yi": 39574.53,
+          "aum_yi": 47302.5
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2016,
+          "shares_yi": 44765.4,
+          "aum_yi": 50970.97
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 366,
+          "shares_yi": 108388.02,
+          "aum_yi": 108495.64
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 207,
+          "shares_yi": 3537.61,
+          "aum_yi": 2491.0
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 10270,
+          "shares_yi": 247613.12,
+          "aum_yi": 265480.61
+        }
+      ],
+      "title": "公募基金市场数据（2022年10月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126432673628295.pdf",
+      "file": "amac/2022-10.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2022-09-30",
+      "format": "closed_open",
+      "manager_count": 154,
+      "total_aum_wanyi": 26.59,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1237,
+          "shares_yi": 31023.36,
+          "aum_yi": 32791.04
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 9026,
+          "shares_yi": 214322.7,
+          "aum_yi": 233065.82
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1957,
+          "shares_yi": 19004.9,
+          "aum_yi": 23100.49
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4447,
+          "shares_yi": 39347.94,
+          "aum_yi": 48450.95
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2043,
+          "shares_yi": 45897.24,
+          "aum_yi": 51915.91
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 363,
+          "shares_yi": 106723.66,
+          "aum_yi": 106875.32
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 216,
+          "shares_yi": 3348.96,
+          "aum_yi": 2723.16
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 10263,
+          "shares_yi": 245346.06,
+          "aum_yi": 265856.87
+        }
+      ],
+      "title": "公募基金市场数据（2022年9月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126432543986409.pdf",
+      "file": "amac/2022-09.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2022-08-31",
+      "format": "closed_open",
+      "manager_count": 154,
+      "total_aum_wanyi": 27.29,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1257,
+          "shares_yi": 30597.71,
+          "aum_yi": 32535.72
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 9005,
+          "shares_yi": 217324.52,
+          "aum_yi": 240408.55
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1965,
+          "shares_yi": 18585.15,
+          "aum_yi": 24083.87
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4418,
+          "shares_yi": 38963.86,
+          "aum_yi": 50526.28
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2051,
+          "shares_yi": 44585.48,
+          "aum_yi": 50698.73
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 361,
+          "shares_yi": 111961.46,
+          "aum_yi": 112124.67
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 210,
+          "shares_yi": 3228.57,
+          "aum_yi": 2975.0
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 10262,
+          "shares_yi": 247922.23,
+          "aum_yi": 272944.27
+        }
+      ],
+      "title": "公募基金市场数据（2022年8月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126432449664036.pdf",
+      "file": "amac/2022-08.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2022-07-31",
+      "format": "closed_open",
+      "manager_count": 154,
+      "total_aum_wanyi": 27.06,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1238,
+          "shares_yi": 30376.47,
+          "aum_yi": 32235.76
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 8885,
+          "shares_yi": 214058.83,
+          "aum_yi": 238389.48
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1942,
+          "shares_yi": 18224.21,
+          "aum_yi": 24073.8
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4358,
+          "shares_yi": 39304.19,
+          "aum_yi": 52141.93
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 2024,
+          "shares_yi": 42525.32,
+          "aum_yi": 48327.01
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 357,
+          "shares_yi": 110780.62,
+          "aum_yi": 110925.42
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 204,
+          "shares_yi": 3224.5,
+          "aum_yi": 2921.32
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 10123,
+          "shares_yi": 244435.3,
+          "aum_yi": 270625.24
+        }
+      ],
+      "title": "公募基金市场数据（2022年7月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126432319790203.pdf",
+      "file": "amac/2022-07.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2022-06-30",
+      "format": "closed_open",
+      "manager_count": 153,
+      "total_aum_wanyi": 26.79,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1245,
+          "shares_yi": 30706.01,
+          "aum_yi": 32694.87
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 8765,
+          "shares_yi": 207943.24,
+          "aum_yi": 235167.94
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1906,
+          "shares_yi": 17537.02,
+          "aum_yi": 24741.65
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4312,
+          "shares_yi": 39735.04,
+          "aum_yi": 54130.7
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1996,
+          "shares_yi": 41770.15,
+          "aum_yi": 47297.49
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 349,
+          "shares_yi": 105855.23,
+          "aum_yi": 105985.67
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 202,
+          "shares_yi": 3045.8,
+          "aum_yi": 3012.44
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 10010,
+          "shares_yi": 238649.25,
+          "aum_yi": 267862.81
+        }
+      ],
+      "title": "公募基金市场数据（2022年6月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126432212878421.pdf",
+      "file": "amac/2022-06.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2022-05-31",
+      "format": "closed_open",
+      "manager_count": 153,
+      "total_aum_wanyi": 26.26,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1228,
+          "shares_yi": 30099.95,
+          "aum_yi": 31857.84
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 8644,
+          "shares_yi": 209686.7,
+          "aum_yi": 230694.36
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1886,
+          "shares_yi": 17623.05,
+          "aum_yi": 22552.67
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4266,
+          "shares_yi": 39755.48,
+          "aum_yi": 50212.95
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1947,
+          "shares_yi": 39576.59,
+          "aum_yi": 44947.01
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 343,
+          "shares_yi": 110277.76,
+          "aum_yi": 110401.67
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 202,
+          "shares_yi": 2453.82,
+          "aum_yi": 2580.06
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 9872,
+          "shares_yi": 239786.64,
+          "aum_yi": 262552.19
+        }
+      ],
+      "title": "公募基金市场数据（2022年5月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126432113077400.pdf",
+      "file": "amac/2022-05.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2022-04-30",
+      "format": "closed_open",
+      "manager_count": 152,
+      "total_aum_wanyi": 25.52,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1219,
+          "shares_yi": 29969.87,
+          "aum_yi": 31539.46
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 8542,
+          "shares_yi": 206106.03,
+          "aum_yi": 223670.85
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1873,
+          "shares_yi": 17724.36,
+          "aum_yi": 21783.28
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4221,
+          "shares_yi": 40552.15,
+          "aum_yi": 48807.5
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1910,
+          "shares_yi": 37213.18,
+          "aum_yi": 42243.28
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 338,
+          "shares_yi": 108261.41,
+          "aum_yi": 108383.75
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 200,
+          "shares_yi": 2354.92,
+          "aum_yi": 2453.03
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 9761,
+          "shares_yi": 236075.9,
+          "aum_yi": 255210.32
+        }
+      ],
+      "title": "公募基金市场数据（2022年4月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126432006145912.pdf",
+      "file": "amac/2022-04.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2022-03-31",
+      "format": "closed_open",
+      "manager_count": 152,
+      "total_aum_wanyi": 25.08,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1208,
+          "shares_yi": 29605.25,
+          "aum_yi": 31154.38
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 8461,
+          "shares_yi": 197827.96,
+          "aum_yi": 219691.18
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1855,
+          "shares_yi": 17180.21,
+          "aum_yi": 22743.22
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4192,
+          "shares_yi": 41407.14,
+          "aum_yi": 52459.35
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1881,
+          "shares_yi": 36882.43,
+          "aum_yi": 41901.95
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 335,
+          "shares_yi": 100031.88,
+          "aum_yi": 100138.22
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 198,
+          "shares_yi": 2326.29,
+          "aum_yi": 2448.43
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 9669,
+          "shares_yi": 227433.21,
+          "aum_yi": 250845.56
+        }
+      ],
+      "title": "公募基金市场数据（2022年3月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126431889557952.pdf",
+      "file": "amac/2022-03.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2022-02-28",
+      "format": "closed_open",
+      "manager_count": 152,
+      "total_aum_wanyi": 26.34,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1191,
+          "shares_yi": 28980.52,
+          "aum_yi": 30966.84
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 8300,
+          "shares_yi": 203062.47,
+          "aum_yi": 232435.0
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1820,
+          "shares_yi": 16860.73,
+          "aum_yi": 24562.68
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4094,
+          "shares_yi": 41720.41,
+          "aum_yi": 56971.48
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1852,
+          "shares_yi": 39119.22,
+          "aum_yi": 45093.04
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 336,
+          "shares_yi": 103286.04,
+          "aum_yi": 103397.98
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 198,
+          "shares_yi": 2076.08,
+          "aum_yi": 2409.82
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 9491,
+          "shares_yi": 232043.0,
+          "aum_yi": 263401.84
+        }
+      ],
+      "title": "公募基金市场数据（2022年2月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430859647437.pdf",
+      "file": "amac/2022-02.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2022-01-31",
+      "format": "closed_open",
+      "manager_count": 151,
+      "total_aum_wanyi": 25.87,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1186,
+          "shares_yi": 29187.33,
+          "aum_yi": 31177.45
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 8242,
+          "shares_yi": 198974.75,
+          "aum_yi": 227562.6
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1806,
+          "shares_yi": 16703.53,
+          "aum_yi": 24059.51
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 4056,
+          "shares_yi": 41870.94,
+          "aum_yi": 56664.74
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1846,
+          "shares_yi": 38131.03,
+          "aum_yi": 44038.64
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 335,
+          "shares_yi": 100332.12,
+          "aum_yi": 100445.73
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 199,
+          "shares_yi": 1937.12,
+          "aum_yi": 2353.97
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 9428,
+          "shares_yi": 228162.07,
+          "aum_yi": 258740.05
+        }
+      ],
+      "title": "公募基金市场数据（2022年1月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430742875479.pdf",
+      "file": "amac/2022-01.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2021-12-31",
+      "format": "closed_open",
+      "manager_count": 151,
+      "total_aum_wanyi": 25.56,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1185,
+          "shares_yi": 29005.26,
+          "aum_yi": 31249.55
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 8103,
+          "shares_yi": 188824.8,
+          "aum_yi": 224375.5
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1772,
+          "shares_yi": 15995.96,
+          "aum_yi": 25816.73
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 3972,
+          "shares_yi": 40870.51,
+          "aum_yi": 60511.48
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1827,
+          "shares_yi": 35593.58,
+          "aum_yi": 40985.49
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 333,
+          "shares_yi": 94574.47,
+          "aum_yi": 94677.67
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 199,
+          "shares_yi": 1790.27,
+          "aum_yi": 2384.13
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 9288,
+          "shares_yi": 217830.06,
+          "aum_yi": 255625.05
+        }
+      ],
+      "title": "公募基金市场数据（2021年12月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430401434458.pdf",
+      "file": "amac/2021-12.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2021-11-30",
+      "format": "closed_open",
+      "manager_count": 151,
+      "total_aum_wanyi": 25.32,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1181,
+          "shares_yi": 28287.69,
+          "aum_yi": 30579.62
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 7971,
+          "shares_yi": 187844.46,
+          "aum_yi": 222630.95
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1731,
+          "shares_yi": 15318.4,
+          "aum_yi": 24852.65
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 3906,
+          "shares_yi": 40090.72,
+          "aum_yi": 59813.04
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1820,
+          "shares_yi": 32436.86,
+          "aum_yi": 37384.96
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 331,
+          "shares_yi": 98475.6,
+          "aum_yi": 98593.26
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 183,
+          "shares_yi": 1522.88,
+          "aum_yi": 1987.04
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 9152,
+          "shares_yi": 216132.15,
+          "aum_yi": 253210.56
+        }
+      ],
+      "title": "公募基金市场数据（2021年11月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430399959425.pdf",
+      "file": "amac/2021-11.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2021-10-31",
+      "format": "closed_open",
+      "manager_count": 151,
+      "total_aum_wanyi": 24.41,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1157,
+          "shares_yi": 27265.62,
+          "aum_yi": 29425.8
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 7812,
+          "shares_yi": 181761.57,
+          "aum_yi": 214642.88
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1692,
+          "shares_yi": 15166.57,
+          "aum_yi": 24319.31
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 3823,
+          "shares_yi": 38952.75,
+          "aum_yi": 57630.07
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1784,
+          "shares_yi": 29574.67,
+          "aum_yi": 33966.77
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 330,
+          "shares_yi": 96647.25,
+          "aum_yi": 96773.33
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 183,
+          "shares_yi": 1420.33,
+          "aum_yi": 1953.39
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 8969,
+          "shares_yi": 209027.19,
+          "aum_yi": 244068.68
+        }
+      ],
+      "title": "公募基金市场数据（2021年10月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430398613670.pdf",
+      "file": "amac/2021-10.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2021-09-30",
+      "format": "closed_open",
+      "manager_count": 151,
+      "total_aum_wanyi": 23.9,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1146,
+          "shares_yi": 27017.52,
+          "aum_yi": 29107.16
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 7720,
+          "shares_yi": 178372.12,
+          "aum_yi": 209905.87
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1664,
+          "shares_yi": 14881.48,
+          "aum_yi": 23716.76
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 3772,
+          "shares_yi": 38709.6,
+          "aum_yi": 56423.47
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1772,
+          "shares_yi": 29349.96,
+          "aum_yi": 33736.12
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 330,
+          "shares_yi": 94050.99,
+          "aum_yi": 94171.35
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 182,
+          "shares_yi": 1380.08,
+          "aum_yi": 1858.16
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 8866,
+          "shares_yi": 205389.64,
+          "aum_yi": 239013.02
+        }
+      ],
+      "title": "公募基金市场数据（2021年9月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430397113673.pdf",
+      "file": "amac/2021-09.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2021-08-31",
+      "format": "closed_open",
+      "manager_count": 151,
+      "total_aum_wanyi": 24.02,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1131,
+          "shares_yi": 26376.44,
+          "aum_yi": 28563.47
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 7543,
+          "shares_yi": 179622.65,
+          "aum_yi": 211596.39
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1618,
+          "shares_yi": 14252.03,
+          "aum_yi": 22915.84
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 3675,
+          "shares_yi": 37657.55,
+          "aum_yi": 56047.07
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 330,
+          "shares_yi": 97439.31,
+          "aum_yi": 97561.42
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1740,
+          "shares_yi": 28981.16,
+          "aum_yi": 33255.85
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 180,
+          "shares_yi": 1292.61,
+          "aum_yi": 1816.21
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 8674,
+          "shares_yi": 205999.09,
+          "aum_yi": 240159.86
+        }
+      ],
+      "title": "公募基金市场数据（2021年8月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430395585764.pdf",
+      "file": "amac/2021-08.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2021-07-31",
+      "format": "closed_open",
+      "manager_count": 151,
+      "total_aum_wanyi": 23.54,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1119,
+          "shares_yi": 26057.23,
+          "aum_yi": 28223.31
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 7362,
+          "shares_yi": 176035.35,
+          "aum_yi": 207184.18
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1563,
+          "shares_yi": 13876.47,
+          "aum_yi": 22380.97
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 3577,
+          "shares_yi": 36253.66,
+          "aum_yi": 54322.79
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 331,
+          "shares_yi": 97169.97,
+          "aum_yi": 97292.39
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1713,
+          "shares_yi": 27499.98,
+          "aum_yi": 31445.61
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 178,
+          "shares_yi": 1235.27,
+          "aum_yi": 1742.42
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 8481,
+          "shares_yi": 202092.58,
+          "aum_yi": 235407.49
+        }
+      ],
+      "title": "公募基金市场数据（2021年7月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430393924259.pdf",
+      "file": "amac/2021-07.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2021-06-30",
+      "format": "closed_open",
+      "manager_count": 151,
+      "total_aum_wanyi": null,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1113,
+          "shares_yi": 25477.69,
+          "aum_yi": 27709.8
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 7207,
+          "shares_yi": 169569.7,
+          "aum_yi": 202618.53
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1512,
+          "shares_yi": 13350.32,
+          "aum_yi": 22576.47
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 3493,
+          "shares_yi": 36512.28,
+          "aum_yi": 56153.89
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 331,
+          "shares_yi": 92595.57,
+          "aum_yi": 92705.25
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1693,
+          "shares_yi": 25968.35,
+          "aum_yi": 29397.33
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 178,
+          "shares_yi": 1143.17,
+          "aum_yi": 1785.58
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 8320,
+          "shares_yi": 195047.39,
+          "aum_yi": 230328.33
+        }
+      ],
+      "title": "公募基金市场数据（2021年6月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430392535106.pdf",
+      "file": "amac/2021-06.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2021-05-31",
+      "format": "closed_open",
+      "manager_count": 150,
+      "total_aum_wanyi": null,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1089,
+          "shares_yi": 24760.35,
+          "aum_yi": 26747.49
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 6972,
+          "shares_yi": 171294.62,
+          "aum_yi": 202343.16
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1445,
+          "shares_yi": 13197.42,
+          "aum_yi": 22255.84
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 3379,
+          "shares_yi": 35594.56,
+          "aum_yi": 53926.99
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 332,
+          "shares_yi": 96279.19,
+          "aum_yi": 95994.41
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1642,
+          "shares_yi": 25095.19,
+          "aum_yi": 28470.83
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 174,
+          "shares_yi": 1128.26,
+          "aum_yi": 1695.09
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 8061,
+          "shares_yi": 196054.97,
+          "aum_yi": 229090.66
+        }
+      ],
+      "title": "公募基金市场数据（2021年5月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430391050351.pdf",
+      "file": "amac/2021-05.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2021-04-30",
+      "format": "closed_open",
+      "manager_count": 149,
+      "total_aum_wanyi": null,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1083,
+          "shares_yi": 24564.69,
+          "aum_yi": 26372.19
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 6860,
+          "shares_yi": 170898.74,
+          "aum_yi": 198695.93
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1422,
+          "shares_yi": 13347.16,
+          "aum_yi": 21162.16
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 3319,
+          "shares_yi": 35773.79,
+          "aum_yi": 52437.04
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 332,
+          "shares_yi": 96211.37,
+          "aum_yi": 95880.71
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1620,
+          "shares_yi": 24510.07,
+          "aum_yi": 27625.48
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 167,
+          "shares_yi": 1056.36,
+          "aum_yi": 1590.54
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 7943,
+          "shares_yi": 195463.44,
+          "aum_yi": 225068.12
+        }
+      ],
+      "title": "公募基金市场数据（2021年4月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430389084449.pdf",
+      "file": "amac/2021-04.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2021-03-31",
+      "format": "closed_open",
+      "manager_count": 148,
+      "total_aum_wanyi": null,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1171,
+          "shares_yi": 24264.46,
+          "aum_yi": 25863.77
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 7143,
+          "shares_yi": 164934.62,
+          "aum_yi": 189729.21
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1457,
+          "shares_yi": 13470.04,
+          "aum_yi": 20471.37
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 3444,
+          "shares_yi": 34809.01,
+          "aum_yi": 49541.53
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 332,
+          "shares_yi": 91457.35,
+          "aum_yi": 91086.51
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1743,
+          "shares_yi": 24143.33,
+          "aum_yi": 27084.15
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 8314,
+          "shares_yi": 189199.07,
+          "aum_yi": 215592.97
+        }
+      ],
+      "title": "公募基金市场数据（2021年3月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430387654435.pdf",
+      "file": "amac/2021-03.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2021-02-28",
+      "format": "closed_open",
+      "manager_count": 147,
+      "total_aum_wanyi": null,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1164,
+          "shares_yi": 23762.74,
+          "aum_yi": 25522.97
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 7038,
+          "shares_yi": 163532.16,
+          "aum_yi": 192288.48
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1417,
+          "shares_yi": 13108.03,
+          "aum_yi": 21252.57
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 3378,
+          "shares_yi": 34078.67,
+          "aum_yi": 51597.52
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 332,
+          "shares_yi": 91187.08,
+          "aum_yi": 90805.07
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1744,
+          "shares_yi": 24051.6,
+          "aum_yi": 26999.6
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 8202,
+          "shares_yi": 187294.9,
+          "aum_yi": 217811.45
+        }
+      ],
+      "title": "公募基金市场数据（2021年2月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430385828064.pdf",
+      "file": "amac/2021-02.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2021-01-31",
+      "format": "closed_open",
+      "manager_count": 146,
+      "total_aum_wanyi": null,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1155,
+          "shares_yi": 23948.92,
+          "aum_yi": 25705.49
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 6882,
+          "shares_yi": 150763.3,
+          "aum_yi": 180239.11
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1379,
+          "shares_yi": 12040.64,
+          "aum_yi": 20683.12
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 3277,
+          "shares_yi": 30668.8,
+          "aum_yi": 48643.43
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 332,
+          "shares_yi": 83027.79,
+          "aum_yi": 82647.63
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1728,
+          "shares_yi": 23937.35,
+          "aum_yi": 26733.87
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 166,
+          "shares_yi": 1088.72,
+          "aum_yi": 1531.06
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 8037,
+          "shares_yi": 174712.22,
+          "aum_yi": 205944.6
+        }
+      ],
+      "title": "公募基金市场数据（2021年1月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430384211423.pdf",
+      "file": "amac/2021-01.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2020-12-31",
+      "format": "closed_open",
+      "manager_count": 146,
+      "total_aum_wanyi": null,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1143,
+          "shares_yi": 23967.66,
+          "aum_yi": 25609.21
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 6771,
+          "shares_yi": 146378.86,
+          "aum_yi": 173305.7
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1362,
+          "shares_yi": 11930.28,
+          "aum_yi": 20607.94
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 3195,
+          "shares_yi": 27857.78,
+          "aum_yi": 43600.75
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 333,
+          "shares_yi": 80915.99,
+          "aum_yi": 80521.47
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1713,
+          "shares_yi": 24660.6,
+          "aum_yi": 27286.59
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 7914,
+          "shares_yi": 170346.52,
+          "aum_yi": 198914.91
+        }
+      ],
+      "title": "公募基金市场数据（2020年12月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430382494680.pdf",
+      "file": "amac/2020-12.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2020-11-30",
+      "format": "closed_open",
+      "manager_count": 146,
+      "total_aum_wanyi": null,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1128,
+          "shares_yi": 22968.5,
+          "aum_yi": 24351.25
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 6655,
+          "shares_yi": 140322.52,
+          "aum_yi": 163194.11
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1339,
+          "shares_yi": 11535.31,
+          "aum_yi": 18908.17
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 3121,
+          "shares_yi": 27213.21,
+          "aum_yi": 39934.03
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 333,
+          "shares_yi": 77518.03,
+          "aum_yi": 77604.75
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1697,
+          "shares_yi": 23012.62,
+          "aum_yi": 25509.66
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 7783,
+          "shares_yi": 163291.02,
+          "aum_yi": 187545.36
+        }
+      ],
+      "title": "公募基金市场数据（2020年11月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430380938938.pdf",
+      "file": "amac/2020-11.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2020-10-31",
+      "format": "closed_open",
+      "manager_count": 145,
+      "total_aum_wanyi": null,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1111,
+          "shares_yi": 22351.43,
+          "aum_yi": 23686.72
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 6571,
+          "shares_yi": 137796.93,
+          "aum_yi": 159406.38
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1327,
+          "shares_yi": 11364.06,
+          "aum_yi": 18050.66
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 3067,
+          "shares_yi": 25996.12,
+          "aum_yi": 38159.11
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 333,
+          "shares_yi": 75399.94,
+          "aum_yi": 75475.61
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1681,
+          "shares_yi": 23968.95,
+          "aum_yi": 26537.76
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 163,
+          "shares_yi": 1067.86,
+          "aum_yi": 1183.23
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 7682,
+          "shares_yi": 160148.36,
+          "aum_yi": 183093.1
+        }
+      ],
+      "title": "公募基金市场数据（2020年10月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430378801721.pdf",
+      "file": "amac/2020-10.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2020-09-30",
+      "format": "closed_open",
+      "manager_count": 144,
+      "total_aum_wanyi": null,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1106,
+          "shares_yi": 22120.97,
+          "aum_yi": 23342.51
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 6538,
+          "shares_yi": 134331.92,
+          "aum_yi": 154704.66
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1325,
+          "shares_yi": 11414.6,
+          "aum_yi": 17755.76
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 3040,
+          "shares_yi": 24607.77,
+          "aum_yi": 35992.59
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 333,
+          "shares_yi": 72865.4,
+          "aum_yi": 72931.58
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1678,
+          "shares_yi": 24384.9,
+          "aum_yi": 26838.43
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 162,
+          "shares_yi": 1059.25,
+          "aum_yi": 1186.3
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 7644,
+          "shares_yi": 156452.89,
+          "aum_yi": 178047.16
+        }
+      ],
+      "title": "公募基金市场数据（2020年9月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430377354153.pdf",
+      "file": "amac/2020-09.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2020-08-31",
+      "format": "closed_open",
+      "manager_count": 143,
+      "total_aum_wanyi": null,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 1075,
+          "shares_yi": 21041.48,
+          "aum_yi": 22340.6
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 6422,
+          "shares_yi": 133515.34,
+          "aum_yi": 155642.0
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1308,
+          "shares_yi": 10873.79,
+          "aum_yi": 18021.18
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 2963,
+          "shares_yi": 22439.37,
+          "aum_yi": 34620.06
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 333,
+          "shares_yi": 73492.7,
+          "aum_yi": 73549.0
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1656,
+          "shares_yi": 25672.62,
+          "aum_yi": 28228.17
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 162,
+          "shares_yi": 1036.85,
+          "aum_yi": 1223.59
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 7497,
+          "shares_yi": 154556.82,
+          "aum_yi": 177982.61
+        }
+      ],
+      "title": "公募基金市场数据（2020年8月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430375010941.pdf",
+      "file": "amac/2020-08.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2020-07-31",
+      "format": "closed_open",
+      "manager_count": 143,
+      "total_aum_wanyi": null,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 975,
+          "shares_yi": 19784.99,
+          "aum_yi": 21057.73
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 6314,
+          "shares_yi": 134649.4,
+          "aum_yi": 155837.41
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1281,
+          "shares_yi": 10464.21,
+          "aum_yi": 17545.2
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 2905,
+          "shares_yi": 20728.68,
+          "aum_yi": 32130.99
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 335,
+          "shares_yi": 76085.41,
+          "aum_yi": 76138.55
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1631,
+          "shares_yi": 26315.81,
+          "aum_yi": 28811.7
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 162,
+          "shares_yi": 1055.29,
+          "aum_yi": 1210.98
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 7289,
+          "shares_yi": 154434.39,
+          "aum_yi": 176895.15
+        }
+      ],
+      "title": "公募基金市场数据（2020年7月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430373149066.pdf",
+      "file": "amac/2020-07.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2020-06-30",
+      "format": "closed_open",
+      "manager_count": 143,
+      "total_aum_wanyi": null,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 975,
+          "shares_yi": 17710.49,
+          "aum_yi": 18835.43
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 6222,
+          "shares_yi": 134172.68,
+          "aum_yi": 150208.5
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1262,
+          "shares_yi": 10231.84,
+          "aum_yi": 15382.81
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 2848,
+          "shares_yi": 18559.93,
+          "aum_yi": 26728.89
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 335,
+          "shares_yi": 75677.6,
+          "aum_yi": 75731.73
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1615,
+          "shares_yi": 28624.19,
+          "aum_yi": 31180.46
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 162,
+          "shares_yi": 1079.12,
+          "aum_yi": 1184.61
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 7197,
+          "shares_yi": 151883.17,
+          "aum_yi": 169043.92
+        }
+      ],
+      "title": "公募基金市场数据（2020年6月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430371432501.pdf",
+      "file": "amac/2020-06.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2020-05-31",
+      "format": "closed_open",
+      "manager_count": 143,
+      "total_aum_wanyi": null,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 949,
+          "shares_yi": 17138.04,
+          "aum_yi": 18273.19
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 6120,
+          "shares_yi": 145054.28,
+          "aum_yi": 158161.83
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1244,
+          "shares_yi": 11027.71,
+          "aum_yi": 14954.77
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 2793,
+          "shares_yi": 18012.1,
+          "aum_yi": 24112.26
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 335,
+          "shares_yi": 84207.45,
+          "aum_yi": 84275.39
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1587,
+          "shares_yi": 30712.86,
+          "aum_yi": 33664.39
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 161,
+          "shares_yi": 1094.16,
+          "aum_yi": 1155.01
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 7069,
+          "shares_yi": 162192.33,
+          "aum_yi": 176435.02
+        }
+      ],
+      "title": "公募基金市场数据（2020年5月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430369656072.pdf",
+      "file": "amac/2020-05.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2020-04-30",
+      "format": "closed_open",
+      "manager_count": 143,
+      "total_aum_wanyi": null,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 938,
+          "shares_yi": 16867.96,
+          "aum_yi": 18059.19
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 6038,
+          "shares_yi": 146885.5,
+          "aum_yi": 159768.87
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1223,
+          "shares_yi": 10977.13,
+          "aum_yi": 14940.89
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 2760,
+          "shares_yi": 17638.84,
+          "aum_yi": 23154.9
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 335,
+          "shares_yi": 86141.05,
+          "aum_yi": 86217.4
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1560,
+          "shares_yi": 31018.94,
+          "aum_yi": 34321.52
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 160,
+          "shares_yi": 1109.54,
+          "aum_yi": 1134.16
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 6976,
+          "shares_yi": 163753.46,
+          "aum_yi": 177828.06
+        }
+      ],
+      "title": "公募基金市场数据（2020年4月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430368020022.pdf",
+      "file": "amac/2020-04.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2020-03-31",
+      "format": "closed_open",
+      "manager_count": 143,
+      "total_aum_wanyi": null,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 917,
+          "shares_yi": 16259.24,
+          "aum_yi": 17173.21
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 5902,
+          "shares_yi": 139450.14,
+          "aum_yi": 149193.94
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1188,
+          "shares_yi": 11090.61,
+          "aum_yi": 14086.82
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 2702,
+          "shares_yi": 17061.64,
+          "aum_yi": 21083.64
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 335,
+          "shares_yi": 82050.58,
+          "aum_yi": 82119.56
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1524,
+          "shares_yi": 28148.24,
+          "aum_yi": 30836.64
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 153,
+          "shares_yi": 1099.06,
+          "aum_yi": 1067.28
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 6819,
+          "shares_yi": 155709.38,
+          "aum_yi": 166367.15
+        }
+      ],
+      "title": "公募基金市场数据（2020年3月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430366469115.pdf",
+      "file": "amac/2020-03.pdf",
+      "published_at": "2026-12-02"
+    },
+    {
+      "stat_date": "2020-02-29",
+      "format": "closed_open",
+      "manager_count": 143,
+      "total_aum_wanyi": null,
+      "rows": [
+        {
+          "name": "封闭式基金",
+          "category_code": "CLOSED",
+          "fund_count": 890,
+          "shares_yi": 16005.19,
+          "aum_yi": 16941.71
+        },
+        {
+          "name": "开放式基金",
+          "category_code": "OPEN",
+          "fund_count": 5795,
+          "shares_yi": 134788.87,
+          "aum_yi": 146656.92
+        },
+        {
+          "name": "其中：股票基金",
+          "category_code": "EQUITY",
+          "fund_count": 1161,
+          "shares_yi": 10098.82,
+          "aum_yi": 14002.7
+        },
+        {
+          "name": "其中：混合基金",
+          "category_code": "HYBRID",
+          "fund_count": 2649,
+          "shares_yi": 16071.13,
+          "aum_yi": 21271.45
+        },
+        {
+          "name": "其中：货币基金",
+          "category_code": "MMF",
+          "fund_count": 335,
+          "shares_yi": 80705.2,
+          "aum_yi": 80776.08
+        },
+        {
+          "name": "其中：债券基金",
+          "category_code": "BOND",
+          "fund_count": 1499,
+          "shares_yi": 27034.29,
+          "aum_yi": 29639.69
+        },
+        {
+          "name": "其中：QDII基金",
+          "category_code": "QDII",
+          "fund_count": 151,
+          "shares_yi": 879.43,
+          "aum_yi": 967.0
+        },
+        {
+          "name": "合计",
+          "category_code": "ALL",
+          "fund_count": 6685,
+          "shares_yi": 150794.06,
+          "aum_yi": 163598.63
+        }
+      ],
+      "title": "公募基金市场数据（2020年2月）",
+      "url": "https://www.amac.org.cn/sjtj/tjbg/gmjj/202311/P020231126430364952995.pdf",
+      "file": "amac/2020-02.pdf",
+      "published_at": "2026-12-02"
+    }
+  ],
+  "market": {
+    "period_start": "2020-02-29",
+    "period_end": "2026-09-30",
+    "period_count": 80,
+    "six_category_start": "2025-11-30",
+    "report_count": 80
+  }
+}

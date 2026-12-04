@@ -1,0 +1,64 @@
+{
+  "stat_date": "2024-01-31",
+  "format": "closed_open",
+  "manager_count": 158,
+  "total_aum_wanyi": 27.36,
+  "rows": [
+    {
+      "name": "封闭式基金",
+      "category_code": "CLOSED",
+      "fund_count": 1355,
+      "shares_yi": 35959.97,
+      "aum_yi": 37927.7
+    },
+    {
+      "name": "开放式基金",
+      "category_code": "OPEN",
+      "fund_count": 10247,
+      "shares_yi": 233745.59,
+      "aum_yi": 235709.73
+    },
+    {
+      "name": "其中：股票基金",
+      "category_code": "EQUITY",
+      "fund_count": 2303,
+      "shares_yi": 27100.86,
+      "aum_yi": 26200.2
+    },
+    {
+      "name": "其中：混合基金",
+      "category_code": "HYBRID",
+      "fund_count": 4965,
+      "shares_yi": 35007.87,
+      "aum_yi": 33715.0
+    },
+    {
+      "name": "其中：债券基金",
+      "category_code": "BOND",
+      "fund_count": 2324,
+      "shares_yi": 47048.15,
+      "aum_yi": 52473.38
+    },
+    {
+      "name": "其中：货币基金",
+      "category_code": "MMF",
+      "fund_count": 371,
+      "shares_yi": 119090.12,
+      "aum_yi": 119222.46
+    },
+    {
+      "name": "其中：QDII基金",
+      "category_code": "QDII",
+      "fund_count": 284,
+      "shares_yi": 5498.59,
+      "aum_yi": 4098.69
+    },
+    {
+      "name": "合计",
+      "category_code": "ALL",
+      "fund_count": 11602,
+      "shares_yi": 269705.56,
+      "aum_yi": 273637.43
+    }
+  ]
+}
