@@ -88,6 +88,68 @@ def _fingerprint(dataset: dict) -> str:
     return h.hexdigest()[:16]
 
 
+def _db_max_date(conn, table: str, column: str, version_id: str) -> str | None:
+    try:
+        row = conn.execute(
+            f"SELECT MAX({column}) AS d FROM {table} WHERE version_id=?", (version_id,)
+        ).fetchone()
+        return str(row["d"]) if row and row["d"] else None
+    except Exception:
+        return None
+
+
+def _prior_facts(conn, act) -> dict | None:
+    if not act:
+        return None
+    vid = act["version_id"]
+    return dict(
+        version_id=vid,
+        stat_period=act["stat_period"],
+        latest_nav_date=_db_max_date(conn, "fact_fund_nav", "nav_date", vid),
+        latest_snapshot_date=_db_max_date(conn, "fact_fund_latest", "stat_date", vid),
+        latest_issue_start=_db_max_date(conn, "fact_issue_market", "issue_start", vid),
+        latest_establish_date=_db_max_date(conn, "fact_issue_market", "establish_date", vid),
+    )
+
+
+def _frame_max_date(df, column: str) -> str | None:
+    if df is None or df.empty or column not in df.columns:
+        return None
+    s = pd.to_datetime(df[column], errors="coerce").dropna()
+    return s.max().strftime("%Y-%m-%d") if len(s) else None
+
+
+def _build_changes(prior: dict | None, current: dict) -> dict:
+    """记录本次更新前后的事实日期，解释“更新成功但市场总量没变”。"""
+    if not prior:
+        summary = (f"首次构建当前数据：官方统计期 {current['stat_period']}，"
+                   f"产品净值截至 {current['latest_nav_date'] or '—'}。")
+    else:
+        official_changed = prior.get("stat_period") != current.get("stat_period")
+        nav_changed = prior.get("latest_nav_date") != current.get("latest_nav_date")
+        issue_changed = prior.get("latest_issue_start") != current.get("latest_issue_start")
+        parts: list[str] = []
+        if official_changed:
+            parts.append(f"AMAC 官方月报由 {prior.get('stat_period') or '—'} 更新至 "
+                         f"{current.get('stat_period') or '—'}，市场总量与结构指标已刷新")
+        else:
+            parts.append(f"AMAC 官方最新月报仍为 {current.get('stat_period') or '—'}，"
+                         "市场总量、基金数量等官方指标不变")
+        if nav_changed:
+            parts.append(f"产品净值由 {prior.get('latest_nav_date') or '—'} 更新至 "
+                         f"{current.get('latest_nav_date') or '—'}")
+        else:
+            parts.append(f"产品净值仍截至 {current.get('latest_nav_date') or '—'}，无新增净值")
+        if issue_changed:
+            parts.append(f"新发事件更新至 {current.get('latest_issue_start') or '—'}")
+        summary = "；".join(parts) + "。"
+    return dict(before=prior, after=current,
+                market_period_changed=bool(prior and prior.get("stat_period") != current.get("stat_period")),
+                nav_extended=bool(not prior or prior.get("latest_nav_date") != current.get("latest_nav_date")),
+                issue_extended=bool(not prior or prior.get("latest_issue_start") != current.get("latest_issue_start")),
+                summary=summary)
+
+
 def run_live_update(trigger: str = "manual", activate: bool = True, limit: int = 1200,
                     amac_months: int = 90, force_bulk: bool = False,
                     force_deep: bool = False, run_id: str | None = None) -> str:
@@ -118,6 +180,7 @@ def run_live_update(trigger: str = "manual", activate: bool = True, limit: int =
         main = connect()
         try:
             act = active_version(main)
+            prior = _prior_facts(main, act)
             version_no = int(main.execute("SELECT COALESCE(MAX(version_no),0) m FROM dataset_version").fetchone()["m"]) + 1
             vid = new_version_id(main)
         finally:
@@ -125,6 +188,14 @@ def run_live_update(trigger: str = "manual", activate: bool = True, limit: int =
         fp = _fingerprint(dataset)
         tables["source_snapshot"] = _source_rows(dataset["snapshots"], vid)
         stat_date = dataset["latest_stat_date"]
+        current_facts = dict(
+            version_id=vid, stat_period=stat_date,
+            latest_nav_date=_frame_max_date(tables.get("fact_fund_nav"), "nav_date"),
+            latest_snapshot_date=_frame_max_date(tables.get("fact_fund_latest"), "stat_date"),
+            latest_issue_start=_frame_max_date(tables.get("fact_issue_market"), "issue_start"),
+            latest_establish_date=_frame_max_date(tables.get("fact_issue_market"), "establish_date"),
+        )
+        changes = _build_changes(prior, current_facts)
         sources = []
         for s in dataset["snapshots"]:
             sources.append(dict(source_id=s["source_id"], url=s.get("url"),
@@ -132,7 +203,7 @@ def run_live_update(trigger: str = "manual", activate: bool = True, limit: int =
                                 content_sha256=s.get("content_sha256"), rows=s.get("rows"),
                                 parser_version=s.get("parser_version"), note=s.get("note")))
         meta = dict(version_no=version_no,
-                    label=f"真实数据 V{version_no:03d} · {stat_date} · AMAC+东方财富",
+                    label=f"真实数据 · {stat_date} · AMAC+东方财富",
                     stat_period=stat_date,
                     created_at=datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
                     raw_hash=fp, status="active" if activate else "archived",
@@ -151,6 +222,7 @@ def run_live_update(trigger: str = "manual", activate: bool = True, limit: int =
                              (vid, datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
                               json.dumps(_jsonable(dict(version_id=vid, stat_period=stat_date, rows=counts,
                                               profile=dataset["profile"], stats=dataset["stats"],
+                                              changes=changes,
                                               reconciliation=(recon.to_dict(orient="records") if recon is not None else []))),
                                          ensure_ascii=False),
                               json.dumps(quality.summary(), ensure_ascii=False), run_id))

@@ -23,10 +23,13 @@ export default function DataCenter() {
   const [latestQ, setLatestQ] = useState('')
   const latest = useApi(() => api.latest({ limit: 30, q: latestQ }), [latestQ])
   const assumptions = useApi(() => api.assumptions(), [])
+  const demo = useApi(() => api.demoStatus(), [])
+  const demoMode = !!demo.data?.enabled
 
   const [job, setJob] = useState<'live' | null>(null)
   const [liveMsg, setLiveMsg] = useState<string | null>(null)
   const [pvBusy, setPvBusy] = useState(false)
+  const [demoBusy, setDemoBusy] = useState(false)
   const [activeRun, setActiveRun] = useState<string | null>(null)
   const [msg, setMsg] = useState<string | null>(null)
   const [err, setErr] = useState<string | null>(null)
@@ -34,6 +37,7 @@ export default function DataCenter() {
   const timer = useRef<number | null>(null)
 
   const latestRun = runs.data?.items?.[0]
+  const latestChanges = latestRun?.stats?.changes
 
   const poll = () => {
     runs.reload()
@@ -66,7 +70,11 @@ export default function DataCenter() {
         && (latestRun.status === 'success' || latestRun.status === 'failed')) {
       if (timer.current) window.clearInterval(timer.current)
       setJob(null)
-      setMsg(latestRun.status === 'success' ? '任务完成：全部看板已按最新数据刷新。' : `任务失败：${latestRun.log || '请查看运行日志'}`)
+      const changes = latestRun?.stats?.changes
+      const fallback = `任务完成：官方最新月报 ${latestRun?.stats?.profile?.period_end || '—'}，数据已写入当前数据集。`
+      setMsg(latestRun.status === 'success'
+        ? (changes?.summary ? `任务完成：${changes.summary}` : fallback)
+        : `任务失败：${latestRun.log || '请查看运行日志'}`)
     }
   }, [latestRun, job, activeRun])
 
@@ -100,6 +108,22 @@ export default function DataCenter() {
     }
   }
 
+  const doDemoApply = async () => {
+    setErr(null)
+    setMsg(null)
+    setDemoBusy(true)
+    try {
+      const r = await api.demoApply()
+      setMsg(`更新完成：${r.month} 已生效，正在刷新页面…`)
+      window.setTimeout(() => window.location.reload(), 1500)
+    } catch (e: any) {
+      setErr(`更新失败：${e.message}`)
+      demo.reload()
+    } finally {
+      setDemoBusy(false)
+    }
+  }
+
   const doImport = async (file: File) => {
     setImportMsg('上传中…')
     try {
@@ -122,7 +146,12 @@ export default function DataCenter() {
           label: '更新机制',
         }}
         meta={[{ label: '数据截止', value: dayLabel(meta?.latest_stat_date) }]}
-        right={
+        right={demoMode ? (
+          <button className="btn btn-primary text-[11px]" onClick={doDemoApply}
+            disabled={demoBusy || !!demo.data?.applied}>
+            {demoBusy ? '更新中…' : '更新数据'}
+          </button>
+        ) : (
           <>
             <button className="btn text-[11px]"
               onClick={doLivePreview}
@@ -135,7 +164,7 @@ export default function DataCenter() {
               {job === 'live' ? '采集执行中…' : '采集并更新数据'}
             </button>
           </>
-        }
+        )}
       />
 
       <div className="card px-5 py-4">
@@ -213,14 +242,23 @@ export default function DataCenter() {
           <Mini label="官方全市场规模" value={fmt(live.data?.profile?.market_aum_yi, 1)} unit="亿元" note="AMAC 披露合计" />
           <Mini label="样本覆盖率" value={fmt(live.data?.profile?.sample_coverage_pct, 2)} unit="%" note={`${fmtInt(live.data?.profile?.fund_master)} 只主产品 / ${fmtInt(live.data?.profile?.share_class)} 个份额`} tone="text-accent" />
         </div>
-        <div className="mt-3 flex flex-wrap items-center gap-2">
-          <button className="btn text-[11px]" onClick={doLivePreview} disabled={!!job || pvBusy}>{pvBusy ? '预览构建中…' : '真实数据预览'}</button>
-          <button className="btn btn-primary text-[11px]" onClick={doLiveUpdate} disabled={!!job}>
-            {job === 'live' ? '采集执行中…' : '采集并更新数据'}
-          </button>
-          <span className="text-[10px] text-muted">采集会限流访问 AMAC 与东方财富公开接口；更新后自动替换当前数据，全部看板同步刷新。</span>
-        </div>
+        {!demoMode && (
+          <div className="mt-3 flex flex-wrap items-center gap-2">
+            <button className="btn text-[11px]" onClick={doLivePreview} disabled={!!job || pvBusy}>{pvBusy ? '预览构建中…' : '真实数据预览'}</button>
+            <button className="btn btn-primary text-[11px]" onClick={doLiveUpdate} disabled={!!job}>
+              {job === 'live' ? '采集执行中…' : '采集并更新数据'}
+            </button>
+            <span className="text-[10px] text-muted">采集会限流访问 AMAC 与东方财富公开接口；更新后自动替换当前数据，全部看板同步刷新。</span>
+          </div>
+        )}
         {liveMsg && <div className="mt-2 border border-accent/30 bg-accent/5 px-3 py-2 text-[10.5px] text-accent">{liveMsg}</div>}
+        {!demoMode && <div className="mt-2 border-l-2 border-gold bg-[#FAF8F3] px-3 py-2 text-[10.5px] leading-relaxed text-ink-2">
+          <span className="font-medium text-ink">为什么更新后市场总量可能没变：</span>
+          官方月报按月发布，当前最新仍为 <span className="num">{live.data?.profile?.period_end || '—'}</span>。
+          若这次采集没有出现新的官方月份，总规模、基金数量、管理人数量就应当保持不变，这不是更新失败。
+          产品净值快照目前已到 <span className="num">{latest.data?.items?.[0]?.stat_date || '—'}</span>，这类日更数据仍会继续更新。
+          {latestChanges?.summary && <span className="mt-1 block text-accent">最近一次更新：{latestChanges.summary}</span>}
+        </div>}
         <div className="mt-3 grid grid-cols-1 gap-3 md:grid-cols-2">
           <div className="border border-line p-2.5">
             <div className="label-eyebrow">六分类覆盖率（官方 vs 样本）</div>

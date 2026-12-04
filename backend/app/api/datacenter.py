@@ -11,9 +11,10 @@ from pathlib import Path
 
 from fastapi import APIRouter, Body, Depends, File, HTTPException, UploadFile
 
-from app.config import INCOMING_DIR, RAW_DIR, SAMPLE_TAG
+from app.config import DB_PATH, INCOMING_DIR, RAW_DIR, SAMPLE_TAG
 from app.database import active_version, connect, delete_version
 from app.pipeline import etl, runner
+from app.services import demo_replay
 
 router = APIRouter(prefix="/api/data", tags=["data"])
 
@@ -517,6 +518,28 @@ def latest_snapshot(version: str | None = None, limit: int = 50, q: str = "",
         f"SELECT * FROM fact_fund_latest WHERE {where} ORDER BY share_code LIMIT ?", (*params, limit))]
     return dict(version_id=v, total=total, items=items,
                 note="最新净值快照覆盖东方财富公开接口的全部份额类别；与历史深度样本分开存储。")
+
+
+@router.get("/demo/status")
+def demo_status(conn: sqlite3.Connection = Depends(db)):
+    """演示副本专用：当前是否已准备好一期可回放的真实月报。"""
+    try:
+        return demo_replay.status(conn, expected_db=DB_PATH)
+    except Exception as exc:
+        return dict(enabled=False, reason=f"演示状态不可用：{exc}")
+
+
+@router.post("/demo/apply")
+def demo_apply(conn: sqlite3.Connection = Depends(db)):
+    """演示副本专用：导入数据包、校验、重算指标并替换当期数据。"""
+    if not demo_replay.mode_enabled():
+        raise HTTPException(403, "未开启演示模式，已拒绝执行")
+    try:
+        return demo_replay.apply_pack(conn, expected_db=DB_PATH)
+    except ValueError as exc:
+        raise HTTPException(400, str(exc))
+    except Exception as exc:
+        raise HTTPException(500, f"演示回放失败：{exc}")
 
 
 @router.post("/live/preview")

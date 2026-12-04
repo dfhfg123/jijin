@@ -173,7 +173,7 @@ def preview_update() -> dict:
     tmp_db = Path(tempfile.mkdtemp(prefix="funddash_preview_")) / "preview.db"
     init_db(tmp_db)
     vid = f"PREVIEW-{next_no:03d}"
-    meta = dict(version_no=next_no, label=f"预览版本 {next_no:03d}", stat_period=stat_date,
+    meta = dict(version_no=next_no, label="预览数据", stat_period=stat_date,
                 created_at=datetime.now().strftime("%Y-%m-%d %H:%M:%S"), raw_hash=fingerprint,
                 status="preview", sources=_source_summary(files), notes="预览，未生效")
     _write_version(tmp_db, vid, tables, meta, quality, clean_stats, profile)
@@ -265,7 +265,7 @@ def run_update(mode: str = "full", trigger: str = "manual", activate: bool = Tru
         tables = metrics.build_all(clean, stat_date)
         _log_updater(run_id, 65, "指标计算", f"生成 {sum(len(v) for v in tables.values())} 条指标记录")
         _log_updater(run_id, 80, "写入当前数据", "写入当前数据集")
-        meta = dict(version_no=version_no, label=f"数据版本 V{version_no:03d} · {stat_date}",
+        meta = dict(version_no=version_no, label=f"样例数据 · {stat_date}",
                     stat_period=stat_date, created_at=datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
                     raw_hash=fingerprint, status="active" if activate else "archived", sources=_source_summary(files),
                     notes=f"{SAMPLE_TAG}｜统计期末 {stat_date}｜原始文件 {len(files)} 组")
