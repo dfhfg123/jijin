@@ -42,6 +42,72 @@ async function post<T = Json>(path: string, params?: Record<string, any>, body?:
   return res.json()
 }
 
+
+export type ChatStreamHandlers = {
+  onStatus?: (text: string) => void
+  onTool?: (tool: any) => void
+  onDelta?: (text: string) => void
+  onDone?: (result: any) => void
+  onError?: (message: string) => void
+}
+
+function dispatchSSE(block: string, handlers: ChatStreamHandlers) {
+  let event = 'message'
+  const dataLines: string[] = []
+  for (const line of block.split('\n')) {
+    if (line.startsWith('event:')) event = line.slice(6).trim()
+    else if (line.startsWith('data:')) dataLines.push(line.slice(5).trim())
+  }
+  if (!dataLines.length) return
+  let data: any = dataLines.join('\n')
+  try {
+    data = JSON.parse(data)
+  } catch {
+    /* keep raw */
+  }
+  if (event === 'status') handlers.onStatus?.(String(data?.text || ''))
+  else if (event === 'tool') handlers.onTool?.(data)
+  else if (event === 'delta') handlers.onDelta?.(String(data?.text || ''))
+  else if (event === 'done') handlers.onDone?.(data)
+  else if (event === 'error') handlers.onError?.(String(data?.message || '流式请求失败'))
+}
+
+async function chatStream(body: any, handlers: ChatStreamHandlers, signal?: AbortSignal): Promise<void> {
+  const res = await fetch('/api/ai/chat/stream', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Accept: 'text/event-stream' },
+    body: JSON.stringify(body),
+    signal,
+  })
+  if (!res.ok) {
+    let detail = ''
+    try {
+      detail = (await res.json()).detail || ''
+    } catch {
+      /* ignore */
+    }
+    throw new Error(`${res.status} ${detail || res.statusText}`)
+  }
+  if (!res.body) throw new Error('浏览器不支持流式响应')
+  const reader = res.body.getReader()
+  const decoder = new TextDecoder()
+  let buffer = ''
+  while (true) {
+    const { done, value } = await reader.read()
+    if (done) break
+    buffer += decoder.decode(value, { stream: true }).replace(/\r\n/g, '\n')
+    let idx = buffer.indexOf('\n\n')
+    while (idx >= 0) {
+      const block = buffer.slice(0, idx).trim()
+      buffer = buffer.slice(idx + 2)
+      if (block) dispatchSSE(block, handlers)
+      idx = buffer.indexOf('\n\n')
+    }
+  }
+  buffer += decoder.decode()
+  if (buffer.trim()) dispatchSSE(buffer.trim(), handlers)
+}
+
 export const api = {
   meta: (params?: Record<string, any>) => get('/meta', params),
 
@@ -55,6 +121,11 @@ export const api = {
   categoryTrend: (params?: Record<string, any>) => get('/research/category-trend', params),
   marketFlow: (params?: Record<string, any>) => get('/research/market-flow', params),
   insight: (params?: Record<string, any>) => get('/research/insight', params),
+
+  aiStatus: () => get('/ai/status'),
+  aiInterpret: (body: any) => post('/ai/interpret', undefined, body),
+  aiChat: (body: any) => post('/ai/chat', undefined, body),
+  aiChatStream: chatStream,
 
   funds: (params?: Record<string, any>) => get('/funds', params),
   fund: (id: string, params?: Record<string, any>) => get(`/funds/${id}`, params),

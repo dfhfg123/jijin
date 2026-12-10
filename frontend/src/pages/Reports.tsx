@@ -3,6 +3,7 @@ import { api, exportUrl } from '../lib/api'
 import { getFundSel } from '../lib/compare'
 import { useApi } from '../lib/useApi'
 import { useDash } from '../lib/store'
+import { AIInsight } from '../components/AIInsight'
 import { Badge, CaliberNote, Card, ErrorBox, Loading, PageHeader } from '../components/ui'
 import { dayLabel } from '../lib/format'
 
@@ -118,6 +119,14 @@ export default function Reports() {
           )
         })}
       </div>
+
+      <Card eyebrow="AI 研究摘要" title="把当前筛选条件转成结构化研究结论" note="固定输出结论、事实依据、口径与限制、下一步；每条关键数字带事实编号。">
+        <AIInsight
+          scene={category === 'all' ? 'market' : 'category'}
+          params={{ stat_date: statDate, category: category === 'all' ? '' : category, period_type: 'ytd' }}
+          label="生成 AI 研究摘要"
+        />
+      </Card>
 
       <div className="grid grid-cols-1 gap-4 xl:grid-cols-3">
         <Card

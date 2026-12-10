@@ -83,7 +83,9 @@ def _write_version(db_path: Path, version_id: str, tables: dict[str, pd.DataFram
             out = df[[c for c in df.columns if c in allowed]].copy()
             if "version_id" in allowed:
                 out.insert(0, "version_id", version_id)
-            out.to_sql(name, conn, if_exists="append", index=False, chunksize=5000, method="multi")
+            # SQLite 默认单条语句最多 32766 个绑定变量；按列宽动态取块，避免宽表 chunksize=5000 超限。
+            chunk = max(1, min(5000, 30000 // max(1, len(out.columns))))
+            out.to_sql(name, conn, if_exists="append", index=False, chunksize=chunk, method="multi")
         cat = etl.category_dim()
         cat.insert(0, "version_id", version_id)
         cat.to_sql("dim_category", conn, if_exists="append", index=False)

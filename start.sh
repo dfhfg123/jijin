@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 一键启动：后端 (8000) + 前端 (5173)
+# 一键启动：后端 (8000) + 前端 (默认 5173，可用 FRONT_PORT 覆盖)
 set -e
 cd "$(dirname "$0")"
 
@@ -17,8 +17,9 @@ if [ ! -d "frontend/node_modules" ]; then
   (cd frontend && npm install)
 fi
 
-echo "→ 启动前端 http://127.0.0.1:5173"
-(cd frontend && exec npm run dev) &
+FRONT_PORT="${FRONT_PORT:-5173}"
+echo "→ 启动前端 http://127.0.0.1:${FRONT_PORT}"
+(cd frontend && exec npm run dev -- --port "${FRONT_PORT}") &
 FRONT=$!
 
 trap 'kill $BACK $FRONT 2>/dev/null' EXIT INT TERM

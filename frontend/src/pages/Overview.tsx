@@ -4,6 +4,7 @@ import { api } from '../lib/api'
 import { useApi } from '../lib/useApi'
 import { useDash } from '../lib/store'
 import Chart, { PALETTE, xAxis, yAxis } from '../components/Chart'
+import { AIInsight } from '../components/AIInsight'
 import { Badge, CaliberNote, Card, Delta, DrillLink, Empty, ErrorBox, Loading, NumCell, PageHeader, Segmented, Stat, Tabs } from '../components/ui'
 import { aum, dayLabel, fmt, fmtInt, pct, deltaTone } from '../lib/format'
 
@@ -478,6 +479,9 @@ export default function Overview() {
         ) : (
           <Loading />
         )}
+        <div className="mt-3 border-t border-line pt-3">
+          <AIInsight scene="market" params={{ stat_date: statDate, period_type: 'ytd' }} label="AI 研究解读" />
+        </div>
         <CaliberNote>{insight.data?.caliber} · {insight.data?.disclaimer}</CaliberNote>
       </Card>
     </div>

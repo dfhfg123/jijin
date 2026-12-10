@@ -6,6 +6,7 @@ import { useDash } from '../lib/store'
 import { clearSel, getMgrSel, toggleMgr } from '../lib/compare'
 import Chart, { PALETTE, xAxis, yAxis } from '../components/Chart'
 import PeerScatter from '../components/PeerScatter'
+import { AIInsight } from '../components/AIInsight'
 import { Badge, CaliberNote, Card, Delta, Empty, ErrorBox, Loading, NumCell, PageHeader, Tabs } from '../components/ui'
 import { dayLabel, fmt } from '../lib/format'
 
@@ -301,6 +302,14 @@ export default function Peers() {
               </div>
 
               <PeerScatter items={cmp.data.items || []} />
+
+              <Card eyebrow="AI 研究" title="同业对比解读" note="AI 仅在可比性约束内组织已计算指标；跨分类不做收益排名。">
+                <AIInsight
+                  scene="compare_funds"
+                  params={{ fund_ids: ids, start: cmp.data.start, end: cmp.data.end }}
+                  label="生成对比解读"
+                />
+              </Card>
 
               <Card
                 eyebrow="B5 · 指标对比"

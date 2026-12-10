@@ -6,6 +6,7 @@ import { useDash } from '../lib/store'
 import { getFundSel, toggleFund } from '../lib/compare'
 import Chart, { xAxis, yAxis } from '../components/Chart'
 import RiskPanel from '../components/RiskPanel'
+import { AIInsight } from '../components/AIInsight'
 import { Badge, CaliberNote, Card, Delta, Empty, ErrorBox, Loading, NumCell, Segmented } from '../components/ui'
 import { aum, dayLabel, fmt, fmtInt } from '../lib/format'
 
@@ -251,6 +252,10 @@ export default function FundDetail() {
           <CaliberNote>费率为年化费率；申购赎回费为单次费率。综合费率=管理费+托管费+销售服务费，不含一次性费用。</CaliberNote>
         </Card>
       </div>
+
+      <Card eyebrow="AI 研究" title="产品画像与研究解读" note="AI 只使用下方可追溯指标；观点不构成投资建议。">
+        <AIInsight scene="fund" params={{ fund_id: fundId, stat_date: data.stat_date }} label="生成产品解读" />
+      </Card>
 
       <Card eyebrow="数据溯源" title="该产品的数据口径与来源" note="详情页全部指标均来自当前数据集，可回到数据中心复核。">
         <div className="grid grid-cols-1 gap-4 md:grid-cols-3">

@@ -346,6 +346,34 @@ CREATE TABLE IF NOT EXISTS data_source (
     last_attempt_at TEXT
 );
 
+CREATE TABLE IF NOT EXISTS ai_generation (
+    generation_id   TEXT PRIMARY KEY,
+    scene           TEXT NOT NULL,
+    version_id      TEXT,
+    stat_date       TEXT,
+    model           TEXT NOT NULL,
+    prompt_version  TEXT NOT NULL,
+    context_hash    TEXT NOT NULL,
+    request_json    TEXT,
+    response_text   TEXT,
+    citations_json  TEXT,
+    usage_json      TEXT,
+    latency_ms      INTEGER,
+    status          TEXT NOT NULL,      -- ok / fallback / error
+    error           TEXT,
+    created_at      TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS ai_feedback (
+    generation_id   TEXT PRIMARY KEY,
+    rating          INTEGER,
+    comment         TEXT,
+    created_at      TEXT NOT NULL
+);
+
+CREATE INDEX IF NOT EXISTS idx_ai_generation_hash ON ai_generation(context_hash, created_at);
+CREATE INDEX IF NOT EXISTS idx_ai_generation_scene ON ai_generation(scene, created_at);
+
 CREATE INDEX IF NOT EXISTS idx_market_monthly ON fact_market_monthly(version_id, stat_date);
 CREATE INDEX IF NOT EXISTS idx_fund_manager ON dim_fund(version_id, manager_id);
 CREATE INDEX IF NOT EXISTS idx_fund_monthly ON fact_fund_monthly(version_id, stat_date);

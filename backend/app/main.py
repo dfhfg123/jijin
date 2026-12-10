@@ -10,7 +10,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.api import datacenter, funds, market, reports
+from app.api import ai, datacenter, funds, market, reports
 from app.config import APP_NAME, APP_NAME_EN, SAMPLE_TAG
 from app.database import active_version, connect, init_db
 from app.pipeline import sample_generator
@@ -53,6 +53,7 @@ app.include_router(market.router)
 app.include_router(funds.router)
 app.include_router(datacenter.router)
 app.include_router(reports.router)
+app.include_router(ai.router)
 
 
 @app.get("/api/health")

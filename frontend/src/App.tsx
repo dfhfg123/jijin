@@ -11,6 +11,7 @@ import Peers from './pages/Peers'
 import ManagerDetail from './pages/ManagerDetail'
 import DataCenter from './pages/DataCenter'
 import Reports from './pages/Reports'
+import { ResearchAssistant } from './components/ResearchAssistant'
 
 const NAV = [
   { to: '/', label: '市场总览', en: 'Market Overview', desc: '规模·结构·格局' },
@@ -211,6 +212,7 @@ export default function App() {
             </Routes>
           </main>
         </div>
+        <ResearchAssistant />
       </div>
     </DashProvider>
   )

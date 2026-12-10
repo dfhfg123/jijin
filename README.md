@@ -33,6 +33,24 @@ cd frontend && npm run dev     # http://127.0.0.1:5173
 精确复现请按复现说明放置 `data/processed/dashboard.db`。数据更新入口见「数据中心」。
 API 文档：<http://127.0.0.1:8000/docs>
 
+### AI 研究层（可选）
+
+AI 是叠加在已计算指标之上的「可信研究层」：只使用后端构造的 FactBundle，不查库、不写 SQL、不重新算数。
+未配置或调用失败时，页面自动回退到 `services/insight.py` 的确定性结论，不影响看板。
+
+```bash
+cp .env.example .env
+# 编辑 .env，至少填写 SILICONFLOW_API_KEY；.env 已被 .gitignore 忽略
+# AI_ENABLED=1
+```
+
+- 状态：`GET /api/ai/status`
+- 场景化解读：`POST /api/ai/interpret`（market / category / manager / fund / compare_funds / issues）
+- 研究问答：`POST /api/ai/chat`（非流式）/ `POST /api/ai/chat/stream`（SSE 流式）
+- 前端：页面内「AI 解读」+ 右下角全局「研究助手」抽屉；支持流式回答、工具状态、事实下钻、校验提示、保存为研究记录
+- 审计：`ai_generation` 表记录模型、prompt 版本、上下文 hash、引用、工具调用、token、耗时与状态
+- 设计说明见 [`docs/ai-integration.md`](docs/ai-integration.md)
+
 ### 常用脚本
 
 ```bash
@@ -98,14 +116,15 @@ cd frontend && npm run build                               # 类型检查 + 产�
 
 ```
 backend/app/
-  api/          market / funds / datacenter / reports 路由
+  api/          market / funds / datacenter / reports / ai 路由
   pipeline/     sample_generator（样例）· etl（清洗校验）· metrics（指标）· runner（数据编排）
                 live/（amac / eastmoney / universe / build / runner：官方源采集与真实数据构建）
   services/     query（查询）· insight（结论生成）
-  schema.sql    18 张表，事实表通过内部数据集标识关联（用户界面不展示版本）
+  ai/           配置 · FactBundle · prompt · 模型客户端 · 审计与降级
+  schema.sql    20 张表，事实表通过内部数据集标识关联（用户界面不展示版本）
 frontend/src/
   pages/        Overview / Research / Funds / FundDetail / Issues / Peers / ManagerDetail / DataCenter / Reports
-  components/   Chart（ECharts 封装）· ui（Card/Badge/Tabs/CaliberNote…）
+  components/   Chart（ECharts 封装）· AIInsight · ResearchAssistant · ui（Card/Badge/Tabs/CaliberNote…）
   lib/          api · store（URL 同步筛选）· compare（对比选择）· format
 docs/           口径、指标、数据字典、流程
 ```

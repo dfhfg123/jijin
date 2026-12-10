@@ -51,6 +51,7 @@ CHECKS: list[tuple[str, list[str]]] = [
     ("/api/data/profile", []),
     ("/api/data/freshness", ["checks", "overall"]),
     ("/api/reports/notes", ["items"]),
+    ("/api/ai/status", ["enabled", "configured", "model", "prompt_version"]),
 ]
 
 
