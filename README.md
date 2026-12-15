@@ -48,6 +48,7 @@ cp .env.example .env
 - 场景化解读：`POST /api/ai/interpret`（market / category / manager / fund / compare_funds / issues）
 - 研究问答：`POST /api/ai/chat`（非流式）/ `POST /api/ai/chat/stream`（SSE 流式）
 - 前端：页面内「AI 解读」+ 右下角全局「研究助手」抽屉；支持流式回答、工具状态、事实下钻、校验提示、保存为研究记录
+- 研究报告页的 AI 研究摘要进入页面自动生成；筛选条件变化后自动重算
 - 审计：`ai_generation` 表记录模型、prompt 版本、上下文 hash、引用、工具调用、token、耗时与状态
 - 设计说明见 [`docs/ai-integration.md`](docs/ai-integration.md)
 

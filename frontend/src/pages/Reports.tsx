@@ -125,6 +125,7 @@ export default function Reports() {
           scene={category === 'all' ? 'market' : 'category'}
           params={{ stat_date: statDate, category: category === 'all' ? '' : category, period_type: 'ytd' }}
           label="生成 AI 研究摘要"
+          autoRun
         />
       </Card>
 

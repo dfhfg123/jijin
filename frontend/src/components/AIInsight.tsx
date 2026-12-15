@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { api } from '../lib/api'
 import { fmt } from '../lib/format'
@@ -71,6 +71,7 @@ export function AIInsight({
   disabled = false,
   disabledHint = '',
   savable = true,
+  autoRun = false,
 }: {
   scene: string
   params?: Record<string, any>
@@ -78,6 +79,7 @@ export function AIInsight({
   disabled?: boolean
   disabledHint?: string
   savable?: boolean
+  autoRun?: boolean
 }) {
   const [loading, setLoading] = useState(false)
   const [res, setRes] = useState<AIResult | null>(null)
@@ -85,29 +87,45 @@ export function AIInsight({
   const [saved, setSaved] = useState(false)
   const [saveError, setSaveError] = useState('')
   const paramKey = JSON.stringify(params)
+  const activeKey = `${scene}|${paramKey}`
+  const activeKeyRef = useRef(activeKey)
+  const autoKeyRef = useRef('')
 
   useEffect(() => {
+    activeKeyRef.current = activeKey
     setRes(null)
     setError('')
     setSaved(false)
     setSaveError('')
-  }, [scene, paramKey])
+  }, [scene, paramKey, activeKey])
 
   const run = async () => {
     if (disabled) return
+    const key = activeKeyRef.current
     setLoading(true)
     setError('')
     setSaveError('')
     setSaved(false)
     try {
       const data = await api.aiInterpret({ scene, ...params })
+      if (activeKeyRef.current !== key) return
       setRes(data as AIResult)
     } catch (e: any) {
+      if (activeKeyRef.current !== key) return
       setError(e?.message || 'AI 请求失败')
     } finally {
-      setLoading(false)
+      if (activeKeyRef.current === key) setLoading(false)
     }
   }
+
+  useEffect(() => {
+    if (!autoRun || disabled) return
+    const key = `${scene}|${paramKey}`
+    if (autoKeyRef.current === key) return
+    autoKeyRef.current = key
+    void run()
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [autoRun, disabled, scene, paramKey])
 
   const save = async () => {
     if (!res?.available || !res.sections) return
@@ -149,11 +167,14 @@ export function AIInsight({
           <Badge tone="accent">AI</Badge>
           <span className="text-[10.5px] text-muted">
             基于当前数据版本与已落库指标 · 数字可回溯
+            {autoRun && <span className="ml-1.5 text-muted/80">· 进入页面自动生成</span>}
           </span>
         </div>
-        <button className="btn text-[10.5px]" onClick={run} disabled={loading || disabled}>
-          {loading ? '生成中…' : res?.available ? '重新生成' : label}
-        </button>
+        {(!autoRun || !!res || !!error) && (
+          <button className="btn text-[10.5px]" onClick={run} disabled={loading || disabled}>
+            {loading ? '生成中…' : res?.available ? '重新生成' : error ? '重试' : label}
+          </button>
+        )}
       </div>
 
       {disabled && <p className="mt-2 text-[10.5px] text-muted">{disabledHint || '当前条件不足以生成 AI 解读。'}</p>}

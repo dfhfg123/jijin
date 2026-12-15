@@ -14,7 +14,7 @@
 - `backend/app/ai/prompts.py`：固定输出结构（结论/依据/口径限制/下一步）与引用规则。
 - `backend/app/ai/service.py`：编排、缓存、引用与数字校验、审计、失败降级。
 - `POST /api/ai/interpret`、`GET /api/ai/status`；`ai_generation` / `ai_feedback` 审计表。
-- 前端 `AIInsight` 组件已接入市场总览、研究摘要、产品详情、同业对比；支持事实引用、口径提示、保存为研究记录。
+- 前端 `AIInsight` 组件已接入市场总览、研究摘要、产品详情、同业对比；支持事实引用、口径提示、保存为研究记录。研究报告页的 AI 摘要进入页面自动生成，筛选条件变化时自动重算，也可手动重新生成。
 
 ### Phase 2：AI 研究问答
 - `backend/app/ai/tools.py`：白名单工具注册与执行。
